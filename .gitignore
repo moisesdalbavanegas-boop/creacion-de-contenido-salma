@@ -1,0 +1,10 @@
+.claude/skills-externas/
+.claude/skills/externa-*/
+node_modules/
+__pycache__/
+*.pyc
+out/
+*.mp4
+!mascota/video/*.mp4
+.DS_Store
+.env
