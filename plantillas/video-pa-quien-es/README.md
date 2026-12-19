@@ -34,3 +34,13 @@ Lo que se aprendió:
 - Cada escena dura 2,5 a 3,5 s: la frase hablada debe ser de 4 a 7 palabras. La pantalla ya
   muestra el detalle (aroma, precio), la voz solo dice lo clave.
 - Escribir números y letras como se dicen ("ge ciento treinta y cinco", "veinticinco mil").
+
+### Versión con Angela (la que escogió Moisés, 19-dic)
+`contenido/videos/salma-pa-quien-es-regalo_voz-angela.mp4`. La voz se generó en la página de
+ElevenLabs (allí Angela sí funciona en el plan gratis; por la API no) y se montó con:
+```
+python3 herramientas/voz_elevenlabs.py --audio contenido/videos/voz-angela_pa-quien-es.mp3 \
+  --cortes 0,2.3,4.8,7.8,11.6,14.8,17.6,20.8 --inicios 0,2.5,5,8.5,12,15.5,19,22.67 \
+  --video <video solo música> --salida <video con voz>
+```
+Para sacar los cortes: transcribir el mp3 con el speech-to-text de ElevenLabs (da el segundo de cada palabra).

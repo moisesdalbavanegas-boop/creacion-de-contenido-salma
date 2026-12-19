@@ -59,17 +59,34 @@ def main():
     p.add_argument("--rapidez", type=float, default=1.1,
                    help="acelera cada frase sin volverla de pito (1.0 = igual; hasta 1.2 suena natural)")
     p.add_argument("--musica", type=float, default=0.25, help="volumen de la música mientras habla (0 a 1)")
+    p.add_argument("--audio", help="un mp3 ya hecho (por ejemplo bajado de la página de ElevenLabs) con todas las frases seguidas")
+    p.add_argument("--cortes", help="con --audio: segundos donde empieza cada frase dentro del mp3, separados por coma")
     a = p.parse_args()
     if a.listar:
         return listar()
 
-    frases = [l.strip() for l in open(a.texto, encoding="utf-8") if l.strip()]
     inicios = [float(x) for x in a.inicios.split(",")]
-    if len(frases) != len(inicios):
-        sys.exit(f"Hay {len(frases)} frases y {len(inicios)} inicios: deben ser iguales.")
     largo_video = duracion(a.video)
     tmp = tempfile.mkdtemp()
     pistas = []
+    if a.audio:  # cortar un mp3 largo en frases y poner cada una en su escena
+        cortes = [float(x) for x in a.cortes.split(",")] + [duracion(a.audio)]
+        if len(cortes) - 1 != len(inicios):
+            sys.exit(f"Hay {len(cortes)-1} cortes y {len(inicios)} inicios: deben ser iguales.")
+        for i, t in enumerate(inicios):
+            fin = inicios[i + 1] if i + 1 < len(inicios) else largo_video
+            crudo, mp3 = os.path.join(tmp, f"c{i}.wav"), os.path.join(tmp, f"v{i}.wav")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.audio, "-ss", str(cortes[i]), "-to", str(cortes[i + 1]),
+                            "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                            "silenceremove=start_periods=1:start_threshold=-45dB,areverse", crudo], check=True)
+            d = duracion(crudo)
+            rap = max(1.0, d / (fin - t - 0.1))  # solo acelera si no cabe
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", crudo, "-af", f"atempo={min(rap, 1.25):.3f}", mp3], check=True)
+            print(f"Escena {i+1}: {duracion(mp3):.1f} s de voz, cabe en {fin - t:.1f} s" + (f" (acelerada x{rap:.2f})" if rap > 1 else ""))
+            pistas.append((mp3, t))
+    frases = [] if a.audio else [l.strip() for l in open(a.texto, encoding="utf-8") if l.strip()]
+    if frases and len(frases) != len(inicios):
+        sys.exit(f"Hay {len(frases)} frases y {len(inicios)} inicios: deben ser iguales.")
     for i, (f, t) in enumerate(zip(frases, inicios)):
         mp3 = os.path.join(tmp, f"v{i}.mp3")
         if a.modelo == "eleven_v3":  # v3 solo acepta estabilidad 0, 0.5 o 1
