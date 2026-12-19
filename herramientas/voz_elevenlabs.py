@@ -48,9 +48,16 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--listar", action="store_true")
     p.add_argument("--texto"); p.add_argument("--inicios"); p.add_argument("--video"); p.add_argument("--salida")
-    p.add_argument("--voz", default=os.environ.get("SALMA_VOZ", "pNInz6obpgDQGcFmaJgB"))
-    p.add_argument("--modelo", default="eleven_multilingual_v2")
+    # Plan gratis: solo sirven las voces "de fábrica" de ElevenLabs (las de la biblioteca, como
+    # "Angela - Colombiana", piden plan pago). Jessica + eleven_v3 + pista de acento costeño es la
+    # que mejor queda por ahora.
+    p.add_argument("--voz", default=os.environ.get("SALMA_VOZ", "cgSgspJ2msm6clMCkdW9"))
+    p.add_argument("--modelo", default="eleven_v3")
+    p.add_argument("--acento", default="[warm Colombian Caribbean accent][cheerful]",
+                   help="pista de acento/tono (solo eleven_v3; no se lee en voz alta). Vacío para quitarla")
     p.add_argument("--velocidad", type=float, default=1.08, help="1.0 normal; un poquito más rápido suena más alegre")
+    p.add_argument("--rapidez", type=float, default=1.1,
+                   help="acelera cada frase sin volverla de pito (1.0 = igual; hasta 1.2 suena natural)")
     p.add_argument("--musica", type=float, default=0.25, help="volumen de la música mientras habla (0 a 1)")
     a = p.parse_args()
     if a.listar:
@@ -65,13 +72,24 @@ def main():
     pistas = []
     for i, (f, t) in enumerate(zip(frases, inicios)):
         mp3 = os.path.join(tmp, f"v{i}.mp3")
-        audio = pedir(f"/text-to-speech/{a.voz}?output_format=mp3_44100_128", {
-            "text": f, "model_id": a.modelo,
-            "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.45,
-                               "use_speaker_boost": True, "speed": a.velocidad}})
-        open(mp3, "wb").write(audio)
-        d = duracion(mp3)
+        if a.modelo == "eleven_v3":  # v3 solo acepta estabilidad 0, 0.5 o 1
+            cuerpo = {"text": f"{a.acento} {f}".strip(), "model_id": a.modelo, "language_code": "es",
+                      "voice_settings": {"stability": 0.5}}
+        else:
+            cuerpo = {"text": f, "model_id": a.modelo, "language_code": "es",
+                      "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.45,
+                                         "use_speaker_boost": True, "speed": a.velocidad}}
         fin = inicios[i + 1] if i + 1 < len(inicios) else largo_video
+        for intento in range(3):  # la voz sale un poco distinta cada vez: si no cabe, se vuelve a grabar
+            crudo = os.path.join(tmp, f"crudo{i}.mp3")
+            open(crudo, "wb").write(pedir(f"/text-to-speech/{a.voz}?output_format=mp3_44100_128", cuerpo))
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", crudo, "-af",
+                            f"silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                            f"silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo={a.rapidez}",
+                            mp3], check=True)
+            d = duracion(mp3)
+            if t + d <= fin:
+                break
         aviso = "  <-- NO CABE, acortar la frase" if t + d > fin else ""
         print(f"Escena {i+1}: {d:.1f} s de voz, cabe en {fin - t:.1f} s{aviso}")
         pistas.append((mp3, t))
