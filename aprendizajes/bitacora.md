@@ -13,4 +13,4 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Correcciones hechas hoy:
   - Colores de video unificados con el manual (dorado `#D9A35E`, negro `#0B0806`); la habilidad vieja usaba otros.
   - Varias piezas del calendario cierran con "Escribir QUIERO al WhatsApp". En 2026 los llamados tipo "comenta PALABRA" pierden alcance; en el WhatsApp no aplica igual, pero mejor variar con una pregunta real ("¿pa' quién sería el tuyo?").
-- Dato por confirmar con Moisés: precio de los originales ($200.000 o desde $250.000).
+- Confirmado por Moisés: originales a $250.000 estándar; algunos a $200.000 según margen (ej. Mandarin Sky). Moisés va a mandar videos e ideas de referencia para inspirarse.

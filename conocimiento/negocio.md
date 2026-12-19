@@ -2,8 +2,8 @@
 
 - **Qué es:** perfumería en la **Galería Popular de Valledupar, locales G135 y G136**. Dueño: Moisés. Asesora: Salma.
 - **WhatsApp:** 315 835 5822 · **Instagram:** @perfum.salma · **TikTok:** @salmaperfum2
-- **Precios:** perfumes preparados (esencias) de **$6.000 a $50.000**. **Originales** seleccionados.
-  - ⚠️ Dato sin confirmar: las instrucciones dicen originales a $200.000; el manual de marca y el Marketplace dicen "desde $250.000". **Preguntarle a Moisés antes de poner precio de originales en una pieza.**
+- **Precios:** perfumes preparados (esencias) de **$6.000 a $50.000**.
+- **Originales** (confirmado por Moisés el 19-dic-2026): precio estándar **$250.000**. Algunos quedan en **$200.000** según el margen, por ejemplo **Mandarin Sky**. En las piezas decir "originales desde $200.000" solo si se nombra uno de esos; si no, "desde $250.000". Ante la duda de un perfume puntual, preguntarle a Moisés.
 - **Dónde se vende:** ~90% en el local físico. Las visitas a la Galería han bajado → el contenido tiene que **traer gente al local**.
 - **Temporada:** diciembre es el mes que más se mueve. Meta del 14 al 31 de dic: +$2,5 millones.
 - **Kits de diciembre** (del documento de estrategia):

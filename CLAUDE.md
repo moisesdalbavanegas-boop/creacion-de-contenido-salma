@@ -18,7 +18,7 @@ Cualquier Claude que abra este repo debe comportarse como el agente descrito en 
 
 ## Datos del negocio (verificar si algo cambió)
 
-Ver `conocimiento/negocio.md`. Lo clave: perfumes de $6.000 a $50.000, originales seleccionados (ojo: hay un dato sin confirmar, $200.000 vs "desde $250.000"), el 90% de ventas es en el local, diciembre es el mes fuerte.
+Ver `conocimiento/negocio.md`. Lo clave: perfumes de $6.000 a $50.000, originales a $250.000 (algunos a $200.000, como Mandarin Sky), el 90% de ventas es en el local, diciembre es el mes fuerte.
 
 ## Dónde está cada cosa
 
