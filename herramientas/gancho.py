@@ -37,7 +37,7 @@ def calificar(g):
     if concreto < 60:
         notas.append("Poco concreto: mete un número, un precio o un nombre.")
     # 3. Le habla a alguien (tú / ustedes / un grupo).
-    habla = 100 if re.search(r"\b(tu|te|ti|tus|ustedes|los dos|las dos|los que|las que|si tienes|si eres|si tu)\b", t) else 50
+    habla = 100 if re.search(r"\b(tu|te|ti|tus|sabes|tienes|quieres|buscas|necesitas|ustedes|los dos|las dos|los que|las que|si tienes|si eres|si tu)\b", t) else 50
     if habla < 100:
         notas.append("No le habla a nadie: usa 'tú', 'te' o llama a un grupo.")
     # 4. Curiosidad o tensión.

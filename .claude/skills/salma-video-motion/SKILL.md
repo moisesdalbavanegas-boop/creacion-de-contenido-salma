@@ -14,13 +14,16 @@ Primero corre la habilidad de cuenta **`estudio-video-salma`** (instala Remotion
 | **Pizarra explicativa** (fondo crema, títulos grandes, etiquetas que aparecen con la voz) | Tips, errores, "cómo escoger" | `plantillas/video-explicativo.md` |
 | **Ambiente cálido** (pared oscura, repisa, bombillo, partículas doradas, palabra por palabra) | Marca, emoción, regalo | Descrito en `conocimiento/origen-del-bot-de-contenido.md` §3 |
 | **Salmita presenta** | Personaje, anuncios, juegos | `mascota/video/fuente/` (Remotion) |
+| **Tarjetas numeradas con Salmita** | Guías ("¿pa' quién es el regalo?"), listas, tops | `plantillas/video-pa-quien-es/` |
 | **Encima de video real** | Subtítulos animados y textos sobre lo que grabó Moisés | Descript (subtítulos) o HyperFrames |
 
 ## Reglas
 
 - Vertical 1080x1920, 30 fps. Colores del manual (`conocimiento/marca.md`), letras Poppins/Playfair.
 - Antes del render completo: sacar cuadros fijos (`npx remotion still`) de los momentos más cargados y mirarlos.
-- Voz: lo mejor es la voz de Moisés grabada con el celular. Piper es plan B (suena básica y a España; avisarlo).
+- **Voz: ElevenLabs** (decisión de Moisés, 19-dic-2026). Necesita la clave `ELEVENLABS_API_KEY` y que el entorno deje entrar a `api.elevenlabs.io`. Usar el modelo multilingüe, voz en español latino cálida y alegre (probar acento costeño/caribe), escribir los números como se dicen ("veinticinco mil") y sacar un audio por frase para cuadrar los tiempos. Si no hay acceso, entregar la versión solo música y decirlo.
+- Otra opción buena: la voz de Moisés grabada con el celular.
+- **Piper quedó descartada**: con piper-tts 1.9 y la voz es-mls mete pausas largas entre palabras y suena a España.
 - Música: generada por código (original, TikTok no la silencia) o de librería de Descript. El audio en tendencia se pone desde la app.
 - Entregar dos versiones: con voz y solo música. Volumen final `loudnorm=I=-14`.
 - Cierre con Galería Popular · Valledupar, WhatsApp y @perfum.salma.

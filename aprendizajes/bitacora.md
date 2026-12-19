@@ -2,6 +2,13 @@
 
 Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después de revisar resultados (habilidad `salma-aprender`). La copia corta va en la pestaña "Aprendizajes" del Sheet.
 
+## 2026-12-19 · Video de prueba y voces
+
+- Moisés decidió usar **ElevenLabs** para las voces. En este entorno falta permitir `api.elevenlabs.io` y la clave; mientras tanto se entrega solo música.
+- Piper descartada: mete pausas largas entre palabras.
+- Video de prueba: "¿Pa' quién es el regalo?" (tarjetas numeradas + Salmita, 28,7 s). Escogido porque es una guía que se guarda y se manda, y es la pieza S1-06 del calendario. Medir guardados y compartidos cuando salga.
+- Moisés va a mandar videos de referencia de contenidos que le gustan: estudiar estilo y ritmo, sin copiar.
+
 ## 2026-12-19 · Arranque del super agente
 
 - Se creó el repositorio con el agente, sus 9 habilidades y las herramientas de revisión.
