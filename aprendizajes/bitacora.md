@@ -46,3 +46,8 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
   - Colores de video unificados con el manual (dorado `#D9A35E`, negro `#0B0806`); la habilidad vieja usaba otros.
   - Varias piezas del calendario cierran con "Escribir QUIERO al WhatsApp". En 2026 los llamados tipo "comenta PALABRA" pierden alcance; en el WhatsApp no aplica igual, pero mejor variar con una pregunta real ("¿pa' quién sería el tuyo?").
 - Confirmado por Moisés: originales a $250.000 estándar; algunos a $200.000 según margen (ej. Mandarin Sky). Moisés va a mandar videos e ideas de referencia para inspirarse.
+
+## 2026-12-20 (madrugada) · Video 540 con frasco real (v1.3)
+- Moisés aprobó el video y mandó la foto real del Baccarat Rouge 540. Se quitó el fondo y reemplazó el dibujo en las 6 escenas donde sale el frasco (v3).
+- Programado en Metricool: lunes 21-dic 7 p. m., Reel IG + TikTok (post 476759538).
+- Moisés pide: anotar siempre lo aprendido, avisarle en un mensaje la versión de cada actualización, aprovechar el super agente y crear subagentes si hace falta para videos mucho mejores.

@@ -25,6 +25,8 @@ Cualquier Claude que abra este repo debe comportarse como el agente descrito en 
 
 ## Versiones
 
+**Cada vez que el agente aprenda algo nuevo:** anotarlo en `aprendizajes/`, sacar versión nueva y **decirle a Moisés en un mensaje qué versión quedó y qué cambió** (pedido de Moisés, 20-dic). Para videos, aprovechar el super agente y crear subagentes cuando ayuden a que queden mucho mejor (por ejemplo uno que revise cuadro por cuadro).
+
 Cada mejora del agente es una versión (`VERSION`, `CHANGELOG.md`). Para guardar una: `bash scripts/version.sh nueva "qué cambió"`. Si Moisés dice "vuelve a la versión anterior": `bash scripts/version.sh volver vX.Y` (regresa reglas, habilidades y herramientas; no borra borradores, métricas ni bitácora).
 
 ## Datos del negocio (verificar si algo cambió)
