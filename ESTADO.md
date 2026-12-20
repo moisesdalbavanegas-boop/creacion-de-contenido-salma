@@ -25,12 +25,13 @@
 | Crear contenido | agente `salma-super-agente` y la habilidad que toque |
 | Errores ya resueltos | `aprendizajes/errores-y-soluciones.md` |
 | Variar diseños | `aprendizajes/variedad.md` |
+| Saber qué perfumes hay | `conocimiento/catalogo-perfumes.md` (solo nombrar esos) |
 | Hacer un video animado | `conocimiento/formula-video-animado.md` (de los 17 videos de referencia) |
 | Tendencias | el archivo más nuevo de `tendencias/` |
 | Volver a una versión | `bash scripts/version.sh lista` / `volver vX.Y` |
 
 ## Pendientes
-- Moisés: aprobar el guion `contenido/borradores/2026-12-20-video-historia-chanel5.md` y decir si hay versión inspirada del N°5 en el local.
+- Moisés: aprobar el guion `contenido/borradores/2026-12-20-video-historia-baccarat540.md`.
 - Reconectar Instagram en Metricool (estadísticas de posts e historias en 0).
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
 - Preguntar a Moisés: mensajes de WhatsApp y visitas que llegaron por redes.

@@ -15,7 +15,7 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Lo que tienen en común: voz desde el segundo 0, 40-60 s a unas 3 palabras por segundo, gancho con pregunta/error/mito, lista de 3-5 o historia, una sola escena que se transforma (casi sin cortes), subtítulos palabra por palabra arriba con la palabra clave resaltada, cierre con resumen + "mándaselo a…".
 - Corrección: decíamos "videos de 7-10 s". Eso vale para video grabado sin voz; para animado con voz, 40-60 s funciona si el gancho atrapa.
 - Video de tips (Resulta que): 1) tema que todos tienen, 2) primer segundo grande y en movimiento, 3) enséñalo, no lo cuentes.
-- Primer video propuesto: historia del Chanel N°5 (estilo Lummen). Borrador en `contenido/borradores/2026-12-20-video-historia-chanel5.md`.
+- Primer video propuesto: historia del Baccarat Rouge 540 (estilo Lummen), porque Moisés pidió usar solo perfumes que maneja (`conocimiento/catalogo-perfumes.md`). Borrador en `contenido/borradores/2026-12-20-video-historia-baccarat540.md`.
 - Detalle: `referencias/2026-12-20-estudio-17-videos.md` · fórmula: `conocimiento/formula-video-animado.md`.
 
 ## 2026-12-20 · Primer análisis de métricas (1-19 dic) · v1.1
