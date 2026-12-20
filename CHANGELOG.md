@@ -3,8 +3,12 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
-## v1.4 · 2026-12-20
+## v1.5 · 2026-12-20
 - Plan B de estadísticas de Instagram sin Metricool (panel profesional en Chrome) y reporte del 20-dic
+- Historia del 22-dic sin "eche" (regla nueva de Moisés)
+
+## v1.4 · 2026-12-20
+- Motor 3D (Three.js en Remotion) con plantilla del video 'dónde ponerse el perfume', revisor de cuadros dañados (herramientas/revisar_cuadros.py) y ayudante revisor de video
 
 ## v1.3 · 2026-12-20
 - Foto real del frasco en los videos de historia (quitar fondo), truco para subir mp4 a Metricool desde el repo, y regla: avisar a Moisés la versión en cada actualización

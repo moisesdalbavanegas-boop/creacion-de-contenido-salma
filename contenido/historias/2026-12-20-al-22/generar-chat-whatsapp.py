@@ -1,7 +1,7 @@
 JS=open('mascota/svg/salmita.js',encoding='utf-8').read()
 msgs=[('in','Mija, ¿ya compraste el regalo del amigo secreto? 🎁','8:14 p. m.'),
 ('out','Ajá… todavía no 😅 y ya casi es el 24, no sé qué darle 😩','8:15 p. m.'),
-('in','Eche, vamos pa\' la Galería Popular, donde Salma Perfum','8:16 p. m.'),
+('in','Mi vida, vamos pa\' la Galería Popular, donde Salma Perfum','8:16 p. m.'),
 ('in','Hay perfumes desde $6.000 y kits desde $25.000 🙌','8:16 p. m.'),
 ('in','Locales G135 y G136. O les escribes al 315 835 5822','8:17 p. m.'),
 ('out','Listo, mañana vamos 🙏💚','8:18 p. m.')]

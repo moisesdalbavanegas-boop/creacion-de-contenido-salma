@@ -29,6 +29,7 @@ Leer antes de escribir un guion de video animado o explicativo. Detalle de cada 
 - **Frasco grande al centro**, nombre en letra gruesa arriba, **notas en chips o iconitos** abajo.
 - **Un color de fondo por ítem** (morado, verde, rojo…) o un ambiente por ocasión (noche, playa, viaje). Varía y no aburre.
 - Luces suaves, brillos y partículas doradas; reflejos debajo del frasco.
+- Motores probados: Remotion 2D (video del 540) y **Three.js 3D dentro de Remotion** (video de dónde ponerse el perfume, `plantillas/video-donde-ponerse-perfume/`). Alternarlos.
 - Estilos que se pueden alternar: 3D suave/brillante (Lummen, Montana), pixel art (8bit), pizarra crema con tarjetas tipo app (Ramiro), siluetas con estela de olor (Bella Dama).
 
 ## 4. A lo Salma (reglas que no cambian)

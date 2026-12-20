@@ -55,7 +55,7 @@ h1 i{color:#D9A35E}
 <div class="chat">
 <div class="b">¿Ya compraste el regalo pa'l 24? 🎁<div class="hora">8:14 p. m.</div></div>
 <div class="b yo">Ajá… todavía no 😅<div class="hora">8:15 p. m.</div></div>
-<div class="b">Eche, ¡pa' la Galería! Hay perfumes desde $6.000<div class="hora">8:15 p. m.</div></div>
+<div class="b">Mi vida, ¡pa' la Galería! Hay perfumes desde $6.000<div class="hora">8:15 p. m.</div></div>
 </div>
 <h1>¿Quién de tu combo deja el regalo <i>pa'l 24</i>?</h1>
 <div class="cta"><b>Mándaselo 👀</b>Salma Perfum · Galería Popular G135-G136 · 315 835 5822</div>''',
