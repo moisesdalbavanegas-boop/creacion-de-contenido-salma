@@ -13,7 +13,7 @@ for k,t,h in msgs:
     b+=f'<div class="m {k}{" f" if first else ""}"><span class="t">{t}</span><span class="h">{h}{" "+tick if k=="out" else ""}</span></div>'
 html=f'''<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
-<style>*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1920px;overflow:hidden;font-family:Roboto,sans-serif;position:relative;background:#EFEAE2}}
+<style>*{{margin:0;box-sizing:border-box}}body{{width:900px;height:1600px;overflow:hidden;font-family:Roboto,sans-serif;position:relative;background:#EFEAE2}}
 .bg{{position:absolute;inset:0;opacity:.06;background-image:radial-gradient(#000 2px,transparent 2px),radial-gradient(#000 2px,transparent 2px);background-size:60px 60px;background-position:0 0,30px 30px}}
 .top{{position:absolute;top:0;left:0;right:0;height:250px;background:#008069;color:#fff;display:flex;align-items:flex-end;padding:0 36px 34px;gap:26px}}
 .top .ar{{font-size:54px;margin-bottom:14px}}
@@ -23,7 +23,7 @@ html=f'''<!doctype html><html><head><meta charset="utf-8">
 .e{{width:1.15em;height:1.15em;vertical-align:-0.2em}}
 .chat{{position:absolute;top:290px;left:34px;right:34px;display:flex;flex-direction:column}}
 .dia{{align-self:center;background:#fff;color:#54656F;font-size:28px;padding:10px 26px;border-radius:14px;margin-bottom:24px;box-shadow:0 1px 1px rgba(0,0,0,.1)}}
-.m{{max-width:800px;padding:16px 22px 12px;border-radius:18px;font-size:40px;line-height:1.3;color:#111B21;margin-top:8px;box-shadow:0 1px 1px rgba(0,0,0,.13);display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 18px}}
+.m{{max-width:700px;padding:16px 22px 12px;border-radius:18px;font-size:40px;line-height:1.3;color:#111B21;margin-top:8px;box-shadow:0 1px 1px rgba(0,0,0,.13);display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 18px}}
 .m.f{{margin-top:22px}}
 .in{{background:#fff;align-self:flex-start}}.out{{background:#D9FDD3;align-self:flex-end}}
 .in.f{{border-top-left-radius:0}}.out.f{{border-top-right-radius:0}}
