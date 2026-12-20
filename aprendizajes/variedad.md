@@ -17,3 +17,11 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 - Formato **antes/después**, **reto** ("adivina cuál cuesta $6.000"), **POV**, **pregunta en la calle**, **ranking**.
 - Transiciones distintas: cortes al ritmo, zoom, barrido, letra por letra.
 - Videos de referencia que mande Moisés: guardarlos en `referencias/` y anotar qué tomar de cada uno.
+
+## Historias (registro aparte)
+| Fecha | Pieza | Paleta que mandó | Formato | Estilo |
+|---|---|---|---|---|
+| 2026-12-16 al 22 | Historias programadas viejas | — | 2 imágenes repetidas 5 veces | **Error: repetir cansa. No volver a programar la misma imagen más de 1 vez por semana.** |
+| 2026-12-20 | Regalos pa' cada bolsillo | crema + vino (claro) | escalera de precios | tarjetas blancas, Salmita feliz |
+| 2026-12-21 | Faltan 3 días | vino intenso + champaña | cuenta regresiva gigante | número 3 enorme, Salmita sorprendida |
+| 2026-12-22 | ¿Quién de tu combo…? | negro + dorado | chat de WhatsApp | burbujas de chat, Salmita guiño, "Mándaselo" |
