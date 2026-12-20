@@ -11,3 +11,5 @@ con la solución que funcionó. Así el próximo video no repite el error.
 | 2026-12-19 | Se abrió ElevenLabs en una ventana aparte de Chrome y Moisés no la veía. | Al usar su Chrome, decirle claro en qué ventana/pestaña quedó (es un grupo de pestañas aparte). |
 | 2026-12-19 | El video de 7,8 MB no se pudo subir al Drive (límite ~7,5 MB por envío) para que Metricool lo tomara. | Exportar los videos para redes ya comprimidos (`-crf 23`, quedan de 3-4 MB y se ven igual). |
 | 2026-12-19 | Plan gratis de ElevenLabs = sin uso comercial. | Recordarlo una vez por video. Starter a US$1 el primer mes hasta el 29-dic. |
+
+- **2026-12-20 · Chat falso que no parecía WhatsApp.** Moisés pidió que el chat se vea como WhatsApp de verdad: barra verde #008069, fondo #EFEAE2, burbujas blancas (entran) y #D9FDD3 (salen), chulitos azules, hora pequeña, y **emojis estilo iPhone** (PNG de Apple de `raw.githubusercontent.com/iamcal/emoji-data/master/img-apple-160/<código>.png`; el Chrome del servidor pinta emojis de Android). Plantilla: `contenido/historias/2026-12-20-al-22/generar-chat-whatsapp.py`. Ojo con las fechas dentro del texto (decía "ya es el 24" y sale el 22).
