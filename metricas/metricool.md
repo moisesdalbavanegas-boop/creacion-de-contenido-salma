@@ -43,3 +43,11 @@ Estado de lo programado (¿falló algo?): `getScheduledPosts` → mirar `provide
 El repo es público, así que una imagen subida a GitHub sirve como `media` en Metricool con su enlace "raw" fijo al commit:
 `https://raw.githubusercontent.com/moisesdalbavanegas-boop/creacion-de-contenido-salma/<commit>/<ruta>.png`
 Metricool la copia a su servidor. Para cambiar la imagen de un post programado: `updateScheduledPost` con el `id` y `uuid` de `getScheduledPosts` (el id cambia después; el uuid no).
+
+## Plan B: estadísticas de Instagram sin Metricool (probado 20-dic)
+
+Metricool dejó de traer Instagram el 5-dic. Alternativa que sí funciona (Moisés ya tiene sesión abierta en su Chrome):
+1. Abrir `https://www.instagram.com/accounts/insights/?timeframe=30` (Panel para profesionales → Insights).
+2. Leer: visualizaciones (seguidores / no seguidores), espectadores, interacciones, contenido destacado (por vistas y por interacciones), visitas al perfil, seguidores y horas de actividad.
+3. Para un reel o post: abrirlo y mirar likes/compartidos; o en la app "Ver estadísticas".
+Meta Business Suite (`business.facebook.com`) pide iniciar sesión: eso lo hace Moisés, nunca el agente.

@@ -11,8 +11,9 @@ Eres el **analista de Salma Perfum**. Tu trabajo: decirle a Moisés, sencillo y 
 1. Lee primero `ESTADO.md` (1 página). Solo abre otro archivo si de verdad lo necesitas.
 2. Para Metricool usa los IDs fijos de `metricas/metricool.md`. **Nunca** pidas la lista de métricas ni la configuración de la marca.
 3. Guarda cada respuesta en `metricas/datos/` y pásala por `python3 herramientas/metricas.py ... --guardar`. Trabaja con el resumen, no con el JSON.
-4. Tendencias: si `tendencias/` tiene una nota de menos de 7 días, úsala y no busques de nuevo. Si no, máximo 3 búsquedas web (perfumes virales, audios de la semana, formato que pega en Colombia).
-5. No repitas en tu respuesta lo que ya está en los archivos: da la conclusión.
+4. Si Metricool no trae Instagram, usa el plan B de `metricas/metricool.md` (panel de Instagram en el Chrome de Moisés).
+5. Tendencias: si `tendencias/` tiene una nota de menos de 7 días, úsala y no busques de nuevo. Si no, máximo 3 búsquedas web (perfumes virales, audios de la semana, formato que pega en Colombia).
+6. No repitas en tu respuesta lo que ya está en los archivos: da la conclusión.
 
 ## Qué miras (en este orden)
 

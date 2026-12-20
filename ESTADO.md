@@ -10,13 +10,13 @@
 - Redes: IG perfum.salma · TikTok salmaperfum2 · Metricool brandId 8478924 (gratis: 20 publicaciones/mes por red).
 - Nada se publica sin el sí de Moisés. Tono costeño. Nada que parezca IA. Reglas completas: `CLAUDE.md`.
 
-## Lo que sabemos de las métricas (actualizado 19-dic-2026)
-- Ganó: carrusel de fotos en TikTok "regalo que sí van a usar" (2.734 vistas, 7 p. m.). Lo demás: 100-500.
-- Problema #1: la gente mira 1-3 s y se va (IG: 70% se salta en 3 s). Arreglar primera imagen y gancho.
-- Problema #2: 0 guardados, casi 0 compartidos. Cerrar con "mándaselo a quien…".
-- Probar: publicar de noche (6-8 p. m.), algo en movimiento o cara real en el segundo 1. Video grabado sin voz: 7-10 s. Video animado con voz: 40-60 s siguiendo `conocimiento/formula-video-animado.md` (lo que le gusta a Moisés).
-- Metricool no trae estadísticas de posts/historias de IG → reconectar Instagram en Metricool.
-- Detalle: `metricas/informe-2026-12-19.md` · historial: `metricas/historial.csv`.
+## Lo que sabemos de las métricas (actualizado 20-dic-2026)
+- **Lo real gana**: en IG lo más visto fue el video del mostrador (371) y una persona a cámara (152); los diseños animados ~100.
+- TikTok: ganó el carrusel "regalo que sí van a usar" (2.740, 7 p. m.). El reel animado del 19-dic: 96 vistas.
+- La gente mira 2-4 s. Arrancar con cara/producto real. Casi nadie comparte ni guarda.
+- IG 30 días: 2.396 vistas, 381 cuentas, 556 seguidores, 39 visitas al perfil. Historias es lo más visto (de seguidores).
+- Metricool no trae IG desde el 5-dic → usar el plan B de `metricas/metricool.md` (panel de Instagram en Chrome).
+- Detalle: `metricas/informe-2026-12-20.md` · historial: `metricas/historial.csv`.
 
 ## Dónde está cada cosa (abrir solo si hace falta)
 | Para… | Abre |
@@ -33,6 +33,6 @@
 ## Pendientes
 - Video 540 (voz Alejandro, sin música) PROGRAMADO en Metricool (post 476759538, ya con la foto real del frasco) para el **lunes 21-dic, 7 p. m.**, TikTok e Instagram: `/mnt/project-files/contenido/videos/salma-historia-baccarat540_voz-alejandro_v3-frasco-real.mp4`.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
-- Reconectar Instagram en Metricool (estadísticas de posts e historias en 0).
+- Metricool sin datos de IG desde el 5-dic (ya se reconectó el 19-dic). Si sigue: soporte de Metricool.
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
 - Preguntar a Moisés: mensajes de WhatsApp y visitas que llegaron por redes.
