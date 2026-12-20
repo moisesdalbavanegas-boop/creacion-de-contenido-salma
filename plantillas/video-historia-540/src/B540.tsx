@@ -35,25 +35,10 @@ const Escena: React.FC<{k:Key; t:number; children:(lt:number)=>React.ReactNode}>
 };
 
 // ---------- Dibujos ----------
-const FrascoBase: React.FC<{w:number; liquido?:string; brillo?:number}> = ({w, liquido='#E0503F', brillo=0}) => (
-  <svg width={w} height={w*1.35} viewBox="0 0 400 540">
-    <defs>
-      <linearGradient id="cr" x1="0" x2="1"><stop offset="0" stopColor="#fff" stopOpacity=".85"/><stop offset=".25" stopColor="#fff" stopOpacity=".25"/><stop offset=".75" stopColor="#fff" stopOpacity=".15"/><stop offset="1" stopColor="#fff" stopOpacity=".7"/></linearGradient>
-      <linearGradient id="liq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={liquido} stopOpacity=".75"/><stop offset="1" stopColor="#8E0E1C" stopOpacity=".95"/></linearGradient>
-      <linearGradient id="tapa" x1="0" x2="1"><stop offset="0" stopColor="#F3D6A0"/><stop offset=".5" stopColor="#D9A35E"/><stop offset="1" stopColor="#9C6A2E"/></linearGradient>
-    </defs>
-    <rect x="135" y="20" width="130" height="110" rx="10" fill="url(#tapa)"/>
-    <rect x="160" y="128" width="80" height="34" fill="#C9A06A"/>
-    <path d="M70 175 L330 175 L360 205 L360 495 L330 525 L70 525 L40 495 L40 205 Z" fill="url(#liq)"/>
-    <path d="M70 175 L330 175 L360 205 L360 495 L330 525 L70 525 L40 495 L40 205 Z" fill="url(#cr)" stroke="#fff" strokeOpacity=".9" strokeWidth="5"/>
-    <path d="M70 200 L95 200 L95 500 L70 500 Z" fill="#fff" opacity=".35"/>
-    <text x="200" y="380" textAnchor="middle" fontFamily="Playfair" fontWeight={900} fontSize="74" fill="#fff" opacity=".9">540</text>
-    <path d="M300 205 L330 205 L330 480 L300 500 Z" fill="#fff" opacity=".18"/>
-    <path d="M58 210 L58 490" stroke="#fff" strokeWidth="3" opacity=".6"/>
-    <rect x="150" y="300" width="100" height="1.5" fill="#fff" opacity=".7"/>
-    <text x="200" y="420" textAnchor="middle" fontFamily="Poppins" fontWeight={600} fontSize="17" letterSpacing="5" fill="#fff" opacity=".85">INSPIRADO</text>
-    <rect x="40" y="175" width="320" height="350" fill="#fff" opacity={brillo}/>
-  </svg>
+const FrascoBase: React.FC<{w:number; liquido?:string; brillo?:number}> = ({w, brillo=0}) => (
+  <div style={{width:w, height:w*1.35, display:'flex', justifyContent:'center'}}>
+    <Img src={staticFile('frasco540.png')} style={{height:'100%', width:'auto', filter:`brightness(${1+brillo*1.5}) drop-shadow(0 ${w*0.03}px ${w*0.05}px rgba(60,10,15,.25))`}}/>
+  </div>
 );
 // Frasco "de estudio": sombra suave y reflejo en el piso, como foto de producto
 const Frasco: React.FC<{w:number; liquido?:string; brillo?:number; reflejo?:boolean}> = ({w, liquido, brillo, reflejo=true}) => (
