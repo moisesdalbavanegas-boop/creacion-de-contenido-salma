@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.4 · 2026-12-20
+- Motor 3D (Three.js en Remotion) con plantilla del video 'dónde ponerse el perfume', revisor de cuadros dañados (herramientas/revisar_cuadros.py) y ayudante revisor de video
+
 ## v1.3 · 2026-12-20
 - Foto real del frasco en los videos de historia (quitar fondo), truco para subir mp4 a Metricool desde el repo, y regla: avisar a Moisés la versión en cada actualización
 

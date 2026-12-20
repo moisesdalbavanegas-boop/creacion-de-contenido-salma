@@ -51,3 +51,8 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Moisés aprobó el video y mandó la foto real del Baccarat Rouge 540. Se quitó el fondo y reemplazó el dibujo en las 6 escenas donde sale el frasco (v3).
 - Programado en Metricool: lunes 21-dic 7 p. m., Reel IG + TikTok (post 476759538).
 - Moisés pide: anotar siempre lo aprendido, avisarle en un mensaje la versión de cada actualización, aprovechar el super agente y crear subagentes si hace falta para videos mucho mejores.
+
+## 2026-12-20 (noche) · Video 3D "dónde ponerse el perfume" (v1.4)
+- Referencia: Harue perfumes (Dg0GF3whVEX). Se tomó la forma de explicar con objetos que se transforman; tema, colores y dibujos son nuestros. Moisés pidió Salmita, antebrazos y "no le niegues atomizaciones".
+- Motor nuevo: Three.js dentro de Remotion. Primer uso de un ayudante revisor (subagente) que miró la hoja de cuadros: 12 detalles corregidos.
+- Archivo: /mnt/project-files/contenido/videos/salma-donde-ponerse-perfume_voz-alejandro_v1.mp4 (48,5 s, 4,8 MB). Pendiente aprobación de Moisés y hora (mejor hora de la mañana).
