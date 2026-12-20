@@ -1,6 +1,6 @@
 # Borrador · Video animado "¿Por qué el Baccarat Rouge se llama 540?" (historia)
 
-**Estado:** guion para que Moisés lo apruebe. Todavía no se ha hecho el video.
+**Estado:** guion aprobado por Moisés ("Dale anímalo", 20-dic). Video hecho: `contenido/videos/salma-historia-baccarat540_voz-angela.mp4` y `_solo-musica.mp4` (carpeta del proyecto). Falta su visto bueno para publicar. Fuente: `plantillas/video-historia-540/`.
 **Por qué este:** Moisés quiere un video que cuente una historia, estilo Lummen, **con un perfume que sí maneja** (`conocimiento/catalogo-perfumes.md`). El Baccarat Rouge 540 está en el catálogo (unisex), es el más viral de TikTok (todo el mundo lo ha oído nombrar: regla 1 del video de tips) y tiene una historia real con oro, horno y frascos agotados.
 Reemplaza la primera idea (Chanel N°5), que no está en el catálogo.
 **Fórmula:** `conocimiento/formula-video-animado.md`. Gancho 96/100 en `herramientas/gancho.py`. Unos 50 s (143 palabras a ritmo de Angela).
@@ -28,5 +28,5 @@ Reemplaza la primera idea (Chanel N°5), que no está en el catálogo.
 
 **Estilo:** rojo profundo + dorado sobre fondo crema/champaña (variar: los dos últimos videos fueron negro + dorado). Cristal con brillos y reflejos debajo del frasco. Playfair para títulos, Poppins para subtítulos palabra por palabra arriba.
 **Música:** cuerdas suaves y elegantes generadas por código; el audio en tendencia se pone desde la app.
-**Texto del post (borrador):** ¿Sabías por qué se llama 540? ❤️‍🔥 Cuéntanos si ya lo oliste 👇 y mándaselo a esa amiga que siempre huele rico y no dice a qué. Ven a oler nuestra versión inspirada en la Galería Popular, locales G135 y G136, o escríbenos al WhatsApp 315 835 5822. #baccaratrouge540 #perfumes #valledupar #perfumetok #salmaperfum
+**Texto del post (borrador):** ¿Sabías por qué se llama 540? ❤️‍🔥 Cuéntanos si ya lo oliste 👇 y mándaselo a esa amiga que siempre huele rico y no dice a qué. Ven a oler nuestra versión inspirada en la Galería Popular, locales G135 y G136, o escríbenos al WhatsApp 315 835 5822. #Valledupar #PerfumesValledupar #SalmaPerfum #PerfumeTok (sin hashtags de la marca original: regla de `conocimiento/marca.md`)
 **Publicar:** TikTok e Instagram a las 7 p. m.

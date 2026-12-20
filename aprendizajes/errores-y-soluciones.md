@@ -11,3 +11,6 @@ con la solución que funcionó. Así el próximo video no repite el error.
 | 2026-12-19 | Se abrió ElevenLabs en una ventana aparte de Chrome y Moisés no la veía. | Al usar su Chrome, decirle claro en qué ventana/pestaña quedó (es un grupo de pestañas aparte). |
 | 2026-12-19 | El video de 7,8 MB no se pudo subir al Drive (límite ~7,5 MB por envío) para que Metricool lo tomara. | Exportar los videos para redes ya comprimidos (`-crf 23`, quedan de 3-4 MB y se ven igual). |
 | 2026-12-19 | Plan gratis de ElevenLabs = sin uso comercial. | Recordarlo una vez por video. Starter a US$1 el primer mes hasta el 29-dic. |
+| 2026-12-20 | Para usar la voz de Angela había que pedirle a Moisés que bajara el mp3 y lo mandara. | Se genera en la página (Chrome de Moisés) y se trae por la API: `GET /v1/history` y `GET /v1/history/<id>/audio`. No le toca hacer nada. |
+| 2026-12-20 | Al mezclar con `-shortest` el video se cortaba donde terminaba la voz (se perdía el final). | Poner `apad` a la voz, `duration=shortest` en amix y `-t` con la duración del video. |
+| 2026-12-20 | El caption llevaba el hashtag de la marca original (#baccaratrouge540) y el manual lo prohíbe. | Solo hashtags propios y de tema (#PerfumeTok). |
