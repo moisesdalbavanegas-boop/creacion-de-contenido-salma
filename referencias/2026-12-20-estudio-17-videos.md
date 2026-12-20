@@ -31,3 +31,7 @@ Además: muestra números que suben (60 mil → 10,5 M) como prueba.
 
 ## Lo que NO copiamos
 Sus frases exactas, su música, sus personajes ni sus marcas. Varios de estos videos se hacen con IA (lo dicen ellos mismos); nosotros hacemos el motion con **fotos reales de los frascos recortadas** + dibujos vectoriales + Salmita, para que no parezca IA.
+
+## Video 18 (DghtUADlbeF, Lummen · Good Girl), mandado aparte: "házmelo similar pero que no parezca copia"
+Cuadros en `referencias/2026-12-20/lummen-good-girl.png`. Lo que tiene: foto del frasco al centro sobre fondo claro con un halo del color de cada ítem; título grande con una barra de color detrás; 4 íconos en círculos blancos alrededor del frasco; notas abajo con su nombre y un medidor de "intensidad"; ondas detrás del frasco; sello "¿EQUIVOCADO?"; resumen final en tarjetas; sonidos sutiles en cada cosa que aparece.
+Cómo lo hicimos distinto (video 540 v2): cinta inclinada que barre (no barra recta), íconos que GIRAN en órbita, medidor hecho de gotitas, reflejo del frasco en el piso, escenas oscuras de horno intercaladas, Salmita, y diseño de sonido propio (`plantillas/video-historia-540/efectos.py`).

@@ -14,3 +14,7 @@ con la solución que funcionó. Así el próximo video no repite el error.
 | 2026-12-20 | Para usar la voz de Angela había que pedirle a Moisés que bajara el mp3 y lo mandara. | Se genera en la página (Chrome de Moisés) y se trae por la API: `GET /v1/history` y `GET /v1/history/<id>/audio`. No le toca hacer nada. |
 | 2026-12-20 | Al mezclar con `-shortest` el video se cortaba donde terminaba la voz (se perdía el final). | Poner `apad` a la voz, `duration=shortest` en amix y `-t` con la duración del video. |
 | 2026-12-20 | El caption llevaba el hashtag de la marca original (#baccaratrouge540) y el manual lo prohíbe. | Solo hashtags propios y de tema (#PerfumeTok). |
+| 2026-12-20 | A Moisés no le gustó la canción de fondo del 540. | Por ahora **sin música**: solo voz + efectos sutiles (pops, clinks, tic-tac, brillos) sincronizados con lo que entra en pantalla. |
+| 2026-12-20 | No quiere la palabra "eche" en los guiones. | No usar "eche" (sí "ajá", "mi vida"). |
+| 2026-12-20 | Moisés escogió la voz **Alejandro - locutor de radio colombiano** (sDSHR4NP2A6Ol4x03K76) para los videos con energía. | En la página: buscar "Alejandro Energetic Colombian Radio" → Usar; etiqueta [enérgico]. Se trae por /v1/history igual que Angela. |
+| 2026-12-20 | Al reemplazar texto con Python se usó un pedazo vacío y se dañó el archivo (cada letra repetida). | Usar reemplazos que verifiquen que el texto aparece exactamente 1 vez (`assert s.count(a)==1`). La copia del repo salvó el trabajo. |

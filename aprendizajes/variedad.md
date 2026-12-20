@@ -11,6 +11,7 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 | 2026-12-14 | Presentación de Salmita | negro + dorado | personaje presentándose, 17 s | Remotion, Salmita animada | Angela (prueba) |
 | 2026-12-19 | ¿Pa' quién es el regalo? | negro + dorado, tarjetas | lista numerada / guía, 28,7 s | `plantillas/video-pa-quien-es` | Angela |
 | 2026-12-20 | ¿Por qué el Baccarat Rouge se llama 540? | rojo cristal + crema, alternando con escenas oscuras de horno | historia narrada, 53 s, 12 escenas con zoom | `plantillas/video-historia-540` | Angela |
+| 2026-12-20 | 540 v2 (estilo foto de producto) | claro con halos rojos/dorados + escenas de horno | historia, 53 s, órbita de íconos, cintas, medidor | `plantillas/video-historia-540` v2 | Alejandro (radio), sin música |
 
 ## Ideas para los próximos (para no caer en lo mismo)
 - Fondo **crema/champaña** claro con letras vino (contraste con los dos oscuros que ya salieron).
