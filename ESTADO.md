@@ -31,7 +31,7 @@
 | Volver a una versión | `bash scripts/version.sh lista` / `volver vX.Y` |
 
 ## Pendientes
-- Video 540 (voz Alejandro, sin música) PROGRAMADO en Metricool (post 476759538, ya con la foto real del frasco) para el **lunes 21-dic, 7 p. m.**, TikTok e Instagram: `/mnt/project-files/contenido/videos/salma-historia-baccarat540_voz-alejandro_v3-frasco-real.mp4`.
+- Video 540 (voz Alejandro, sin música) PROGRAMADO en Metricool (post 477132001, ya con la foto real del frasco) para el **lunes 21-dic, 10 a. m.** (mejor hora de la mañana según Metricool; Moisés no lo quería tan tarde), TikTok e Instagram: `/mnt/project-files/contenido/videos/salma-historia-baccarat540_voz-alejandro_v3-frasco-real.mp4`.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Reconectar Instagram en Metricool (estadísticas de posts e historias en 0).
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
