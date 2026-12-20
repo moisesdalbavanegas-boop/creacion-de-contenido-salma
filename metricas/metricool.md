@@ -37,3 +37,9 @@ Estado de lo programado (¿falló algo?): `getScheduledPosts` → mirar `provide
 - 19-dic-2026: los posts del feed y las historias de IG SÍ se publicaron (lo dice `getScheduledPosts`),
   pero Metricool devuelve 0 filas de estadísticas para ellos. Revisar si en Metricool la cuenta de
   Instagram está conectada como profesional y con permisos de estadísticas (reconectar si hace falta).
+
+## Subir imágenes a Metricool (probado 20-dic)
+
+El repo es público, así que una imagen subida a GitHub sirve como `media` en Metricool con su enlace "raw" fijo al commit:
+`https://raw.githubusercontent.com/moisesdalbavanegas-boop/creacion-de-contenido-salma/<commit>/<ruta>.png`
+Metricool la copia a su servidor. Para cambiar la imagen de un post programado: `updateScheduledPost` con el `id` y `uuid` de `getScheduledPosts` (el id cambia después; el uuid no).
