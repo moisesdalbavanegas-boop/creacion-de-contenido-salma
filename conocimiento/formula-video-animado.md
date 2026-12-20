@@ -35,4 +35,4 @@ Leer antes de escribir un guion de video animado o explicativo. Detalle de cada 
 - Frascos: **fotos reales** del local recortadas (Canva/Adobe quitan fondo), no frascos inventados por IA.
 - Salmita puede ser la narradora o aparecer en el cierre.
 - Preparados: decir "inspirado en" / "versión de Salma"; **nunca** decir que es el original.
-- Voz Angela (ElevenLabs) o la de Moisés. Tono costeño: "ajá", "mi vida", "eche".
+- Voz: Alejandro (locutor de radio, energía) o Angela (ElevenLabs), o la de Moisés. Tono costeño: "ajá", "mi vida" (nunca "eche"). Sin música de fondo por ahora: solo voz + efectos sutiles en cada cosa que entra.
