@@ -20,3 +20,11 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 - Transiciones distintas: cortes al ritmo, zoom, barrido, letra por letra.
 - Videos de referencia que mande Moisés: guardarlos en `referencias/` y anotar qué tomar de cada uno.
 - 20-dic: estilos sacados de los videos de referencia (ver `conocimiento/formula-video-animado.md` §3): 3D brillante con frasco al centro, un color por ítem, tragamonedas/juego, pixel art, siluetas con estela de olor, pizarra crema con tarjetas tipo app.
+
+## Historias (registro aparte)
+| Fecha | Pieza | Paleta que mandó | Formato | Estilo |
+|---|---|---|---|---|
+| 2026-12-16 al 22 | Historias programadas viejas | — | 2 imágenes repetidas 5 veces | **Error: repetir cansa. No volver a programar la misma imagen más de 1 vez por semana.** |
+| 2026-12-20 | Regalos pa' cada bolsillo | crema + vino (claro) | escalera de precios | tarjetas blancas, Salmita feliz |
+| 2026-12-21 | Faltan 3 días | vino intenso + champaña | cuenta regresiva gigante | número 3 enorme, Salmita sorprendida |
+| 2026-12-22 | ¿Quién de tu combo…? | colores de WhatsApp (verde, crema) | chat real entre 2 amigas | captura pequeña del chat dentro de un celular inclinado, sobre diseño negro con verde WhatsApp y dorado, emojis iPhone, Salmita guiño, "Mándaselo" |
