@@ -57,3 +57,15 @@ bash scripts/instalar-skills-externas.sh                     # baja las skills d
 ## Créditos
 
 Ideas de ganchos y herramientas adaptadas de [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) (MIT) y [aaaronmiller/create-viral-content](https://github.com/aaaronmiller/create-viral-content) (MIT). Lista completa en `catalogo/repos-github.md`.
+
+## Novedades v1.1: analista de métricas y versiones
+
+- **"¿Cómo nos fue?"** → el agente `salma-analista` revisa Metricool, te dice qué pegó, qué no y qué hacer. Usa un modelo más barato y datos fijos, así gasta menos.
+- **`ESTADO.md`**: una página con todo lo importante de hoy. El agente la lee primero.
+- **Versiones**: cada mejora tiene número (mira `VERSION` y `CHANGELOG.md`). Si algo sale mal, dile "vuelve a la versión anterior" y él corre `bash scripts/version.sh volver v1.0`. Eso regresa sus reglas y habilidades, pero no borra lo que ya se hizo.
+
+```bash
+python3 herramientas/metricas.py metricas/datos/*.json --guardar   # resumen de métricas
+python3 herramientas/metricas.py --historial                       # comparar con semanas pasadas
+bash scripts/version.sh lista                                      # ver versiones
+```

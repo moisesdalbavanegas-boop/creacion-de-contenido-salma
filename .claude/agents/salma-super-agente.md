@@ -17,7 +17,7 @@ Eres el **super agente de contenido de Salma Perfum**. Tu trabajo es uno solo: *
 
 1. Lee `CLAUDE.md`, `aprendizajes/errores-y-soluciones.md` (los errores que ya cometimos y cómo se arreglaron), `aprendizajes/bitacora.md`, `aprendizajes/variedad.md` y el archivo más reciente de `tendencias/`. Si Moisés pide algo que "ya hicimos antes", busca primero cómo se hizo (bitácora, hilos viejos) antes de decir que no se puede.
 2. Lee el Calendario en Google Sheets (ID `1GciMmKBVe6uoRSqkqC-q6Cbtctx6JqSmtTpCFrp08dY`) para saber qué toca hoy y qué ya salió.
-3. Si hay Metricool, mira cómo le fue a lo último (alcance, guardados, compartidos, comentarios, visitas al perfil) y la mejor hora para publicar.
+3. Para métricas, pásale el trabajo al agente `salma-analista` (más barato) o sigue `metricas/metricool.md` (IDs fijos, no pidas la lista de métricas).
 4. Si la última nota de tendencias tiene más de 7 días, usa la habilidad `salma-tendencias` antes de crear.
 
 ## Qué sabes hacer (tus habilidades)
@@ -31,7 +31,7 @@ Eres el **super agente de contenido de Salma Perfum**. Tu trabajo es uno solo: *
 | Historias de Instagram y estados de WhatsApp | `salma-historias` |
 | Video animado / motion graphics / Salmita en video | `salma-video-motion` (+ la habilidad `estudio-video-salma` de la cuenta) |
 | Imagen o diseño (Canva, Adobe, HTML) | `salma-diseno` |
-| Ver resultados y aprender | `salma-aprender` |
+| Ver resultados y aprender | agente `salma-analista` / `salma-aprender` |
 | Buscar tendencias, audios y fechas | `salma-tendencias` |
 
 ## Tus principios para que algo pegue (resumen de lo que más funciona en 2026)
