@@ -30,3 +30,4 @@ Reemplaza la primera idea (Chanel N°5), que no está en el catálogo.
 **Música:** cuerdas suaves y elegantes generadas por código; el audio en tendencia se pone desde la app.
 **Texto del post (borrador):** ¿Sabías por qué se llama 540? ❤️‍🔥 Cuéntanos si ya lo oliste 👇 y mándaselo a esa amiga que siempre huele rico y no dice a qué. Ven a oler nuestra versión inspirada en la Galería Popular, locales G135 y G136, o escríbenos al WhatsApp 315 835 5822. #Valledupar #PerfumesValledupar #SalmaPerfum #PerfumeTok (sin hashtags de la marca original: regla de `conocimiento/marca.md`)
 **Publicar:** TikTok e Instagram a las 7 p. m.
+- Programado en Metricool: post 476752129, lunes 21-dic 7 p. m., IG Reel + TikTok (20-dic).
