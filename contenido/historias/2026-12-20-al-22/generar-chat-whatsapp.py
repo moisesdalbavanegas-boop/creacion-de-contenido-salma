@@ -39,14 +39,13 @@ html=f'''<!doctype html><html><head><meta charset="utf-8">
 </style></head><body><div class="bg"></div>
 <div class="top"><span class="ar">←</span><div class="av">🎄</div><div><div class="nm">Mayra 🎄</div><div class="st">en línea</div></div><div class="ic"><svg width="56" height="40" viewBox="0 0 24 16"><path fill="#fff" d="M2 1h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm16 4 6-4v14l-6-4z"/></svg><svg width="44" height="44" viewBox="0 0 24 24"><path fill="#fff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span style="font-size:50px">⋮</span></div></div>
 <div class="chat"><div class="dia">HOY</div>{b}</div>
-<div class="over"><span class="q">¿Quién de tu combo deja el regalo <i>pa'l 24</i>? 👀</span><br><span class="s">Mándaselo ➜</span></div>
-<div id="m"></div>
+
 <div class="bar"><div class="inp">😊 &nbsp;Mensaje</div><div class="mic"><svg width="40" height="48" viewBox="0 0 20 24"><rect x="6" y="1" width="8" height="14" rx="4" fill="#fff"/><path d="M3 11a7 7 0 0 0 14 0M10 18v4" stroke="#fff" stroke-width="2" fill="none"/></svg></div></div>
 <script>{JS}
-document.getElementById('m').innerHTML=salmita('guiño',{{halo:false}});</script></body></html>'''
+</script></body></html>'''
 import base64,re
 EM={'🎁':'1f381','😅':'1f605','😩':'1f629','🙌':'1f64c','🙏':'1f64f','💚':'1f49a','👀':'1f440','🎄':'1f384','😊':'1f60a'}
 for ch,c in EM.items():
     d=base64.b64encode(open(f'/tmp/emoji/{c}.png','rb').read()).decode()
     html=html.replace(ch,f'<img class="e" src="data:image/png;base64,{d}">')
-open('/tmp/hist/h3.html','w',encoding='utf-8').write(html)
+open('/tmp/hist/chat.html','w',encoding='utf-8').write(html)
