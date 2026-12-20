@@ -17,3 +17,4 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 - Formato **antes/después**, **reto** ("adivina cuál cuesta $6.000"), **POV**, **pregunta en la calle**, **ranking**.
 - Transiciones distintas: cortes al ritmo, zoom, barrido, letra por letra.
 - Videos de referencia que mande Moisés: guardarlos en `referencias/` y anotar qué tomar de cada uno.
+- 20-dic: estilos sacados de los videos de referencia (ver `conocimiento/formula-video-animado.md` §3): 3D brillante con frasco al centro, un color por ítem, tragamonedas/juego, pixel art, siluetas con estela de olor, pizarra crema con tarjetas tipo app.

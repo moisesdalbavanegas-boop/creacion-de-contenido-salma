@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.2 · 2026-12-20
+- Fórmula de video animado sacada de los 17 videos de referencia de Moisés
+
 ## v1.1 · 2026-12-20
 - Nuevo **analista de métricas** (`.claude/agents/salma-analista.md`), corre en un modelo más barato (Sonnet).
 - `herramientas/metricas.py`: convierte lo que da Metricool en un resumen de 15 líneas con diagnóstico y lo guarda en `metricas/historial.csv`.

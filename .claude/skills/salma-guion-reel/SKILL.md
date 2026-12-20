@@ -3,6 +3,8 @@ name: salma-guion-reel
 description: Usar para escribir el guion de un reel de Instagram o un TikTok de Salma Perfum, con gancho, texto en pantalla, tomas a grabar, tiempos y audio recomendado.
 ---
 
+> Si el reel es animado o explicativo con voz, sigue `conocimiento/formula-video-animado.md` (40-60 s, voz desde el segundo 0, lista o historia, resumen en 1 línea, "mándaselo a…").
+
 # Guion de reel / TikTok
 
 ## Estructura (15 a 35 segundos casi siempre)
