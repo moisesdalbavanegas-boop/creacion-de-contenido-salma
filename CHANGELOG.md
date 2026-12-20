@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.4 · 2026-12-20
+- Plan B de estadísticas de Instagram sin Metricool (panel profesional en Chrome) y reporte del 20-dic
+
 ## v1.3 · 2026-12-20
 - Foto real del frasco en los videos de historia (quitar fondo), truco para subir mp4 a Metricool desde el repo, y regla: avisar a Moisés la versión en cada actualización
 
