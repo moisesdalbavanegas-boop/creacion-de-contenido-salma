@@ -32,7 +32,7 @@
 
 ## Pendientes
 - Video 540 (voz Alejandro, sin música) PROGRAMADO en Metricool (post 477132001, ya con la foto real del frasco) para el **lunes 21-dic, 10 a. m.** (mejor hora de la mañana según Metricool; Moisés no lo quería tan tarde), TikTok e Instagram: `/mnt/project-files/contenido/videos/salma-historia-baccarat540_voz-alejandro_v3-frasco-real.mp4`.
-- Video 3D "dónde ponerse el perfume" (48,5 s, voz Alejandro) HECHO el 20-dic, falta que Moisés lo apruebe y escoger día (mejor hora de la mañana): `/mnt/project-files/contenido/videos/salma-donde-ponerse-perfume_voz-alejandro_v1.mp4`. Créditos de ElevenLabs casi agotados (~230).
+- Video "dónde ponerse el perfume": Moisés NO aprobó la v1 (no le gustó el maniquí). Se rehace con brazos ilustrados y más ciencia; guion nuevo en `/mnt/project-files/contenido/videos/muestras/guion-ciencia-perfume-dura.txt`. Falta voz: ElevenLabs sin créditos (preguntado: pagar Starter US$1 o esperar al 1-ene).
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Reconectar Instagram en Metricool (estadísticas de posts e historias en 0).
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
