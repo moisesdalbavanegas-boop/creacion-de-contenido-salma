@@ -31,7 +31,8 @@
 | Volver a una versión | `bash scripts/version.sh lista` / `volver vX.Y` |
 
 ## Pendientes
-- Moisés: aprobar el guion `contenido/borradores/2026-12-20-video-historia-baccarat540.md`.
+- Video 540 (voz Alejandro, sin música) APROBADO por Moisés el 20-dic para subir el **lunes 21-dic, 7 p. m.**, TikTok e Instagram: `/mnt/project-files/contenido/videos/salma-historia-baccarat540_voz-alejandro_v2.mp4`. Falta: foto real del frasco 540 (Moisés la va a mandar).
+- Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Reconectar Instagram en Metricool (estadísticas de posts e historias en 0).
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
 - Preguntar a Moisés: mensajes de WhatsApp y visitas que llegaron por redes.
