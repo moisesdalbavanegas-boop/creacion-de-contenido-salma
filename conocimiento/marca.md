@@ -22,7 +22,7 @@ El manual completo está en Google Drive, carpeta "Salma Perfum - Contenido rede
 
 ## Voz y tono
 
-- Cercano, alegre y costeño: "ajá", "mi vida", "eche", "qué nota", "¿y pa' quién es el regalo?".
+- Cercano, alegre y costeño: "ajá", "mi vida", "qué nota" (nunca "eche": pedido de Moisés 20-dic), "¿y pa' quién es el regalo?".
 - **Prohibido:** "parcero/parce", "bacano", "chimba", "¿qué más pues?" (paisa/rolo), y palabras de robot como "descubre", "sumérgete", "eleva tu experiencia", "experiencia única", "no te lo pierdas", "en el mundo de".
 - Hablar de tú. Frases cortas. Un emoji o dos, no diez.
 

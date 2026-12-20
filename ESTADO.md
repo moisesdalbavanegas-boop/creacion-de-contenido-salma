@@ -14,7 +14,7 @@
 - Ganó: carrusel de fotos en TikTok "regalo que sí van a usar" (2.734 vistas, 7 p. m.). Lo demás: 100-500.
 - Problema #1: la gente mira 1-3 s y se va (IG: 70% se salta en 3 s). Arreglar primera imagen y gancho.
 - Problema #2: 0 guardados, casi 0 compartidos. Cerrar con "mándaselo a quien…".
-- Probar: publicar de noche (6-8 p. m.), cara real en el segundo 1, video corto 7-10 s.
+- Probar: publicar de noche (6-8 p. m.), algo en movimiento o cara real en el segundo 1. Video grabado sin voz: 7-10 s. Video animado con voz: 40-60 s siguiendo `conocimiento/formula-video-animado.md` (lo que le gusta a Moisés).
 - Metricool no trae estadísticas de posts/historias de IG → reconectar Instagram en Metricool.
 - Detalle: `metricas/informe-2026-12-19.md` · historial: `metricas/historial.csv`.
 
@@ -25,10 +25,14 @@
 | Crear contenido | agente `salma-super-agente` y la habilidad que toque |
 | Errores ya resueltos | `aprendizajes/errores-y-soluciones.md` |
 | Variar diseños | `aprendizajes/variedad.md` |
+| Saber qué perfumes hay | `conocimiento/catalogo-perfumes.md` (solo nombrar esos) |
+| Hacer un video animado | `conocimiento/formula-video-animado.md` (de los 17 videos de referencia) |
 | Tendencias | el archivo más nuevo de `tendencias/` |
 | Volver a una versión | `bash scripts/version.sh lista` / `volver vX.Y` |
 
 ## Pendientes
+- Video 540 (voz Alejandro, sin música) PROGRAMADO en Metricool (post 476759538, ya con la foto real del frasco) para el **lunes 21-dic, 7 p. m.**, TikTok e Instagram: `/mnt/project-files/contenido/videos/salma-historia-baccarat540_voz-alejandro_v3-frasco-real.mp4`.
+- Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Reconectar Instagram en Metricool (estadísticas de posts e historias en 0).
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
 - Preguntar a Moisés: mensajes de WhatsApp y visitas que llegaron por redes.

@@ -10,7 +10,7 @@ Primero corre la habilidad de cuenta **`estudio-video-salma`** (instala Remotion
 ## Antes de empezar (obligatorio)
 
 - Lee `aprendizajes/errores-y-soluciones.md` y `aprendizajes/variedad.md`. El video nuevo debe cambiar al menos 2 de 3 cosas frente al anterior: paleta, formato y plantilla. Al terminar, agrega su fila en `variedad.md`.
-- Revisa `referencias/` por si Moisés mandó videos de ejemplo.
+- **Lee `conocimiento/formula-video-animado.md`** (guion, motion y estilo sacados de los 17 videos que le gustan a Moisés). Moisés quiere esa fluidez, ese motion y ese estilo. Revisa también `referencias/` por si mandó más.
 - Voz: Angela, generada en la página de ElevenLabs y montada con `herramientas/voz_elevenlabs.py --audio`.
 - Exporta para redes comprimido (`-crf 23`, 3-4 MB).
 

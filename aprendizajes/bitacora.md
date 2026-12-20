@@ -9,6 +9,15 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Moisés pidió: un super agente editor que aprenda de cada error al momento, variar colores/formatos/diseños y usar sus videos de referencia. Quedó en el agente, `aprendizajes/errores-y-soluciones.md`, `aprendizajes/variedad.md` y `referencias/`.
 - Medir el lunes: guardados y compartidos (es una guía pa' mandar).
 
+## 2026-12-20 · Estudio de los 17 videos de referencia de Moisés · v1.2
+
+- Moisés mandó 17 videos que le gustan por su fluidez, motion, estilo y guion (no por el tema).
+- Lo que tienen en común: voz desde el segundo 0, 40-60 s a unas 3 palabras por segundo, gancho con pregunta/error/mito, lista de 3-5 o historia, una sola escena que se transforma (casi sin cortes), subtítulos palabra por palabra arriba con la palabra clave resaltada, cierre con resumen + "mándaselo a…".
+- Corrección: decíamos "videos de 7-10 s". Eso vale para video grabado sin voz; para animado con voz, 40-60 s funciona si el gancho atrapa.
+- Video de tips (Resulta que): 1) tema que todos tienen, 2) primer segundo grande y en movimiento, 3) enséñalo, no lo cuentes.
+- Primer video propuesto: historia del Baccarat Rouge 540 (estilo Lummen), porque Moisés pidió usar solo perfumes que maneja (`conocimiento/catalogo-perfumes.md`). Borrador en `contenido/borradores/2026-12-20-video-historia-baccarat540.md`.
+- Detalle: `referencias/2026-12-20-estudio-17-videos.md` · fórmula: `conocimiento/formula-video-animado.md`.
+
 ## 2026-12-20 · Primer análisis de métricas (1-19 dic) · v1.1
 
 - Ganó: carrusel de fotos en TikTok "El regalo que sí van a usar" (2.734 vistas, casi todo de "Para ti"). Único publicado de noche (7 p. m.).
@@ -37,3 +46,8 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
   - Colores de video unificados con el manual (dorado `#D9A35E`, negro `#0B0806`); la habilidad vieja usaba otros.
   - Varias piezas del calendario cierran con "Escribir QUIERO al WhatsApp". En 2026 los llamados tipo "comenta PALABRA" pierden alcance; en el WhatsApp no aplica igual, pero mejor variar con una pregunta real ("¿pa' quién sería el tuyo?").
 - Confirmado por Moisés: originales a $250.000 estándar; algunos a $200.000 según margen (ej. Mandarin Sky). Moisés va a mandar videos e ideas de referencia para inspirarse.
+
+## 2026-12-20 (madrugada) · Video 540 con frasco real (v1.3)
+- Moisés aprobó el video y mandó la foto real del Baccarat Rouge 540. Se quitó el fondo y reemplazó el dibujo en las 6 escenas donde sale el frasco (v3).
+- Programado en Metricool: lunes 21-dic 7 p. m., Reel IG + TikTok (post 476759538).
+- Moisés pide: anotar siempre lo aprendido, avisarle en un mensaje la versión de cada actualización, aprovechar el super agente y crear subagentes si hace falta para videos mucho mejores.
