@@ -1,0 +1,16 @@
+# Versiones del super agente
+
+Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
+(o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
+
+## v1.1 · 2026-12-20
+- Nuevo **analista de métricas** (`.claude/agents/salma-analista.md`), corre en un modelo más barato (Sonnet).
+- `herramientas/metricas.py`: convierte lo que da Metricool en un resumen de 15 líneas con diagnóstico y lo guarda en `metricas/historial.csv`.
+- `metricas/metricool.md`: IDs fijos de Metricool (ya no se piden cada vez → ahorra tokens).
+- `ESTADO.md`: una sola página con lo que hay que saber hoy. Se lee primero, en vez de 10 archivos.
+- Sistema de versiones (`VERSION`, este archivo, `scripts/version.sh` y copias en `versiones/`).
+- Incluye lo del video del regalo con voz de Angela (editor que aprende de errores, variedad de diseños, referencias).
+- Primer análisis real de diciembre en `metricas/informe-2026-12-19.md`.
+
+## v1.0 · 2026-12-19
+- Arranque: reglas, super agente, 9 habilidades, conocimiento, herramientas de revisión, catálogo, rutinas, Salmita.

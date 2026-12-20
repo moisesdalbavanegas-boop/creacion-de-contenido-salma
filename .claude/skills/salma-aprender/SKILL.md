@@ -15,7 +15,7 @@ description: Usar para revisar cómo le fue a las publicaciones de Salma Perfum 
 
 ## Pasos
 
-1. En Metricool, saca las métricas de los últimos 7 días de Instagram (posts del feed, reels e historias por separado) y TikTok. Si un formato sale en 0, revisa los otros antes de concluir.
+1. Con los IDs fijos de `metricas/metricool.md` (no pidas la lista de métricas), saca los últimos 7 días: TikTok, IG reels, IG posts del feed e IG historias (4 llamadas). Guarda cada respuesta en `metricas/datos/` y corre `python3 herramientas/metricas.py metricas/datos/<archivos> --guardar`. Trabaja con ese resumen. Si un formato sale en 0, revisa `getScheduledPosts` antes de concluir (puede que falló o que Metricool no trae sus datos).
 2. Arma un ranking: la mejor y la peor pieza de la semana, y por qué crees que pasó (gancho, hora, formato, tema).
 3. Pide la mejor hora para publicar en cada red.
 4. Escribe en `aprendizajes/bitacora.md` (arriba, lo más nuevo):
@@ -30,4 +30,5 @@ description: Usar para revisar cómo le fue a las publicaciones de Salma Perfum 
 ```
 
 5. Copia el resumen en la pestaña `Aprendizajes` del Sheet (fecha, pieza, red, métrica clave, lección, acción).
-6. Cuéntale a Moisés en 3 frases sencillas: qué pegó, qué no, y qué vamos a hacer distinto.
+6. Actualiza la sección de métricas de `ESTADO.md`.
+7. Cuéntale a Moisés en 3 frases sencillas: qué pegó, qué no, y qué vamos a hacer distinto.

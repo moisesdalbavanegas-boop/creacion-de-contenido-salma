@@ -2,6 +2,22 @@
 
 Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después de revisar resultados (habilidad `salma-aprender`). La copia corta va en la pestaña "Aprendizajes" del Sheet.
 
+## 2026-12-19 · Publicado "¿Pa' quién es el regalo?" con Angela
+
+- Moisés escogió la voz de **Angela** (las gringas de fábrica no le gustaron). Se generó en la página de ElevenLabs y se montó con `voz_elevenlabs.py --audio`.
+- Programado en Metricool: Reel de Instagram + TikTok, hoy 19-dic 6:15 p. m. (6 p. m. es la mejor hora del sábado en las dos redes). Marcado como contenido con IA por la voz.
+- Moisés pidió: un super agente editor que aprenda de cada error al momento, variar colores/formatos/diseños y usar sus videos de referencia. Quedó en el agente, `aprendizajes/errores-y-soluciones.md`, `aprendizajes/variedad.md` y `referencias/`.
+- Medir el lunes: guardados y compartidos (es una guía pa' mandar).
+
+## 2026-12-20 · Primer análisis de métricas (1-19 dic) · v1.1
+
+- Ganó: carrusel de fotos en TikTok "El regalo que sí van a usar" (2.734 vistas, casi todo de "Para ti"). Único publicado de noche (7 p. m.).
+- No funcionó: la gente mira 1-3 s (IG: 68-71% se salta en 3 s). 0 guardados y casi 0 compartidos en el mes.
+- Por qué creemos: primera imagen tipo anuncio (foto + texto), sin cara ni local real; cierre sin razón para reenviar.
+- Qué cambiamos: cara real en el segundo 1, videos de 7-10 s, publicar TikTok 6-8 p. m., cerrar con "mándaselo a quien…".
+- Fallos: post de kits del 19-dic no salió en TikTok (error 40002); Metricool no trae estadísticas de posts/historias de IG (reconectar).
+- Detalle: `metricas/informe-2026-12-19.md`.
+
 ## 2026-12-19 · Video de prueba y voces
 
 - Moisés decidió usar **ElevenLabs** para las voces. En este entorno falta permitir `api.elevenlabs.io` y la clave; mientras tanto se entrega solo música.

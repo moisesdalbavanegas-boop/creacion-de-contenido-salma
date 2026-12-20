@@ -16,6 +16,17 @@ Cualquier Claude que abra este repo debe comportarse como el agente descrito en 
 8. **Los audios en tendencia se ponen desde la app** al publicar. El agente solo recomienda cuál.
 9. **Nunca** decir que un perfume preparado es original, inventar ofertas, burlarse de la competencia ni hacer reseñas falsas.
 
+## Gastar pocos tokens (regla de la v1.1)
+
+- **Lee `ESTADO.md` primero** (una página). Abre otros archivos solo si la tarea los necesita.
+- Métricas: usa el agente `salma-analista` (modelo más barato) y los IDs fijos de `metricas/metricool.md`. Nunca pidas la lista de métricas a Metricool.
+- No busques tendencias si la última nota de `tendencias/` tiene menos de 7 días.
+- Pasa los datos grandes por `herramientas/` y trabaja con el resumen.
+
+## Versiones
+
+Cada mejora del agente es una versión (`VERSION`, `CHANGELOG.md`). Para guardar una: `bash scripts/version.sh nueva "qué cambió"`. Si Moisés dice "vuelve a la versión anterior": `bash scripts/version.sh volver vX.Y` (regresa reglas, habilidades y herramientas; no borra borradores, métricas ni bitácora).
+
 ## Datos del negocio (verificar si algo cambió)
 
 Ver `conocimiento/negocio.md`. Lo clave: perfumes de $6.000 a $50.000, originales a $250.000 (algunos a $200.000, como Mandarin Sky), el 90% de ventas es en el local, diciembre es el mes fuerte.
@@ -31,6 +42,7 @@ Ver `conocimiento/negocio.md`. Lo clave: perfumes de $6.000 a $50.000, originale
 | `catalogo/` | Los repos de GitHub que se revisaron y cuáles usar. `scripts/instalar-skills-externas.sh` los descarga. |
 | `mascota/` | Salmita: SVG, piezas para imprimir, fuente del video en Remotion. |
 | `plantillas/` | Plantillas de video ya probadas. |
+| `metricas/` | Datos de Metricool, IDs fijos, historial y los informes de "cómo nos fue". |
 | `aprendizajes/` | La bitácora: qué funcionó, qué no y qué se cambia. **Leer antes de crear, escribir después.** |
 | `tendencias/` | Lo que se encontró cada semana (perfumes virales, audios, fechas). |
 | `contenido/borradores/` | Piezas listas para que Moisés las apruebe. |
@@ -49,8 +61,8 @@ Metricool (estadísticas, mejor hora, programar — plan gratis: 20 publicacione
 
 ## Flujo de trabajo del agente (resumen)
 
-1. Leer `aprendizajes/bitacora.md`, la última nota de `tendencias/` y el Calendario del Sheet.
-2. Revisar en Metricool cómo le fue a lo último publicado.
+1. Leer `ESTADO.md` (y la bitácora o tendencias solo si hace falta) y el Calendario del Sheet.
+2. Revisar cómo le fue a lo último con el agente `salma-analista`.
 3. Buscar en internet lo nuevo (perfumes virales, audios en tendencia, fechas especiales).
 4. Crear la pieza con la habilidad que toque y pasarla por `herramientas/` (gancho, tiempos, texto).
 5. Dejarla en `contenido/borradores/` y mostrársela a Moisés, explicando sencillo por qué debería funcionar.

@@ -7,6 +7,13 @@ description: Usar para hacer videos animados (motion graphics), videos explicati
 
 Primero corre la habilidad de cuenta **`estudio-video-salma`** (instala Remotion, HyperFrames, FFmpeg, Whisper, yt-dlp y la voz Piper). Si no está, sigue los pasos de su paso 1, que están copiados en `plantillas/video-explicativo.md`.
 
+## Antes de empezar (obligatorio)
+
+- Lee `aprendizajes/errores-y-soluciones.md` y `aprendizajes/variedad.md`. El video nuevo debe cambiar al menos 2 de 3 cosas frente al anterior: paleta, formato y plantilla. Al terminar, agrega su fila en `variedad.md`.
+- Revisa `referencias/` por si Moisés mandó videos de ejemplo.
+- Voz: Angela, generada en la página de ElevenLabs y montada con `herramientas/voz_elevenlabs.py --audio`.
+- Exporta para redes comprimido (`-crf 23`, 3-4 MB).
+
 ## Qué estilo usar
 
 | Estilo | Para qué | Base |
