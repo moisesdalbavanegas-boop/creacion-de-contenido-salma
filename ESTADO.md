@@ -10,9 +10,9 @@
 - Redes: IG perfum.salma · TikTok salmaperfum2 · Metricool brandId 8478924 (gratis: 20 publicaciones/mes por red).
 - Nada se publica sin el sí de Moisés. Tono costeño. Nada que parezca IA. Reglas completas: `CLAUDE.md`.
 
-## Lo que sabemos de las métricas (actualizado 20-dic-2026)
+## Lo que sabemos de las métricas (actualizado 21-dic-2026)
 - **Lo real gana**: en IG lo más visto fue el video del mostrador (371) y una persona a cámara (152); los diseños animados ~100.
-- TikTok: ganó el carrusel "regalo que sí van a usar" (2.740, 7 p. m.). El reel animado del 19-dic: 96 vistas.
+- TikTok: ganó el carrusel "regalo que sí van a usar" (2.740, 7 p. m.). Los carruseles de las 10 a. m.: ~200. El reel animado del 19-dic: 96 vistas. **Carrusel de fotos reales a las 6-7 p. m.** es la apuesta en TikTok.
 - La gente mira 2-4 s. Arrancar con cara/producto real. Casi nadie comparte ni guarda.
 - IG 30 días: 2.396 vistas, 381 cuentas, 556 seguidores, 39 visitas al perfil. Historias es lo más visto (de seguidores).
 - Metricool no trae IG desde el 5-dic → usar el plan B de `metricas/metricool.md` (panel de Instagram en Chrome).
@@ -33,6 +33,7 @@
 | Volver a una versión | `bash scripts/version.sh lista` / `volver vX.Y` |
 
 ## Pendientes
+- Plan de la semana de Navidad (borrador, falta el sí de Moisés): `contenido/borradores/2026-12-21-plan-semana.md`. Preguntar hasta qué hora abren el 24-dic.
 - Video 540 (voz Alejandro, sin música) PROGRAMADO en Metricool (post 477132001, ya con la foto real del frasco) para el **lunes 21-dic, 10 a. m.** (mejor hora de la mañana según Metricool; Moisés no lo quería tan tarde), TikTok e Instagram: `/mnt/project-files/contenido/videos/salma-historia-baccarat540_voz-alejandro_v3-frasco-real.mp4`.
 - Video "la ciencia de que el perfume dure" (voz Alex, 62 s): **aprobado por Moisés** y programado en Metricool para el **martes 22-dic a las 10 a. m.** en IG Reel + TikTok (post 477915527, uuid -7483985633835399097). Después de publicado: revisar cómo le fue.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
