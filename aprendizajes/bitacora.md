@@ -61,3 +61,6 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Moisés pagó ElevenLabs Starter y creó su voz **Federico**; se usa con `eleven_v3` (la toma de `multilingual_v2` dijo "Salma Perfume" y juntó frases).
 - Rehecho sin maniquí: brazos ilustrados, perfiles de personas, piel de cerca, balanza cítricos vs. vainilla/maderas, corte de piel con la sangre, nariz que se acostumbra, ×1…×6 con Salmita. Guion con "secreto" en el gancho (ya no hueles tu propio perfume) que se resuelve al final.
 - Revisado por un subagente (nota 7/10 → se corrigieron tamaños, contraste y cruces de texto).
+
+## 2026-12-21 · Voz Alex y más motion (v1.8)
+- Moisés cambió la voz a **Alex - Colombian Neutral Narrator** y pidió motion design excelente donde cada secuencia tenga su sonido. Se hizo con un "traductor de tiempos" (warp) para no rehacer las animaciones, acercamiento suave por escena, barridos de luz y una capa de sonidos por cada cosa que entra.
