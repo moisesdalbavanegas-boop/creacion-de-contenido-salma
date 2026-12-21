@@ -2,6 +2,13 @@
 
 Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después de revisar resultados (habilidad `salma-aprender`). La copia corta va en la pestaña "Aprendizajes" del Sheet.
 
+## 2026-12-21 · v1.9: gastar menos tokens sin bajar la calidad
+
+- Moisés pidió revisar el gasto de tokens y la eficiencia del super agente. Se encontró una contradicción de lectura (`CLAUDE.md` vs el agente) y que `errores-y-soluciones.md` iba a crecer sin tope.
+- Cambios: lectura por niveles, errores divididos en resumen por temas + detalle completo (nada se borró), 3 subagentes en Sonnet (`salma-guionista`, `salma-revisor-video`, `salma-estudio-referencia`), habilidad `salma-referencia-video` y herramienta `ficha_video.py`.
+- Regla de calidad: lo creativo importante lo sigue haciendo el agente principal; los subagentes hacen borradores y revisiones.
+- **Medir en los próximos videos:** `/automode:usage` al final de cada sesión de video, para comparar con v1.8. Si v1.9 no ahorra o baja la calidad: `bash scripts/version.sh volver v1.8`.
+
 ## 2026-12-19 · Publicado "¿Pa' quién es el regalo?" con Angela
 
 - Moisés escogió la voz de **Angela** (las gringas de fábrica no le gustaron). Se generó en la página de ElevenLabs y se montó con `voz_elevenlabs.py --audio`.

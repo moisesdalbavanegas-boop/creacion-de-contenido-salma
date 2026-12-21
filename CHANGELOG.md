@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.9 · 2026-12-21
+- Gastar menos sin bajar calidad: lectura por niveles (sin la contradicción de CLAUDE.md vs agente), errores en resumen por temas + detalle completo, 3 subagentes en Sonnet (guionista, revisor de video, estudio de referencias), habilidad salma-referencia-video con herramienta ficha_video.py, y ESTADO.md ya no retrocede al volver de versión
+
 ## v1.8 · 2026-12-21
 - Voz Alex (Colombian Neutral Narrator), traductor de tiempos para cambiar de voz sin rehacer animaciones, más motion (acercamientos y barridos de luz) y un sonido por cada cosa que entra
 
