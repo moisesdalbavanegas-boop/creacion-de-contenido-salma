@@ -1,35 +1,49 @@
-# Errores y soluciones (leer SIEMPRE antes de crear o editar)
+# Errores y soluciones · REGLAS VIGENTES (leer la sección del tema antes de crear)
 
-Cada vez que algo sale mal o Moisés corrige algo, se anota aquí **en ese mismo momento**,
-con la solución que funcionó. Así el próximo video no repite el error.
+Resumen por temas de todo lo que ya salió mal y cómo se arregló. **Cada regla trae todo lo necesario para aplicarla**
+(comandos, medidas, nombres). La historia completa de cada caso está en `aprendizajes/errores-detalle.md`
+(búscalo con `grep -in "palabra"`; la fecha entre paréntesis te dice cuál fila).
 
-| Fecha | Qué pasó | Solución que funciona |
-|---|---|---|
-| 2026-12-19 | Se dijo que la voz "Angela - Colombiana" no se podía usar porque la API de ElevenLabs la bloquea en el plan gratis. Moisés recordó que ya la habíamos usado. | **Angela SÍ se puede:** en la PÁGINA de ElevenLabs (De texto a voz), dentro del Chrome de Moisés, se escribe el guion y se genera (salen 2 versiones). Moisés escoge, la baja y la manda. Se monta con `herramientas/voz_elevenlabs.py --audio <mp3> --cortes ...` (los cortes salen del speech-to-text, que da el segundo de cada palabra). Nunca decir "no se puede" sin revisar primero cómo se hizo antes (hilos viejos, bitácora). |
-| 2026-12-19 | Se le mostraron voces gringas de fábrica (Jessica, Laura, Bella): no le gustaron. | Voz oficial de Salma: **Angela**. Solo usar otra si Moisés la pide. Opciones costeñas en la biblioteca: Alejo (Colombian Costeño), Carlos (de la costa). |
-| 2026-12-19 | Las frases de la voz eran más largas que las escenas y se montaban. | 4 a 7 palabras por escena de 3 s. La pantalla muestra el detalle; la voz dice lo clave. La herramienta avisa "NO CABE" y acelera solo un poquito si hace falta. |
-| 2026-12-19 | Se abrió ElevenLabs en una ventana aparte de Chrome y Moisés no la veía. | Al usar su Chrome, decirle claro en qué ventana/pestaña quedó (es un grupo de pestañas aparte). |
-| 2026-12-19 | El video de 7,8 MB no se pudo subir al Drive (límite ~7,5 MB por envío) para que Metricool lo tomara. | Exportar los videos para redes ya comprimidos (`-crf 23`, quedan de 3-4 MB y se ven igual). |
-| 2026-12-19 | Plan gratis de ElevenLabs = sin uso comercial. | Recordarlo una vez por video. Starter a US$1 el primer mes hasta el 29-dic. |
-| 2026-12-20 | Para usar la voz de Angela había que pedirle a Moisés que bajara el mp3 y lo mandara. | Se genera en la página (Chrome de Moisés) y se trae por la API: `GET /v1/history` y `GET /v1/history/<id>/audio`. No le toca hacer nada. |
-| 2026-12-20 | Al mezclar con `-shortest` el video se cortaba donde terminaba la voz (se perdía el final). | Poner `apad` a la voz, `duration=shortest` en amix y `-t` con la duración del video. |
-| 2026-12-20 | El caption llevaba el hashtag de la marca original (#baccaratrouge540) y el manual lo prohíbe. | Solo hashtags propios y de tema (#PerfumeTok). |
-| 2026-12-20 | A Moisés no le gustó la canción de fondo del 540. | Por ahora **sin música**: solo voz + efectos sutiles (pops, clinks, tic-tac, brillos) sincronizados con lo que entra en pantalla. |
-| 2026-12-20 | No quiere la palabra "eche" en los guiones. | No usar "eche" (sí "ajá", "mi vida"). |
-| 2026-12-20 | Moisés escogió la voz **Alejandro - locutor de radio colombiano** (sDSHR4NP2A6Ol4x03K76) para los videos con energía. | En la página: buscar "Alejandro Energetic Colombian Radio" → Usar; etiqueta [enérgico]. Se trae por /v1/history igual que Angela. |
-| 2026-12-20 | Al reemplazar texto con Python se usó un pedazo vacío y se dañó el archivo (cada letra repetida). | Usar reemplazos que verifiquen que el texto aparece exactamente 1 vez (`assert s.count(a)==1`). La copia del repo salvó el trabajo. |
-| 2026-12-20 | El video 540 tenía un frasco dibujado; Moisés mandó la foto real y la prefiere. | En videos de historia usar SIEMPRE la foto real del frasco (fondo quitado). Quitar fondo blanco: Python + numpy, relleno desde los bordes (PIL floodfill falló sin aviso); queda en `plantillas/video-historia-540/public/frasco540.png`. |
-| 2026-12-20 | Metricool necesita un enlace público al mp4 y el Drive no deja >7,5 MB. | Copiar el mp4 a `contenido/publicar/` con `git add -f`, subir y usar la URL raw de GitHub. Metricool lo copia a su servidor. |
+**Qué sección leer:** guion, texto, historia o carrusel → *Tono y marca*. Video → *Voz*, *Video* y *Subir y programar*. Publicar → *Subir y programar*.
+Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle antes de decir "no se puede".
 
-- **2026-12-20 · Chat falso que no parecía WhatsApp.** Moisés pidió que el chat se vea como WhatsApp de verdad: barra verde #008069, fondo #EFEAE2, burbujas blancas (entran) y #D9FDD3 (salen), chulitos azules, hora pequeña, y **emojis estilo iPhone** (PNG de Apple de `raw.githubusercontent.com/iamcal/emoji-data/master/img-apple-160/<código>.png`; el Chrome del servidor pinta emojis de Android). Plantilla: `contenido/historias/2026-12-20-al-22/generar-chat-whatsapp.py`. Ojo con las fechas dentro del texto (decía "ya es el 24" y sale el 22).
-- A Moisés le gusta el formato **"captura pequeña + diseño alrededor"**: el chat como screenshot dentro de un celular, y afuera el titular, la marca y el botón. Plantilla: `generar-chat-whatsapp.py` (saca el chat) + `generar-marco-celular.py` (lo mete en el diseño).
-- **Letra legible en el celular:** dentro de una captura, el texto tiene que verse de al menos ~30 px en la imagen final de 1080×1920 (Moisés tuvo que forzar la vista con ~20 px). Truco: sacar el chat a 900×1600 y meterlo en un celular de 670 px de ancho.
-| 2026-12-20 | Programé el 540 a las 7 p. m. y Moisés lo quería en la mañana. | Antes de programar, mirar `getBestTimeToPostByNetwork` del día. Lunes 21-dic: IG y TikTok tienen su pico a las 10 a. m. |
-| 2026-12-20 | En el 3D (Three.js en Remotion) salían cuadros dañados: subtítulos repetidos en mosaico. | Renderizar con `--gl=swangle` (no `angle`), pasar `herramientas/revisar_cuadros.py` y congelar los cuadros dañados con `freezeframes`. Re-renderizar un cuadro suelto sale con otro tono. |
-| 2026-12-20 | La cámara del 3D se corría sola hacia la escena siguiente y dejaba los antebrazos y el tarro cortados. | Cada llave de cámara empieza a moverse hacia la siguiente: repetir la llave antes del próximo movimiento para que se quede quieta. |
-| 2026-12-20 | El plan gratis de ElevenLabs quedó con ~230 créditos tras este video (771 caracteres). | Escribir el texto bien la primera vez; borrar el texto viejo del editor por JS (Ctrl+A no lo borra todo). Antes del próximo video toca esperar el cambio de mes o el plan Starter. |
-| 2026-12-20 | A Moisés **no le gustó el maniquí 3D** del video "dónde ponerse el perfume". Quiere figuras que parezcan personas (como Harue: brazos y manos ilustrados con luz suave, piel vista de cerca) y más ciencia contada como secreto. | Para explicativos: brazos/manos ilustrados en varios tonos de piel (`Brazo` en la plantilla nueva) + piel de cerca en 3D con gotitas. El 3D sirve para escenarios (la piel), no para personas. Guion con un "secreto" en el gancho que se resuelve al final. |
-| 2026-12-21 | En el video de la ciencia del perfume, el 3D (WebGL) y el CSS 3D dieron cuadros en mosaico y el piso de piel desaparecía; los brazos SVG se borraban en algunos cuadros. | Render **sin WebGL**; perspectiva pre-hecha en Python como imagen; `mask-image` de CSS en vez de `<mask>` SVG; imágenes con `<Img>`. Revisar el video completo comparando cuadros vecinos. |
-| 2026-12-21 | El revisor (subagente) encontró letras chicas (36-44 px), palabras grises que no se leían sobre el fondo beige de la piel y textos de escenas que se encimaban al cambiar. | Etiquetas de al menos 48-52 px, subtítulos oscuros sobre fondos claros, y apagar los textos de una escena antes de que entre la siguiente. |
-| 2026-12-21 | Cambiar de voz obligaba a re-cuadrar todos los tiempos del video. | Con el mismo guion: emparejar palabra por palabra los tiempos (speech-to-text) y convertir el tiempo (`warp.json`). Se cambia la voz en minutos. |
-| 2026-12-21 | Moisés quiere que **cada cosa que se mueve tenga su sonido**. | Regla de motion: cada etiqueta, gota, objeto y cambio de escena lleva su sonido sutil (pop, tic, barrido, burbuja, latido). Sin música. |
+**Cuando algo falle o Moisés te corrija, en ese momento:** (1) agrega la fila completa en `errores-detalle.md`; (2) agrega UNA línea con la regla aquí, bajo su tema; (3) haz commit.
+
+## Tono y marca
+- **Nunca** "eche"; sí "ajá", "mi vida". (20-dic)
+- Hashtags solo propios y de tema (#PerfumeTok). Nunca el de la marca original (por ejemplo #baccaratrouge540). (20-dic)
+- **Sin música de fondo**, por ahora: solo voz + efectos sutiles. Cada etiqueta, gota, objeto y cambio de escena lleva su sonido (pop, tic, barrido, burbuja, latido) sincronizado con lo que entra. (20 y 21-dic)
+- Revisar las fechas escritas dentro de un texto o chat (uno decía "ya es el 24" y salía el 22). (20-dic)
+
+## Voz (ElevenLabs)
+- Antes de decir "no se puede", revisa cómo se hizo antes (detalle, bitácora). Con Angela ya nos pasó. (19-dic)
+- **Voz oficial: Angela.** Solo otra si Moisés la pide. Opciones costeñas de la biblioteca: Alejo (Colombian Costeño), Carlos (de la costa). Para videos con energía: **Alejandro, locutor de radio** (id `sDSHR4NP2A6Ol4x03K76`; en la página buscar "Alejandro Energetic Colombian Radio" → Usar; etiqueta [enérgico]). Las voces gringas de fábrica (Jessica, Laura, Bella) no le gustaron. Otras voces usadas después (Federico, Alex): ver `CHANGELOG.md`. (19 y 20-dic)
+- **Cómo se genera:** en la PÁGINA de ElevenLabs (De texto a voz), en el Chrome de Moisés; se escribe el guion y salen 2 versiones. La API no deja generar Angela en el plan gratis, pero sí **traerla**: `GET /v1/history` y `GET /v1/history/<id>/audio`. A Moisés no le toca bajar ni mandar nada. Se monta con `herramientas/voz_elevenlabs.py --audio <mp3> --cortes ...` (los cortes salen del speech-to-text, que da el segundo de cada palabra). (19 y 20-dic)
+- Dile a Moisés en qué ventana o pestaña quedó ElevenLabs (es un grupo de pestañas aparte). (19-dic)
+- **Plan gratis = sin uso comercial:** recordarlo una vez por video (Starter a US$1 el primer mes, hasta el 29-dic). Los créditos se acaban: escribir el texto bien la primera vez; para borrar el texto viejo del editor usar JavaScript (Ctrl+A no lo borra todo). Tras el video 540 quedaban ~230 créditos. (19 y 20-dic)
+- **Frases y escenas:** 4 a 7 palabras por escena de 3 s. La pantalla muestra el detalle, la voz dice lo clave. La herramienta avisa "NO CABE" y acelera un poquito si hace falta. (19-dic)
+- **Cambiar de voz sin rehacer el video:** con el mismo guion, emparejar palabra por palabra los tiempos (speech-to-text) y convertirlos (`warp.json`, `herramientas/tiempos.py`). Se cambia la voz en minutos. (21-dic)
+- **Mezclar voz y video:** poner `apad` a la voz, `duration=shortest` en amix y `-t` con la duración del video. Con `-shortest` se pierde el final. (20-dic)
+
+## Video
+- **Frasco = foto real** con fondo quitado, no dibujado. Quitar fondo blanco con Python + numpy, rellenando desde los bordes (el floodfill de PIL falló sin avisar). Ya hecho: `plantillas/video-historia-540/public/frasco540.png`. (20-dic)
+- **Personas:** no maniquí 3D. Brazos y manos ilustrados en varios tonos de piel (`Brazo` en la plantilla nueva) y piel de cerca. El 3D sirve para escenarios, no para personas. Gancho con un "secreto" que se resuelve al final. (20-dic)
+- **3D (Three.js en Remotion):** renderizar con `--gl=swangle` (no `angle`), pasar `herramientas/revisar_cuadros.py` y congelar los cuadros dañados con `freezeframes`. Un cuadro re-renderizado suelto sale con otro tono. Para que la cámara no se corra sola a la escena siguiente, repetir la llave de cámara antes del próximo movimiento. (20-dic)
+- **Sin WebGL** cuando el piso de piel desaparezca o salgan mosaicos: perspectiva pre-hecha en Python como imagen, `mask-image` de CSS en vez de `<mask>` SVG, imágenes con `<Img>`. Revisar el video completo comparando cuadros vecinos. (21-dic)
+- **Letra:** etiquetas de al menos 48-52 px; subtítulos oscuros sobre fondos claros (el gris sobre beige no se lee); apagar los textos de una escena antes de que entre la siguiente. (21-dic)
+- **Formato "captura pequeña + diseño alrededor"** (le gusta): chat como screenshot dentro de un celular y afuera titular, marca y botón. Plantillas: `generar-chat-whatsapp.py` + `generar-marco-celular.py` en `contenido/historias/2026-12-20-al-22/`. (20-dic)
+- **Chat que parezca WhatsApp de verdad:** barra verde #008069, fondo #EFEAE2, burbujas blancas (entran) y #D9FDD3 (salen), chulitos azules, hora pequeña, emojis estilo iPhone (PNG de Apple de `raw.githubusercontent.com/iamcal/emoji-data/master/img-apple-160/<código>.png`; el Chrome del servidor pinta emojis de Android). (20-dic)
+- **Letra legible en el celular:** dentro de una captura, mínimo ~30 px en la imagen final de 1080×1920. Truco: sacar el chat a 900×1600 y meterlo en un celular de 670 px de ancho. (20-dic)
+
+## Subir y programar
+- **Exportar comprimido** (`-crf 23`, quedan de 3-4 MB y se ven igual): el Drive no deja más de ~7,5 MB por envío. (19-dic)
+- **Metricool necesita un enlace público al mp4:** copiar el mp4 a `contenido/publicar/` con `git add -f`, subir y usar la URL raw de GitHub; Metricool lo copia a su servidor. (20-dic)
+- **Antes de programar,** mirar `getBestTimeToPostByNetwork` del día (el lunes 21-dic IG y TikTok tenían el pico a las 10 a. m.; Moisés no quería el video en la noche). (20-dic)
+
+## Código
+- Al reemplazar texto con Python, verificar que aparece exactamente 1 vez (`assert s.count(a)==1`); un pedazo vacío dañó un archivo entero. La copia del repo lo salvó. (20-dic)
+
+## Cómo trabaja el agente
+- **Leer por niveles:** siempre `CLAUDE.md` + `ESTADO.md`; del resto, solo la sección que toca. La bitácora y `errores-detalle.md` se buscan con `grep`, no se leen enteros. (21-dic)
+- **`ESTADO.md` no retrocede** al volver a una versión: no forma parte de lo que guarda `version.sh`. (21-dic)
+- **Videos de referencia:** antes de crear, `salma-referencia-video`: medir, proponer "tomo / cambio / mi versión" y esperar el "va" de Moisés. (21-dic)

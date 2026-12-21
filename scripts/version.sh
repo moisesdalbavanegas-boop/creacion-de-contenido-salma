@@ -12,7 +12,8 @@
 # (Se usan copias y no "tags" de git porque desde aquí GitHub no deja subir tags.)
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
-CEREBRO=(.claude CLAUDE.md ESTADO.md herramientas conocimiento rutinas plantillas scripts)
+# ESTADO.md NO va en el cerebro: es el estado de hoy; al volver a una versión vieja no debe regresar a pendientes viejos.
+CEREBRO=(.claude CLAUDE.md herramientas conocimiento rutinas plantillas scripts)
 SIN=(--exclude='*.png' --exclude='*.jpg' --exclude='*.mp4' --exclude='*.mp3' --exclude='__pycache__')
 
 subir() {
@@ -44,9 +45,9 @@ case "${1:-actual}" in
     [ -f "versiones/$v.tar.gz" ] || { echo "No existe $v. Hay: $(ls versiones | tr '\n' ' ')"; exit 1; }
     cp scripts/version.sh /tmp/_version.sh   # esta herramienta siempre se queda, para poder regresar
     for p in "${CEREBRO[@]}"; do   # borra solo los archivos de texto; fotos y videos se quedan
-      [ -e "$p" ] && find "$p" -type f ! -name '*.png' ! -name '*.jpg' ! -name '*.mp4' ! -name '*.mp3' -delete
+      [ -e "$p" ] && find "$p" -type f ! -name '*.png' ! -name '*.jpg' ! -name '*.mp4' ! -name '*.mp3' ! -path '.claude/settings.json' -delete
     done
-    tar xzf "versiones/$v.tar.gz" "${CEREBRO[@]}" 2>/dev/null || tar xzf "versiones/$v.tar.gz"
+    tar xzf "versiones/$v.tar.gz" "${CEREBRO[@]}" 2>/dev/null || tar xzf "versiones/$v.tar.gz" --exclude=ESTADO.md --exclude=CHANGELOG.md --exclude=VERSION
     git checkout -- CHANGELOG.md 2>/dev/null || true
     cp /tmp/_version.sh scripts/version.sh
     echo "$v (restaurada el $(date +%F))" > VERSION

@@ -23,10 +23,12 @@
 |---|---|
 | Analizar métricas | agente `salma-analista` + `metricas/metricool.md` + `herramientas/metricas.py` |
 | Crear contenido | agente `salma-super-agente` y la habilidad que toque |
-| Errores ya resueltos | `aprendizajes/errores-y-soluciones.md` |
+| Errores ya resueltos | `aprendizajes/errores-y-soluciones.md` (solo la sección que toca) · historia completa: `errores-detalle.md` con `grep` |
 | Variar diseños | `aprendizajes/variedad.md` |
 | Saber qué perfumes hay | `conocimiento/catalogo-perfumes.md` (solo nombrar esos) |
 | Hacer un video animado | `conocimiento/formula-video-animado.md` (de los 17 videos de referencia) |
+| Moisés manda un video de referencia | habilidad `salma-referencia-video` (mide, propone y pregunta antes de crear) |
+| Borrador / revisar video | agentes `salma-guionista` · `salma-revisor-video` (Sonnet, más baratos) |
 | Tendencias | el archivo más nuevo de `tendencias/` |
 | Volver a una versión | `bash scripts/version.sh lista` / `volver vX.Y` |
 

@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "nateherk-mods": { "source": { "source": "github", "repo": "nateherkai/claude-code-mods" } },
+    "lfernandes-mods": { "source": { "source": "github", "repo": "ice-lfernandes/claude-code-mods" } },
+    "automode": { "source": { "source": "github", "repo": "mralexivy/AutoMode" } }
+  },
+  "enabledPlugins": {
+    "limits-meter@lfernandes-mods": true,
+    "automode@automode": true,
+    "cache-keeper@nateherk-mods": true,
+    "collision-guard@nateherk-mods": true,
+    "goal-meter@nateherk-mods": true
+  }
+}

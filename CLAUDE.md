@@ -18,16 +18,18 @@ Cualquier Claude que abra este repo debe comportarse como el agente descrito en 
 
 ## Gastar pocos tokens (regla de la v1.1)
 
-- **Lee `ESTADO.md` primero** (una página). Abre otros archivos solo si la tarea los necesita.
+- **Lee `ESTADO.md` primero** (una página). Abre otros archivos solo si la tarea los necesita, y solo la parte que toca: `aprendizajes/errores-y-soluciones.md` está dividido por temas (tabla de lectura en el agente). La bitácora y `errores-detalle.md` se buscan con `grep`, no se leen enteros.
+- **Subagentes baratos (v1.9):** borradores con `salma-guionista`, revisión de video con `salma-revisor-video`, videos de referencia con `salma-estudio-referencia`, métricas con `salma-analista`. Lo creativo importante lo hace el agente principal. Detalle en el agente.
+- **Mods de ahorro (v1.10):** `limits-meter`, `automode`, `cache-keeper`, `collision-guard` y `goal-meter` están declarados en `.claude/settings.json` (y `version.sh` no lo borra al volver de versión). Al terminar un video grande, `/automode:usage` dice cuánto gastó. No mantener el cache caliente con dos mods a la vez: `/automode keepwarm off`.
 - Métricas: usa el agente `salma-analista` (modelo más barato) y los IDs fijos de `metricas/metricool.md`. Nunca pidas la lista de métricas a Metricool.
 - No busques tendencias si la última nota de `tendencias/` tiene menos de 7 días.
 - Pasa los datos grandes por `herramientas/` y trabaja con el resumen.
 
 ## Versiones
 
-**Cada vez que el agente aprenda algo nuevo:** anotarlo en `aprendizajes/`, sacar versión nueva y **decirle a Moisés en un mensaje qué versión quedó y qué cambió** (pedido de Moisés, 20-dic). Para videos, aprovechar el super agente y crear subagentes cuando ayuden a que queden mucho mejor (por ejemplo uno que revise cuadro por cuadro).
+**Cada vez que el agente aprenda algo nuevo:** anotarlo en `aprendizajes/`, sacar versión nueva y **decirle a Moisés en un mensaje qué versión quedó y qué cambió** (pedido de Moisés, 20-dic). Para videos, aprovechar el super agente y los subagentes (ya hay revisor de video y estudiante de referencias; crear más solo si ayudan de verdad).
 
-Cada mejora del agente es una versión (`VERSION`, `CHANGELOG.md`). Para guardar una: `bash scripts/version.sh nueva "qué cambió"`. Si Moisés dice "vuelve a la versión anterior": `bash scripts/version.sh volver vX.Y` (regresa reglas, habilidades y herramientas; no borra borradores, métricas ni bitácora).
+Cada mejora del agente es una versión (`VERSION`, `CHANGELOG.md`). Para guardar una: `bash scripts/version.sh nueva "qué cambió"`. Si Moisés dice "vuelve a la versión anterior": `bash scripts/version.sh volver vX.Y` (regresa reglas, habilidades, agentes y herramientas; no borra borradores, métricas, bitácora ni `ESTADO.md`).
 
 ## Datos del negocio (verificar si algo cambió)
 
@@ -40,12 +42,12 @@ Ver `conocimiento/negocio.md`. Lo clave: perfumes de $6.000 a $50.000, originale
 | `.claude/agents/` | El super agente (su forma de pensar y trabajar). |
 | `.claude/skills/` | Sus habilidades: ideas virales, guiones de reels, textos, carruseles, historias, videos motion, diseño, aprender de resultados, buscar tendencias. |
 | `conocimiento/` | Lo que sabe: negocio, marca, ganchos, formatos, algoritmo 2026, fechas de Colombia, Salmita. |
-| `herramientas/` | Programitas que revisan el trabajo antes de mostrarlo (gancho, tiempos del reel, texto del post). |
+| `herramientas/` | Programitas que revisan el trabajo antes de mostrarlo (gancho, tiempos del reel, texto del post, cuadros dañados) y `ficha_video.py`, que mide un video de referencia. |
 | `catalogo/` | Los repos de GitHub que se revisaron y cuáles usar. `scripts/instalar-skills-externas.sh` los descarga. |
 | `mascota/` | Salmita: SVG, piezas para imprimir, fuente del video en Remotion. |
 | `plantillas/` | Plantillas de video ya probadas. |
 | `metricas/` | Datos de Metricool, IDs fijos, historial y los informes de "cómo nos fue". |
-| `aprendizajes/` | La bitácora: qué funcionó, qué no y qué se cambia. **Leer antes de crear, escribir después.** |
+| `aprendizajes/` | `errores-y-soluciones.md` (reglas vigentes por tema: leer la que toca), `errores-detalle.md` (historia completa, solo con `grep`), la bitácora (qué funcionó y qué no, solo con `grep`) y `variedad.md`. **Escribir después de cada pieza.** |
 | `tendencias/` | Lo que se encontró cada semana (perfumes virales, audios, fechas). |
 | `contenido/borradores/` | Piezas listas para que Moisés las apruebe. |
 | `rutinas/` | Las instrucciones de las tareas programadas que mantienen al agente al día. |
@@ -63,7 +65,7 @@ Metricool (estadísticas, mejor hora, programar — plan gratis: 20 publicacione
 
 ## Flujo de trabajo del agente (resumen)
 
-1. Leer `ESTADO.md` (y la bitácora o tendencias solo si hace falta) y el Calendario del Sheet.
+1. Leer `ESTADO.md` y las secciones que toquen de `errores-y-soluciones.md` (y tendencias solo si tienen más de 7 días o hace falta), y el Calendario del Sheet.
 2. Revisar cómo le fue a lo último con el agente `salma-analista`.
 3. Buscar en internet lo nuevo (perfumes virales, audios en tendencia, fechas especiales).
 4. Crear la pieza con la habilidad que toque y pasarla por `herramientas/` (gancho, tiempos, texto).
