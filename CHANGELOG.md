@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.8 · 2026-12-21
+- Voz Alex (Colombian Neutral Narrator), traductor de tiempos para cambiar de voz sin rehacer animaciones, más motion (acercamientos y barridos de luz) y un sonido por cada cosa que entra
+
 ## v1.7 · 2026-12-21
 - Junta la v1.6 (estilo ilustrado de videos) con la v1.5 (plan B de métricas de Instagram). Es la versión completa de hoy.
 

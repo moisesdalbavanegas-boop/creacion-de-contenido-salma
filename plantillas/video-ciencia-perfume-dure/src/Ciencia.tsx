@@ -3,11 +3,12 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame, interpolate, spring, Audio, Img, staticFile, Easing} from 'remotion';
 import WORDS from './words2.json';
+import WARP from './warp.json';
 import salmita from '../../../mascota/video/fuente/salmita.js';
 import {Brazo, Bokeh, TONOS} from './Piezas';
 
 export const FPS = 30;
-export const DURACION = 71;
+export const DURACION = 61.6;
 const W = 1080, H = 1920;
 const C = {crema:'#FAF0DE', champ:'#F3D6A0', oro:'#D9A35E', oroOsc:'#B9803F', negro:'#0B0806', vino:'#7A1E2C', vino2:'#3A0E16', rojo:'#E53945', verde:'#1EA952', azul:'#8FC6F0'};
 const cl = {extrapolateLeft:'clamp', extrapolateRight:'clamp'} as const;
@@ -130,10 +131,10 @@ const Titulo: React.FC<{t:number; a:number; txt:string; y?:number; color?:string
 
 // ---------- Escena 1: gancho (ya no hueles tu propio perfume) ----------
 const Gancho: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,0,S.ciencia); if (v<=0) return null;
+  const v = vis(t,0,S.ciencia); if (v<=0) return null; const pz = 1+0.035*lerp(t,[0,S.ciencia],[0,1]);
   const olorOp = lerp(t,[1.9,3.4],[1,0.08]);
   const zoom = lerp(t,[3.7,4.5],[1,2.4],eio);
-  return <AbsoluteFill style={{opacity:v}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`}}>
     <AbsoluteFill style={{transform:`scale(${zoom})`, transformOrigin:'560px 1180px'}}>
       <div style={{position:'absolute', left:330, top:lerp(sp(t,0,14),[0,1],[1100,620])}}><Brazo id="g1" tono="canela" w={400} brillo={olorOp}/></div>
       <Olor t={t} x={530} y={1240} op={olorOp} n={4} alto={420}/>
@@ -144,9 +145,9 @@ const Gancho: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 2: no se acabó, mira la ciencia (lupa) ----------
 const Ciencia: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.ciencia,S.mezcla); if (v<=0) return null;
+  const v = vis(t,S.ciencia,S.mezcla); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.ciencia,S.mezcla],[0,1]);
   const lupa = sp(t,5.85,12);
-  return <AbsoluteFill style={{opacity:v}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`}}>
     <div style={{position:'absolute', left:360, top:lerp(t,[S.ciencia,S.mezcla],[600,560])}}><Brazo id="c1" tono="canela" w={380} brillo={0.15}/></div>
     {/* moléculas escondidas: se ven dentro de la lupa */}
     <div style={{position:'absolute', left:540-230, top:1090-230, width:460, height:460, borderRadius:'50%', overflow:'hidden', transform:`scale(${lupa})`, border:`14px solid ${C.oro}`, boxShadow:'0 20px 60px rgba(0,0,0,.5), inset 0 0 40px rgba(255,255,255,.4)', background:'radial-gradient(circle, #F7C9A2, #D99B72)'}}>
@@ -159,11 +160,11 @@ const Ciencia: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 3: alcohol + aceites ----------
 const Mezcla: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.mezcla,S.notas); if (v<=0) return null;
+  const v = vis(t,S.mezcla,S.notas); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.mezcla,S.notas],[0,1]);
   const sale = sp(t,8.3,13);     // salen las gotas del frasco
   const alcoholSube = lerp(t,[10.9,12.2],[0,1],Easing.in(Easing.quad));
   const brilloAceite = lerp(t,[12.5,13.2],[0,1]);
-  return <AbsoluteFill style={{opacity:v}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`}}>
     <div style={{position:'absolute', left:540-120, top:1260, transform:`scale(${lerp(t,[7.2,7.7],[0.4,1],eo)})`}}><Frasco w={240}/></div>
     {/* alcohol: gotas azules a la izquierda */}
     {Array.from({length:9}).map((_,i)=>{ const bx = 170+(i%3)*95, by = 760+Math.floor(i/3)*110;
@@ -183,7 +184,7 @@ const Mezcla: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 4: livianos vs pesados (balanza) ----------
 const Notas: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.notas,S.piel); if (v<=0) return null;
+  const v = vis(t,S.notas,S.piel); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.notas,S.piel],[0,1]);
   const ang = lerp(t,[17.9,19.6],[0,-16],eio);          // la vainilla y maderas pesan: baja el lado derecho
   const vuela = lerp(t,[16.5,17.6],[0,1],Easing.in(Easing.quad));
   const cx = 540, cy = 1000, L = 330, rad = ang*Math.PI/180;
@@ -192,7 +193,7 @@ const Notas: React.FC<{t:number}> = ({t}) => {
     <svg width={W} height={H} style={{position:'absolute', inset:0}}><path d={`M ${p.x} ${p.y} L ${p.x-110} ${p.y+180} M ${p.x} ${p.y} L ${p.x+110} ${p.y+180}`} stroke={C.champ} strokeWidth={4} opacity={.7}/>
       <path d={`M ${p.x-150} ${p.y+180} Q ${p.x} ${p.y+260} ${p.x+150} ${p.y+180} Z`} fill={C.oro}/></svg>
     <div style={{position:'absolute', left:p.x-150, top:p.y+40, width:300, height:150, display:'flex', justifyContent:'center', alignItems:'flex-end', gap:6}}>{hijos}</div></>;
-  return <AbsoluteFill style={{opacity:v}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`}}>
     <svg width={W} height={H} style={{position:'absolute', inset:0}}>
       <path d={`M ${cx} ${cy} L ${cx-70} 1560 L ${cx+70} 1560 Z`} fill={C.oroOsc}/><rect x={cx-160} y={1550} width={320} height={30} rx={14} fill={C.oro}/>
       <line x1={izq.x} y1={izq.y} x2={der.x} y2={der.y} stroke={C.oro} strokeWidth={18} strokeLinecap="round"/><circle cx={cx} cy={cy} r={22} fill={C.champ}/>
@@ -233,13 +234,13 @@ const PielPlana: React.FC<{t:number; gotas:{x:number; z:number; r:number; vida:n
 };
 const PIEL_GOTAS = Array.from({length:12}).map((_,i)=>({x:(i%4-1.5)*1.35+Math.sin(i*3)*0.25, z:-Math.floor(i/4)*1.7+0.6, r:0.26+0.09*(i%3)}));
 const Piel: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.piel,S.calor,0.35); if (v<=0) return null;
+  const v = vis(t,S.piel,S.calor,0.35); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.piel,S.calor],[0,1]);
   const seca = lerp(t,[24.7,25.3],[0,1])*lerp(t,[28.7,29.3],[1,0]);       // la piel se pone seca
   const vuelan = lerp(t,[27.3,28.4],[0,1],Easing.in(Easing.quad));         // las gotas se van volando
   const crema = lerp(t,[29.4,30.6],[0,1],eio);                               // pasa la crema
   const vuelven = lerp(t,[30.5,31.3],[0,1],eo);
   const gotas = PIEL_GOTAS.map((g,i)=>({...g, vida: vuelan<1 ? (1-vuelan) * lerp(t,[S.piel+0.2+i*0.08,S.piel+0.6+i*0.08],[0,1]) : vuelven}));
-  return <AbsoluteFill style={{opacity:v, background:'#F0B98F'}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`, background:'#F0B98F'}}>
     <PielPlana t={t} gotas={gotas}/>
     {/* piel seca: tono grisáceo y grietas */}
     <AbsoluteFill style={{opacity:seca*0.55, background:'rgba(205,190,175,.75)', mixBlendMode:'saturation'}}/>
@@ -261,9 +262,9 @@ const Piel: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 6: puntos de calor (perfil + brazo) ----------
 const Calor: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.calor,S.sangre); if (v<=0) return null;
+  const v = vis(t,S.calor,S.sangre); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.calor,S.sangre],[0,1]);
   const b = (a:number) => lerp(t,[a,a+0.4],[0,1]) * (0.85+0.15*Math.sin(t*5));
-  return <AbsoluteFill style={{opacity:v}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`}}>
     <div style={{position:'absolute', left:lerp(sp(t,S.calor,13),[0,1],[-500,-60]), top:640}}><Perfil id="p1" w={560} cuello={b(34.4)} oreja={b(35.1)}/></div>
     <div style={{position:'absolute', left:lerp(sp(t,S.calor+0.2,13),[0,1],[1200,640]), top:560, transform:'rotate(8deg)'}}><Brazo id="k1" tono="clara" w={330} brillo={b(33.5)}/></div>
     {/* brillo dentro del codo (parte baja del brazo) */}
@@ -278,9 +279,9 @@ const Calor: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 7: la sangre pasa cerquita (corte de la piel) ----------
 const Sangre: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.sangre,S.ante); if (v<=0) return null;
+  const v = vis(t,S.sangre,S.ante); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.sangre,S.ante],[0,1]);
   const p = sp(t,S.sangre,14), sube = lerp(t,[39.7,41.5],[0,1]);
-  return <AbsoluteFill style={{opacity:v}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`}}>
     <div style={{position:'absolute', left:60, right:60, top:lerp(p,[0,1],[1900,820]), height:860, borderRadius:50, overflow:'hidden', boxShadow:'0 30px 80px rgba(0,0,0,.5)'}}>
       <div style={{position:'absolute', inset:0, background:'linear-gradient(180deg, #F4CDA8 0%, #EDB894 18%, #E59B8A 19%, #D9877A 60%, #C9706A 100%)'}}/>
       <svg width={960} height={860} style={{position:'absolute', inset:0}}>
@@ -304,12 +305,12 @@ const Sangre: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 8: antebrazos que saludan ----------
 const Ante: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.ante,S.frotar); if (v<=0) return null;
+  const v = vis(t,S.ante,S.frotar); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.ante,S.frotar],[0,1]);
   const sal = lerp(t,[43.3,44.0],[0,1]) * lerp(t,[45.9,46.4],[1,0]);
   const giro = Math.sin((t-43.3)*7)*16*sal;
   const brillo = lerp(t,[42.1,42.6],[0,1]);
   const bx = 540 + Math.sin(giro*Math.PI/180)*560, by = 760 + (1-Math.cos(giro*Math.PI/180))*560;
-  return <AbsoluteFill style={{opacity:v}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`}}>
     <div style={{position:'absolute', left:150, top:680, transform:`rotate(${-12+giro*0.4}deg)`, transformOrigin:'150px 1200px'}}><Brazo id="a1" tono="morena" w={320} dedos={0.6}/></div>
     <div style={{position:'absolute', left:560, top:620, transform:`rotate(${8+giro}deg)`, transformOrigin:'160px 1260px'}}><Brazo id="a2" tono="morena" w={320} dedos={1}/></div>
     {/* brillo a lo largo del antebrazo */}
@@ -325,12 +326,12 @@ const Ante: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 9: no te frotes ----------
 const Frotar: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.frotar,S.nariz); if (v<=0) return null;
+  const v = vis(t,S.frotar,S.nariz); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.frotar,S.nariz],[0,1]);
   const fro = lerp(t,[47.3,47.6],[0,1]) * lerp(t,[48.3,48.6],[1,0]);
   const dx = Math.sin(t*22)*34*fro;
   const x = sp(t,48.1,8);
   const quema = lerp(t,[49.3,50.3],[0,1]);
-  return <AbsoluteFill style={{opacity:v}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`}}>
     <div style={{position:'absolute', left:103, top:679+dx, transform:'rotate(30deg)', transformOrigin:'150px 1100px'}}><Brazo id="f1" tono="clara" w={300}/></div>
     <div style={{position:'absolute', left:677, top:679-dx, transform:'rotate(-30deg) scaleX(-1)', transformOrigin:'150px 1100px'}}><Brazo id="f2" tono="clara" w={300}/></div>
     {fro>0.1 && Array.from({length:12}).map((_,i)=>{ const a = rnd(i+Math.floor(t*10),1)*Math.PI*2, d = 40+rnd(i+Math.floor(t*10),2)*150;
@@ -345,10 +346,10 @@ const Frotar: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 10: tu nariz se acostumbra ----------
 const Nariz: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.nariz,S.atom); if (v<=0) return null;
+  const v = vis(t,S.nariz,S.atom); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.nariz,S.atom],[0,1]);
   const acost = lerp(t,[53.5,54.5],[0,1]);
   const demas = sp(t,54.8,12);
-  return <AbsoluteFill style={{opacity:v}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`}}>
     <div style={{position:'absolute', left:-40, top:780, transform:`scale(${lerp(demas,[0,1],[1,0.82])})`, transformOrigin:'0 0'}}><Perfil id="n1" w={500} tono="clara" pelo="#3A2016"/></div>
     <Olor t={t} x={250} y={1260} op={1-acost*0.0} n={3} alto={380}/>
     {/* medidor de "lo que tú hueles" */}
@@ -364,13 +365,13 @@ const Nariz: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 11: no le niegues atomizaciones ----------
 const Atom: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.atom,S.mandar); if (v<=0) return null;
+  const v = vis(t,S.atom,S.mandar); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.atom,S.mandar],[0,1]);
   const cinta = lerp(t,[57.0,57.4],[0,1],eo);
   const T0 = 58.0, paso = 0.36;
   const n = t<T0 ? 0 : Math.min(6, Math.floor((t-T0)/paso)+1);
   const prensa = (k:number) => { const tt = t-(T0+k*paso); return tt>0 && tt<0.18 ? 1 : 0; };
   const pres = [0,1,2,3,4,5].some(k=>prensa(k));
-  return <AbsoluteFill style={{opacity:v, background:`radial-gradient(circle at 50% 50%, #8E2A38 0%, ${C.vino} 40%, ${C.vino2} 100%)`}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`, background:`radial-gradient(circle at 50% 50%, #8E2A38 0%, ${C.vino} 40%, ${C.vino2} 100%)`}}>
     <Polvo t={t} n={20} color={C.champ}/>
     <div style={{position:'absolute', top:470, width:'100%', display:'flex', justifyContent:'center'}}>
       <div style={{position:'relative', transform:'rotate(-3deg)'}}>
@@ -389,9 +390,9 @@ const Atom: React.FC<{t:number}> = ({t}) => {
 };
 // ---------- Escena 12: mándaselo ----------
 const Mandar: React.FC<{t:number}> = ({t}) => {
-  const v = vis(t,S.mandar,S.cierre); if (v<=0) return null;
+  const v = vis(t,S.mandar,S.cierre); if (v<=0) return null; const pz = 1+0.035*lerp(t,[S.mandar,S.cierre],[0,1]);
   const vuela = lerp(t,[63.4,64.4],[0,1],Easing.in(Easing.quad));
-  return <AbsoluteFill style={{opacity:v, background:`radial-gradient(circle at 50% 50%, #8E2A38 0%, ${C.vino} 40%, ${C.vino2} 100%)`}}>
+  return <AbsoluteFill style={{opacity:v, transform:`scale(${pz})`, background:`radial-gradient(circle at 50% 50%, #8E2A38 0%, ${C.vino} 40%, ${C.vino2} 100%)`}}>
     <Polvo t={t} n={20} color={C.champ}/>
     <Sal expr="guiño" x={300} y={760} w={480} rot={Math.sin(t*6)*3}/>
     <div style={{position:'absolute', left:0, right:0, top:1440, display:'flex', justifyContent:'center', transform:`scale(${sp(t,62.15,10)}) translate(${vuela*700}px, ${-vuela*500}px) rotate(${-vuela*20}deg)`}}>
@@ -419,6 +420,11 @@ const Cierre: React.FC<{t:number}> = ({t}) => {
   </AbsoluteFill>;
 };
 
+// Barrido de luz dorada en cada cambio de escena
+const CORTES = [S.ciencia,S.mezcla,S.notas,S.piel,S.calor,S.sangre,S.ante,S.frotar,S.nariz,S.atom,S.mandar,S.cierre];
+const Barrido: React.FC<{t:number}> = ({t}) => { const c = CORTES.find(c => t>c-0.35 && t<c+0.25); if (c===undefined) return null;
+  const f = lerp(t,[c-0.35,c+0.25],[0,1],eio);
+  return <div style={{position:'absolute', left:-700+f*2500, top:-300, width:360, height:2600, transform:'rotate(18deg)', background:'linear-gradient(90deg, rgba(243,214,160,0), rgba(243,214,160,.35), rgba(255,248,230,.55), rgba(243,214,160,.35), rgba(243,214,160,0))', mixBlendMode:'screen', pointerEvents:'none'}}/>; };
 // ---------- Subtítulos (palabra activa en píldora) ----------
 const ARREGLOS: Record<string,string> = {'galería':'Galería', 'popular':'Popular'};
 type Wd = {t:string; s:number; e:number};
@@ -438,7 +444,10 @@ const Subtitulos: React.FC<{t:number}> = ({t}) => {
 };
 
 export const CienciaPerfume: React.FC = () => {
-  const f = useCurrentFrame(), t = f/FPS;
+  const f = useCurrentFrame(), ta = f/FPS;
+  // los tiempos de las escenas están en la voz de Federico; se convierten a la voz de Alex
+  const W2 = WARP as {f:number[]; a:number[]}, ult = W2.a[W2.a.length-1];
+  const t = ta >= ult ? W2.f[W2.f.length-1] + (ta-ult) : interpolate(ta, W2.a, W2.f);
   return <AbsoluteFill style={{background:C.negro}}>
     <style>{fontCss}</style>
     <Bokeh t={t}/>
@@ -455,8 +464,9 @@ export const CienciaPerfume: React.FC = () => {
     <Atom t={t}/>
     <Mandar t={t}/>
     <Cierre t={t}/>
+    <Barrido t={t}/>
     <Subtitulos t={t}/>
     <div style={{position:'absolute', bottom:60, width:'100%', textAlign:'center', fontFamily:'Poppins', fontWeight:600, fontSize:30, color:'rgba(250,240,222,.55)'}}>@perfum.salma</div>
-    <Audio src={staticFile('voz-federico.mp3')}/>
+    <Audio src={staticFile('voz-alex.mp3')}/>
   </AbsoluteFill>;
 };
