@@ -20,6 +20,7 @@ Cualquier Claude que abra este repo debe comportarse como el agente descrito en 
 
 - **Lee `ESTADO.md` primero** (una página). Abre otros archivos solo si la tarea los necesita, y solo la parte que toca: `aprendizajes/errores-y-soluciones.md` está dividido por temas (tabla de lectura en el agente). La bitácora y `errores-detalle.md` se buscan con `grep`, no se leen enteros.
 - **Subagentes baratos (v1.9):** borradores con `salma-guionista`, revisión de video con `salma-revisor-video`, videos de referencia con `salma-estudio-referencia`, métricas con `salma-analista`. Lo creativo importante lo hace el agente principal. Detalle en el agente.
+- **Mods de ahorro (v1.10):** `limits-meter`, `automode`, `cache-keeper`, `collision-guard` y `goal-meter` están declarados en `.claude/settings.json` (y `version.sh` no lo borra al volver de versión). Al terminar un video grande, `/automode:usage` dice cuánto gastó. No mantener el cache caliente con dos mods a la vez: `/automode keepwarm off`.
 - Métricas: usa el agente `salma-analista` (modelo más barato) y los IDs fijos de `metricas/metricool.md`. Nunca pidas la lista de métricas a Metricool.
 - No busques tendencias si la última nota de `tendencias/` tiene menos de 7 días.
 - Pasa los datos grandes por `herramientas/` y trabaja con el resumen.

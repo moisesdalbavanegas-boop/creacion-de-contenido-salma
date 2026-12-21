@@ -45,7 +45,7 @@ case "${1:-actual}" in
     [ -f "versiones/$v.tar.gz" ] || { echo "No existe $v. Hay: $(ls versiones | tr '\n' ' ')"; exit 1; }
     cp scripts/version.sh /tmp/_version.sh   # esta herramienta siempre se queda, para poder regresar
     for p in "${CEREBRO[@]}"; do   # borra solo los archivos de texto; fotos y videos se quedan
-      [ -e "$p" ] && find "$p" -type f ! -name '*.png' ! -name '*.jpg' ! -name '*.mp4' ! -name '*.mp3' -delete
+      [ -e "$p" ] && find "$p" -type f ! -name '*.png' ! -name '*.jpg' ! -name '*.mp4' ! -name '*.mp3' ! -path '.claude/settings.json' -delete
     done
     tar xzf "versiones/$v.tar.gz" "${CEREBRO[@]}" 2>/dev/null || tar xzf "versiones/$v.tar.gz" --exclude=ESTADO.md --exclude=CHANGELOG.md --exclude=VERSION
     git checkout -- CHANGELOG.md 2>/dev/null || true
