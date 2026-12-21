@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.5 · 2026-12-21
+- Estilo ilustrado (brazos y perfiles de personas, piel de cerca en 2D), voz Federico, plantilla 'la ciencia de que el perfume dure' y reglas para que no salgan cuadros dañados
+
 ## v1.4 · 2026-12-20
 - Motor 3D (Three.js en Remotion) con plantilla del video 'dónde ponerse el perfume', revisor de cuadros dañados (herramientas/revisar_cuadros.py) y ayudante revisor de video
 
