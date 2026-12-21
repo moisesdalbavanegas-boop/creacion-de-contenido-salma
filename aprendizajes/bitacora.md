@@ -56,3 +56,8 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Referencia: Harue perfumes (Dg0GF3whVEX). Se tomó la forma de explicar con objetos que se transforman; tema, colores y dibujos son nuestros. Moisés pidió Salmita, antebrazos y "no le niegues atomizaciones".
 - Motor nuevo: Three.js dentro de Remotion. Primer uso de un ayudante revisor (subagente) que miró la hoja de cuadros: 12 detalles corregidos.
 - Archivo: /mnt/project-files/contenido/videos/salma-donde-ponerse-perfume_voz-alejandro_v1.mp4 (48,5 s, 4,8 MB). Pendiente aprobación de Moisés y hora (mejor hora de la mañana).
+
+## 2026-12-21 · Video "La ciencia de que el perfume dure" (v1.6)
+- Moisés pagó ElevenLabs Starter y creó su voz **Federico**; se usa con `eleven_v3` (la toma de `multilingual_v2` dijo "Salma Perfume" y juntó frases).
+- Rehecho sin maniquí: brazos ilustrados, perfiles de personas, piel de cerca, balanza cítricos vs. vainilla/maderas, corte de piel con la sangre, nariz que se acostumbra, ×1…×6 con Salmita. Guion con "secreto" en el gancho (ya no hueles tu propio perfume) que se resuelve al final.
+- Revisado por un subagente (nota 7/10 → se corrigieron tamaños, contraste y cruces de texto).
