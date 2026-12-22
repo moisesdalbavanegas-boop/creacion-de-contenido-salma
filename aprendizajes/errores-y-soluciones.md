@@ -12,6 +12,8 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 ## Tono y marca
 - **Por ahora NO usar fotos ni videos del local** (Moisés aún lo está adecuando, 22-dic). Usar diseños, Salmita, frascos/productos en fondo limpio, manos, o capturas tipo chat. Volver a lo real cuando él avise.
 - **Nunca** "eche"; sí "ajá", "mi vida". (20-dic)
+- **El local abre de 8 a. m. a 6 p. m.: no programar nada a las 6 p. m. ni después; lo mejor, antes de las 4 p. m.** (22-dic, pedido de Moisés)
+- **Sin fotos del local** hasta que Moisés termine de adecuarlo: usar diseños con Salmita, frascos de cerca o manos sobre fondo liso. (22-dic)
 - Regalo extra = **"ñapa"**, no "yapa" (no es costeño). (22-dic)
 - Hashtags solo propios y de tema (#PerfumeTok). Nunca el de la marca original (por ejemplo #baccaratrouge540). (20-dic)
 - **Sin música de fondo**, por ahora: solo voz + efectos sutiles. Cada etiqueta, gota, objeto y cambio de escena lleva su sonido (pop, tic, barrido, burbuja, latido) sincronizado con lo que entra. (20 y 21-dic)
