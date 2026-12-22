@@ -37,7 +37,7 @@
 - **Sin fotos ni videos del local por ahora** (lo está adecuando). Buscar otras opciones: diseños, Salmita, productos en fondo limpio, manos, chats.
 
 ## Pendientes
-- **Carrusel "6, 25 o 45 mil" (S2-02, mié 23-dic 12 m. (el kit animado sale a las 10 a. m.), IG + TikTok)**: APROBADO por Moisés y PROGRAMADO en Metricool (IG 480829809, TikTok 480829843). Después: revisar cómo le fue. `contenido/borradores/2026-12-23-regalo-6-25-45.md`. Si dice sí: programar en Metricool. El plan de la semana ya está ajustado (sin local, máx. 4 p. m.).
+- **Carrusel "6, 25 o 45 mil" (S2-02, mié 23-dic 12 m. (el kit animado sale a las 10 a. m.), IG + TikTok)**: APROBADO por Moisés y PROGRAMADO en Metricool (IG 481017861, TikTok 481017876). Después: revisar cómo le fue. `contenido/borradores/2026-12-23-regalo-6-25-45.md`. Si dice sí: programar en Metricool. El plan de la semana ya está ajustado (sin local, máx. 4 p. m.).
 - Historias en Metricool (IG): chat de WhatsApp hoy 22-dic **1 p. m.** (movida desde las 6 p. m.) · aviso "descansamos el 25, volvemos el 26" el **jue 24-dic 11 a. m.** (uuid 8225283054185104687; imagen en `contenido/publicar/`). Moisés dio el visto bueno del aviso y dejó la hora a mi criterio.
 - Plan de la semana de Navidad (borrador, falta el sí de Moisés): `contenido/borradores/2026-12-21-plan-semana.md`. Preguntar hasta qué hora abren el 24-dic.
 - Video 540 **publicado** el lun 21-dic, 10 a. m. (IG + TikTok). TikTok a las ~20 h: 190 vistas, 4 comentarios y 9 compartidos (lo más compartido hasta ahora). Moisés: responder los comentarios.
