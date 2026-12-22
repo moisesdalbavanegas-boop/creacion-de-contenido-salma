@@ -36,7 +36,7 @@
 - Plan de la semana de Navidad (borrador, falta el sí de Moisés): `contenido/borradores/2026-12-21-plan-semana.md`. Preguntar hasta qué hora abren el 24-dic.
 - Video 540 **publicado** el lun 21-dic, 10 a. m. (IG + TikTok). TikTok a las ~20 h: 190 vistas, 4 comentarios y 9 compartidos (lo más compartido hasta ahora). Moisés: responder los comentarios.
 - Video "la ciencia de que el perfume dure" (voz Alex, 62 s): **aprobado por Moisés** y programado en Metricool para el **martes 22-dic a las 10 a. m.** en IG Reel + TikTok (post 477915527, uuid -7483985633835399097). Después de publicado: revisar cómo le fue.
-- **Kit Nochebuena (S2-01, mar 22-dic 6 p. m.)**: `contenido/borradores/2026-12-22-kit-nochebuena.md`. Recomendado: carrusel de 4 fotos reales (o el reel de 25 s). Falta: confirmar qué original va (borrador: Mandarin Sky $200.000), las fotos y el sí de Moisés.
+- **Kit Nochebuena (S2-01, mar 22-dic 3 p. m.)**: carrusel terminado sin fotos del local en `contenido/carruseles/2026-12-22-kit-nochebuena/`; texto en `contenido/borradores/2026-12-22-kit-nochebuena.md`. Falta: el sí de Moisés y confirmar Mandarin Sky a $200.000.
 - Historias del 22-dic: `contenido/borradores/2026-12-22-historias-y-estado.md`. Para el 23 y 24 falta: costo y hora de corte del domicilio, y horario del 24.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Metricool sin datos de IG desde el 5-dic (ya se reconectó el 19-dic). Si sigue: soporte de Metricool.
