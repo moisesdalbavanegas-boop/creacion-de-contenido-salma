@@ -6,7 +6,7 @@
 ## CAMBIOS del 22-dic (manda sobre la tabla de abajo)
 Sin fotos del local y máximo 4 p. m. Local cerrado el 25, vuelve el 26.
 - **Mié 23, 10 a. m.** · Kit Nochebuena animado (otro hilo).
-- **Mié 23, 3 p. m.** · Carrusel "6, 25 o 45 mil": HECHO, ver `2026-12-23-regalo-6-25-45.md`.
+- **Mié 23, 12 m.** · Carrusel "6, 25 o 45 mil": HECHO, ver `2026-12-23-regalo-6-25-45.md`.
 - **Jue 24, 9 a. m.** · Historia "¿Te cogió la tarde con el regalo?" en diseño. Falta la hora de cierre del 24.
 - **Sáb 26, 12 m.** · Reel animado "¿Te regalaron plata? Ya sabes en qué gastarla".
 - **Dom 27, 12 m.** · Carrusel "¿Qué perfume estrenas este 31?" en diseño.
