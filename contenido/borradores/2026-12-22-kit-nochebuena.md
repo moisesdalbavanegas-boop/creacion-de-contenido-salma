@@ -1,6 +1,6 @@
 # S2-01 · Kit Nochebuena · martes 22 dic 2026, 3 p. m. (Instagram y TikTok)
 
-Estado: **carrusel terminado, falta el sí de Moisés**.
+Estado: **aprobado por Moisés y programado hoy 3 p. m.** (Metricool IG 480820694, TikTok 480820738).
 Cambios del 22-dic, pedidos por Moisés: **sin fotos del local** (lo está adecuando) y **más temprano** (abren de 8 a. m. a 6 p. m.). Antes iba con fotos del local a las 6 p. m.
 
 ## Hora
