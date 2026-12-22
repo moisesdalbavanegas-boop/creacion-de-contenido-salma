@@ -40,6 +40,7 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 - **Formato "captura pequeña + diseño alrededor"** (le gusta): chat como screenshot dentro de un celular y afuera titular, marca y botón. Plantillas: `generar-chat-whatsapp.py` + `generar-marco-celular.py` en `contenido/historias/2026-12-20-al-22/`. (20-dic)
 - **Chat que parezca WhatsApp de verdad:** barra verde #008069, fondo #EFEAE2, burbujas blancas (entran) y #D9FDD3 (salen), chulitos azules, hora pequeña, emojis estilo iPhone (PNG de Apple de `raw.githubusercontent.com/iamcal/emoji-data/master/img-apple-160/<código>.png`; el Chrome del servidor pinta emojis de Android). (20-dic)
 - **Letra legible en el celular:** dentro de una captura, mínimo ~30 px en la imagen final de 1080×1920. Truco: sacar el chat a 900×1600 y meterlo en un celular de 670 px de ancho. (20-dic)
+- **Reglas de animación de Moisés (22-dic):** rebote al final de cada entrada, entradas escalonadas, parallax, micro movimiento, cámara que sigue lo importante, texto con máscara (no pop ni fade), máx. 2 líneas y texto por encima de y≈1180. Detalle: `conocimiento/reglas-animacion-moises.md`.
 
 ## Subir y programar
 - **Exportar comprimido** (`-crf 23`, quedan de 3-4 MB y se ven igual): el Drive no deja más de ~7,5 MB por envío. (19-dic)
