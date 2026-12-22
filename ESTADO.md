@@ -36,6 +36,7 @@
 - Plan de la semana de Navidad (borrador, falta el sí de Moisés): `contenido/borradores/2026-12-21-plan-semana.md`. Preguntar hasta qué hora abren el 24-dic.
 - Video 540 (voz Alejandro, sin música) PROGRAMADO en Metricool (post 477132001, ya con la foto real del frasco) para el **lunes 21-dic, 10 a. m.** (mejor hora de la mañana según Metricool; Moisés no lo quería tan tarde), TikTok e Instagram: `/mnt/project-files/contenido/videos/salma-historia-baccarat540_voz-alejandro_v3-frasco-real.mp4`.
 - Video "la ciencia de que el perfume dure" (voz Alex, 62 s): **aprobado por Moisés** y programado en Metricool para el **martes 22-dic a las 10 a. m.** en IG Reel + TikTok (post 477915527, uuid -7483985633835399097). Después de publicado: revisar cómo le fue.
+- **Kit Nochebuena (S2-01, mar 22-dic 6 p. m.)**: borrador listo en `contenido/borradores/2026-12-22-kit-nochebuena.md` (reel con video real). Falta: Moisés confirma qué original va (borrador usa Mandarin Sky $200.000), lo graba y dice sí. Ojo cupo Metricool: si está lleno, subir a mano.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Metricool sin datos de IG desde el 5-dic (ya se reconectó el 19-dic). Si sigue: soporte de Metricool.
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
