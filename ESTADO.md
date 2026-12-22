@@ -39,9 +39,10 @@
 ## Pendientes
 - Historias en Metricool (IG): chat de WhatsApp hoy 22-dic **1 p. m.** (movida desde las 6 p. m.) · aviso "descansamos el 25, volvemos el 26" el **jue 24-dic 11 a. m.** (uuid 8225283054185104687; imagen en `contenido/publicar/`). Moisés dio el visto bueno del aviso y dejó la hora a mi criterio.
 - Plan de la semana de Navidad (borrador, falta el sí de Moisés): `contenido/borradores/2026-12-21-plan-semana.md`. Preguntar hasta qué hora abren el 24-dic.
-- Video 540 (voz Alejandro, sin música) PROGRAMADO en Metricool (post 477132001, ya con la foto real del frasco) para el **lunes 21-dic, 10 a. m.** (mejor hora de la mañana según Metricool; Moisés no lo quería tan tarde), TikTok e Instagram: `/mnt/project-files/contenido/videos/salma-historia-baccarat540_voz-alejandro_v3-frasco-real.mp4`.
+- Video 540 **publicado** el lun 21-dic, 10 a. m. (IG + TikTok). TikTok a las ~20 h: 190 vistas, 4 comentarios y 9 compartidos (lo más compartido hasta ahora). Moisés: responder los comentarios.
 - Video "la ciencia de que el perfume dure" (voz Alex, 62 s): **aprobado por Moisés** y programado en Metricool para el **martes 22-dic a las 10 a. m.** en IG Reel + TikTok (post 477915527, uuid -7483985633835399097). Después de publicado: revisar cómo le fue.
-- **Kit Nochebuena (S2-01, mar 22-dic; **mover antes de las 4 p. m.** y sin fotos del local)**: borrador listo en `contenido/borradores/2026-12-22-kit-nochebuena.md` (reel con video real). Falta: Moisés confirma qué original va (borrador usa Mandarin Sky $200.000), lo graba y dice sí. Ojo cupo Metricool: si está lleno, subir a mano.
+- **Kit Nochebuena (S2-01)**: aprobado por Moisés y PROGRAMADO hoy mar 22-dic 3 p. m. en Metricool, carrusel de 4 imágenes sin fotos del local: Instagram post 480820694 y TikTok post 480820738. Después: revisar cómo le fue.
+- Historias del 22-dic: `contenido/borradores/2026-12-22-historias-y-estado.md`. Para el 23 y 24 falta: costo y hora de corte del domicilio, y horario del 24.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Metricool sin datos de IG desde el 5-dic (ya se reconectó el 19-dic). Si sigue: soporte de Metricool.
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
