@@ -11,7 +11,8 @@ const JS=fs.readFileSync(path.join(__dirname,'../../mascota/svg/salmita.js'),'ut
 const have=n=>fs.existsSync(DIR+'/assets/'+n+'.jpg')?'file://'+DIR+'/assets/'+n+'.jpg':'';
 const IM={grosella:have('grosella'),bergamota:have('bergamota'),manzana:have('manzana'),pina:have('pina'),abedul:have('abedul'),musgo:have('musgo'),ambar:have('ambar'),almizcle:have('almizcle'),pachuli:have('pachuli'),napoleon:have('napoleon'),botella:have('botella')};
 const FONT='<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&family=Playfair+Display:ital,wght@0,800;1,700&display=swap" rel="stylesheet">';
-const bottle=(id,liq,silueta)=>`<svg id="${id}" viewBox="0 0 200 380" style="overflow:visible"><defs>
+const BOT=fs.existsSync(DIR+'/assets/botella.png')?'file://'+DIR+'/assets/botella.png':'';
+const bottle=(id,liq,silueta)=>(BOT&&!silueta)?`<img id="${id}" src="${BOT}" style="width:100%;aspect-ratio:200/380;object-fit:contain;display:block">`:`<svg id="${id}" viewBox="0 0 200 380" style="overflow:visible"><defs>
 <linearGradient id="${id}g" x1="0" x2="1"><stop offset="0" stop-color="#cfe3f2" stop-opacity=".55"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".18"/><stop offset="1" stop-color="#9fbad0" stop-opacity=".5"/></linearGradient>
 <linearGradient id="${id}s" x1="0" x2="1"><stop offset="0" stop-color="#8d949c"/><stop offset=".45" stop-color="#f4f6f8"/><stop offset="1" stop-color="#7b838c"/></linearGradient>
 <linearGradient id="${id}l" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${liq}"/><stop offset="1" stop-color="#0a1a2c"/></linearGradient></defs>
@@ -21,7 +22,8 @@ ${silueta?`<g fill="#05070d"><rect x="66" y="26" width="68" height="54" rx="7"/>
 <rect x="82" y="78" width="36" height="26" fill="#cfd6dd"/><rect x="66" y="26" width="68" height="54" rx="7" fill="url(#${id}s)"/><rect x="66" y="64" width="68" height="4" fill="#5b636b" opacity=".5"/>
 <rect x="52" y="214" width="96" height="84" rx="4" fill="#ece6d3"/><text x="100" y="246" text-anchor="middle" font-family="Playfair Display" font-weight="800" font-size="20" fill="#2b2b2b">AVENTUS</text><text x="100" y="268" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="9" fill="#555" letter-spacing="2">INSPIRADO EN</text><path d="M70 278h60" stroke="#b98a2a" stroke-width="2"/>
 <rect x="40" y="112" width="12" height="236" rx="6" fill="#fff" opacity=".35"/><rect x="146" y="112" width="6" height="236" rx="3" fill="#fff" opacity=".18"/>`}</svg>`;
-const med=(k,lab,i)=>`<div class="med" id="m_${k}"><div class="ph" style="background-image:url('${IM[k]}')"></div><div class="lb">${lab}</div></div>`;
+const FB={bergamota:`<svg viewBox="0 0 100 100" width="100%" height="100%"><rect width="100" height="100" fill="#cfd96b"/><circle cx="50" cy="50" r="40" fill="#f2d33b"/><circle cx="50" cy="50" r="34" fill="#f7e783"/>${[0,1,2,3,4,5,6,7].map(i=>`<path d="M50 50 L${50+31*Math.cos(i*Math.PI/4+0.1)} ${50+31*Math.sin(i*Math.PI/4+0.1)} A31 31 0 0 1 ${50+31*Math.cos((i+1)*Math.PI/4-0.1)} ${50+31*Math.sin((i+1)*Math.PI/4-0.1)}Z" fill="#fbf1b4"/>`).join('')}</svg>`,almizcle:`<svg viewBox="0 0 100 100" width="100%" height="100%"><rect width="100" height="100" fill="#8a6a4a"/><circle cx="35" cy="40" r="30" fill="#b99468" opacity=".7"/><circle cx="68" cy="66" r="34" fill="#5a4030" opacity=".7"/></svg>`};
+const med=(k,lab,i)=>`<div class="med" id="m_${k}"><div class="ph" style="background-image:url('${IM[k]}')">${IM[k]?'':(FB[k]||'')}</div><div class="lb">${lab}</div></div>`;
 const html=`<!doctype html><meta charset=utf-8>${FONT}<style>
 *{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#050912;font-family:Poppins;color:#fff;position:relative}
 #bg{position:absolute;inset:0;background:linear-gradient(180deg,#0a1630,#050912)}#glow{position:absolute;left:-200px;top:300px;width:1480px;height:1200px;border-radius:50%;filter:blur(40px)}
@@ -38,7 +40,7 @@ const html=`<!doctype html><meta charset=utf-8>${FONT}<style>
 .c.s{font-size:76px}.c em{font-style:normal;color:#f2c14e}.c i{font-style:normal;color:#43d6c4}
 .edge{position:absolute;top:-10px;bottom:-10px;width:8px;background:#fff;box-shadow:0 0 22px #fff;opacity:0}
 #hero{position:absolute;left:0;right:0;top:600px;height:560px}
-.med{position:absolute;width:210px;text-align:center;opacity:0}.med .ph{width:210px;height:210px;border-radius:50%;background:#1b2a40 center/cover;border:6px solid #f2c14e;box-shadow:0 0 30px rgba(242,193,78,.45),inset 0 0 20px rgba(0,0,0,.4)}
+.med{position:absolute;width:210px;text-align:center;opacity:0}.med .ph{overflow:hidden;width:210px;height:210px;border-radius:50%;background:#1b2a40 center/cover;border:6px solid #f2c14e;box-shadow:0 0 30px rgba(242,193,78,.45),inset 0 0 20px rgba(0,0,0,.4)}
 .med .lb{margin-top:12px;font-weight:800;font-size:34px;letter-spacing:1px;text-transform:uppercase;text-shadow:0 4px 12px #000}
 .tier{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:34px;letter-spacing:8px;color:#f2c14e;opacity:0}
 #bt{position:absolute;left:50%;width:300px;margin-left:-150px;top:600px}#bt svg{width:100%;display:block}
@@ -63,8 +65,8 @@ const html=`<!doctype html><meta charset=utf-8>${FONT}<style>
 #slash{left:560px;top:830px;width:390px;height:22px;background:#ff4d4d;border-radius:12px;transform:rotate(-35deg);transform-origin:left center}
 #info{left:90px;right:90px;top:640px;padding:44px 50px;border-radius:44px;background:linear-gradient(160deg,#122340,#0a1226);border:5px solid #f2c14e;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.6)}
 #info .a{font-weight:800;font-size:60px;line-height:1.1;color:#f2c14e}#info .b{font-weight:700;font-size:44px;margin-top:14px}#info .w{display:inline-block;margin-top:24px;background:#25d366;color:#052b12;font-weight:800;font-size:56px;padding:18px 46px;border-radius:70px}
-#cm{left:90px;right:90px;top:760px;padding:34px 40px;border-radius:44px;background:#0f1b30;border:4px solid #f2c14e;font-weight:700;font-size:54px;display:flex;align-items:center;gap:20px}
-#cm .cur{display:inline-block;width:6px;height:60px;background:#fff;vertical-align:middle}#fol{left:0;right:0;top:1010px;text-align:center;font-weight:800;font-size:44px;letter-spacing:3px}#fol b{color:#f2c14e}
+#cm{left:90px;right:90px;top:660px;padding:34px 40px;border-radius:44px;background:#0f1b30;border:4px solid #f2c14e;font-weight:700;font-size:54px;display:flex;align-items:center;gap:20px}
+#cm .cur{display:inline-block;width:6px;height:60px;background:#fff;vertical-align:middle}#fol{left:0;right:0;top:850px;text-align:center;font-weight:800;font-size:44px;letter-spacing:3px}#fol b{color:#f2c14e}
 </style><body>
 <div id=bg></div><div id=glow></div><div id=rays></div><div id=dust></div>
 <div id=cam>
@@ -132,10 +134,10 @@ document.getElementById('cs').innerHTML=salmita('feliz',{halo:false});
 const SC=[[0,t_av-0.15],[t_av-0.15,t_abre-0.2],[t_abre-0.2,t_luego-0.1],[t_luego-0.1,t_fondo-0.55],[t_fondo-0.55,t_ahora-0.1],[t_ahora-0.1,t_los-0.1],[t_los-0.1,t_osea-0.1],[t_osea-0.1,t_por-0.1],[t_por-0.1,t_nos-0.1],[t_nos-0.1,t_cual-0.1],[t_cual-0.1,DUR]];
 const GL=['#1e6bd6','#d4a63a','#c9d83a','#8892a0','#b8641e','#d63a3a','#d4a63a','#9a4fd6','#2aa3a0','#d4a63a','#1e6bd6'];
 const $=id=>document.getElementById(id);const set=(el,o,x,y,s,r)=>{el.style.opacity=o;el.style.transform='translate('+(x||0)+'px,'+(y||0)+'px) scale('+(s==null?1:s)+') rotate('+(r||0)+'deg)'};
-const medPos=(n,i,y)=>{const gap=240,w=n*gap;return [(1080-w)/2+i*gap+15,y]};
+const medPos=(n,i,y)=>{const gap=236,w=n*gap;return [(1080-w)/2+i*gap+13,y]};
 function medShow(k,t,t0,n,i,y,out){const m=$('m_'+k);const q=eb((t-t0)/0.55);const o=cl((t-t0)/0.2)*(out==null?1:cl((out-t)/0.3));const [x,yy]=medPos(n,i,y);const bob=Math.sin(t*2.4+i)*8;
  m.style.left=x+'px';m.style.top=(yy+(1-cl(q,0,1.15))*160+bob)+'px';m.style.opacity=o;m.style.transform='scale('+(0.3+0.7*q)+') rotate('+((1-cl(q))*-12)+'deg)'}
-function tier(id,t,a,b){const e=$(id);e.style.opacity=cl((t-a)/0.3)*cl((b-t)/0.3);e.style.top=(-30+(1-eo((t-a)/0.4))*30)+'px'}
+function tier(id,t,a,b){const e=$(id);e.style.opacity=cl((t-a)/0.3)*cl((b-t)/0.3);e.style.top=(10+(1-eo((t-a)/0.4))*30)+'px'}
 function cap(t){CAPS.forEach((c,i)=>{const el=$('cp'+i);const a=c[0],b=i<CAPS.length-1?CAPS[i+1][0]:DUR;const edge=el.querySelector('.edge');
  const inn=cl((t-a)/0.34),out=cl((t-(b-0.2))/0.2);
  if(t<a||t>b){el.style.visibility='hidden';return}el.style.visibility='visible';
@@ -150,8 +152,8 @@ function set_(t){
  D.forEach(d=>{const y=(d.y-t*d.v+3840)%1960-20;d.e.style.transform='translate('+(d.x+Math.sin(t*.8+d.ph)*24*(d.v/34))+'px,'+y+'px)'});
  // cámara: empuje lento + sigue lo importante
  let fx=0,fy=0,zs=1+0.07*(ts/Math.max(dur,1));
- if(s==2){const i=t>=t_pina?3:t>=t_man?2:t>=t_ber?1:0;fx=-(i-1.5)*34}
- if(s==4){const i=t>=t_pach?3:t>=t_alm?2:t>=t_amb?1:0;fx=-(i-1.5)*34}
+ if(s==2){const i=t>=t_pina?3:t>=t_man?2:t>=t_ber?1:0;fx=-(i-1.5)*12}
+ if(s==4){const i=t>=t_pach?3:t>=t_alm?2:t>=t_amb?1:0;fx=-(i-1.5)*12}
  if(s==5){fx=Math.sin(t*38)*(ts<0.5?12*(1-ts/0.5):0)}
  const cam=$('cam');cam.style.transform='translate('+fx+'px,'+fy+'px) scale('+zs+')';
  // barra de íconos: se enciende uno por uno con rebote
@@ -164,12 +166,12 @@ function set_(t){
  let bx=0,by=0,bsc=1,bo=1,brot=Math.sin(t*1.3)*2;
  if(s==0){bsc=0.95+0.05*eo(t/1.2);by=-20+Math.sin(t*1.8)*12;bo=cl(t/0.5)}
  if(s==1){bsc=0.98*eb((t-t_av)/0.7);by=-30+Math.sin(t*1.8)*10;bx=t>=t_nap-0.2?-300*eo((t-t_nap+0.2)/0.6):0;bsc*=t>=t_nap-0.2?1-0.28*eo((t-t_nap+0.2)/0.6):1}
- if(s==2||s==3||s==4){bsc=0.42;by=150+Math.sin(t*1.8)*6;if(s==3)bx=330}
+ if(s==2||s==3||s==4){bsc=0.4;by=185+Math.sin(t*1.8)*6;if(s==3)bx=330}
  if(s==5){bsc=0.5;by=60;bo=0}
  if(s==6){bsc=0.6;by=110;bx=0;bo=cl((t_dicen-t)/0.3)}
  if(s==7){bo=0}
  if(s==8){bsc=0.95*eb((t-SC[8][0])/0.7);by=-10+Math.sin(t*1.8)*8;bx=-170}
- if(s==9){bsc=0.6;by=100;bx=-250*eo((t-SC[9][0])/0.6)+250*0;bo=1}
+ if(s==9){bsc=0.6;by=100;bx=-250*eo((t-SC[9][0])/0.6);bo=cl((SC[9][0]+0.5-t)/0.4)}
  if(s==10){bo=0}
  const base='translate('+bx+'px,'+by+'px) scale('+bsc+') rotate('+brot+'deg)';
  bt.style.transform=base;bs.style.transform=base;bt.style.opacity=(s==0&&t<t_av?0:rev)*bo;bs.style.opacity=(s==0&&t<t_av?1:1-rev)*(s<=1?1:0);bt.style.filter='drop-shadow(0 0 '+(30+20*Math.sin(t*2))+'px '+GL[s]+'aa)';bs.style.filter='drop-shadow(0 0 40px #1e6bd6aa)';
@@ -177,17 +179,17 @@ function set_(t){
  // ESCENA 2: año + Napoleón
  const an=$('anio');const aq=eb((t-(t_av+0.9))/0.6);set(an,cl((t-(t_av+0.9))/0.2)*(t>=t_nap-0.3?cl((t_nap-0.1-t)/0.3):1),0,-10+(1-cl(aq,0,1.1))*-120,0.8+0.2*aq,0);
  an.style.display='none';
- const nq=eb((t-(t_nap-0.2))/0.7);set($('nap'),cl((t-(t_nap-0.2))/0.25)*cl((t_abre-0.3-t)/0.3),130*(1-nq)+ 120,0,(0.8+0.2*nq)*1,0);$('nap').style.left='360px';$('nap').style.width='640px';$('nap').style.height='440px';$('nap').style.top='-20px';$('nap').style.backgroundImage=IMN?'url("'+IMN+'")':'none';$('nap').style.backgroundPosition='center '+(10+ts*3)+'%';$('nap').style.transform+=' translateX('+(Math.sin(t*1.1)*8)+'px)';
+ const nq=eb((t-(t_nap-0.2))/0.7);set($('nap'),cl((t-(t_nap-0.2))/0.25)*cl((t_abre-0.3-t)/0.3),150*(1-nq),0,(0.8+0.2*nq)*1,0);$('nap').style.left='400px';$('nap').style.width='600px';$('nap').style.height='500px';$('nap').style.top='-20px';$('nap').style.backgroundImage=IMN?'url("'+IMN+'")':'none';$('nap').style.backgroundPosition='center '+(10+ts*3)+'%';$('nap').style.transform+=' translateX('+(Math.sin(t*1.1)*8)+'px)';
  // ESCENA 3-5: medallones
  tier('t1',t,t_abre,t_luego-0.2);tier('t2',t,t_luego,t_fondo-0.6);tier('t3',t,t_fondo-0.5,t_ahora-0.2);
- [['grosella',t_gro],['bergamota',t_ber],['manzana',t_man],['pina',t_pina]].forEach(([k,a],i)=>medShow(k,t,a-0.1,4,i,40,t_luego-0.15));
- medShow('abedul',t,t_abe-0.1,1,0,10,t_fondo-0.55);
- [['musgo',t_mus],['ambar',t_amb],['almizcle',t_alm],['pachuli',t_pach]].forEach(([k,a],i)=>medShow(k,t,a-0.1,4,i,40,t_ahora-0.15));
- ['abedul'].forEach(k=>{const m=$('m_'+k);m.style.width='280px';m.querySelector('.ph').style.cssText+=';width:280px;height:280px';m.style.left=((1080-280)/2-60)+'px'});
+ [['grosella',t_gro],['bergamota',t_ber],['manzana',t_man],['pina',t_pina]].forEach(([k,a],i)=>medShow(k,t,a-0.1,4,i,60,t_luego-0.15));
+ medShow('abedul',t,t_abe-0.1,1,0,40,t_fondo-0.55);
+ [['musgo',t_mus],['ambar',t_amb],['almizcle',t_alm],['pachuli',t_pach]].forEach(([k,a],i)=>medShow(k,t,a-0.1,4,i,60,t_ahora-0.15));
+ ['abedul'].forEach(k=>{const m=$('m_'+k);m.style.width='280px';m.querySelector('.ph').style.cssText+=';width:280px;height:280px';m.style.left=((1080-280)/2-70)+'px'});
  // humo del abedul
  // líquido del frasco por etapa (sube la intensidad)
  // ESCENA 6: problema: tres frascos casi iguales + ≠
- const q6=s==5?1:0;[['x1',0],['x2',1],['x3',2]].forEach(([id,i])=>{const el=$(id);const a=SC[5][0]+0.5+i*0.35;const q=eb((t-a)/0.5);el.style.left=(60+i*330)+'px';el.style.top=(630+(1-cl(q,0,1.1))*180+Math.sin(t*2+i)*7)+'px';el.style.opacity=(s==5?cl((t-a)/0.2):0)*cl((SC[5][1]-t)/0.3);el.style.transform='scale('+(0.4+0.6*q)+')';el.style.zIndex=3;el.querySelector('.bx').style.width='190px'});
+ const q6=s==5?1:0;[['x1',0],['x2',1],['x3',2]].forEach(([id,i])=>{const el=$(id);const a=SC[5][0]+0.5+i*0.35;const q=eb((t-a)/0.5);el.style.left=(60+i*330)+'px';el.style.top=(600+(1-cl(q,0,1.1))*180+Math.sin(t*2+i)*7)+'px';el.style.opacity=(s==5?cl((t-a)/0.2):0)*cl((SC[5][1]-t)/0.3);el.style.transform='scale('+(0.4+0.6*q)+')';el.style.zIndex=3;el.querySelector('.bx').style.width='190px'});
  set($('neq'),s==5?cl((t-(t_cada-0.1))/0.2)*cl((SC[5][1]-t)/0.3):0,0,(1-eb((t-(t_cada-0.1))/0.5))*-80,1,0);$('neq').style.top='1000px';$('neq').style.fontSize='120px';
  // ESCENA 7: número, medalla y monedas
  const mq=eb((t-(t_dicen-0.1))/0.7);set($('medalla'),s==6?cl((t-(t_dicen-0.1))/0.2)*cl((SC[6][1]-t)/0.3):0,0,(1-cl(mq,0,1.1))*160,0.6+0.4*mq,(1-mq)*-20+Math.sin(t*2)*2);
@@ -210,7 +212,7 @@ function set_(t){
  // Salmita: abajo, siempre con micro movimiento; cambia de gesto por escena y sube a abrazar el frasco en la versión inspirada
  const ex=s<2?'pensativa':s<5?'feliz':s==5?'sorprendida':s==6?'sorprendida':s==7?'guiño':s==8?'emocionada':s==9?'celebrando':'guiño';sal(ex);
  const sa=$('sal');const sq=eb((t-(t_fam+0.5))/0.7);let sx=60,sy=930,sscale=0.75;
- if(s==5){sx=380;sy=960;sscale=0.5}if(s==8){sx=640;sy=840;sscale=0.85}if(s==9){sx=770;sy=1010;sscale=0.6}if(s==10){sx=700;sy=900;sscale=0.85}
+ if(s==5){sx=385;sy=960;sscale=0.5}if(s==8){sx=640;sy=840;sscale=0.85}if(s==9){sx=770;sy=1010;sscale=0.6}if(s==10){sx=385;sy=930;sscale=0.8}
  sa.style.left=sx+'px';sa.style.top=sy+'px';sa.style.opacity=cl((t-(t_fam+0.5))/0.3);sa.style.transform='translateY('+((1-cl(sq,0,1.1))*320+Math.sin(t*3)*8)+'px) rotate('+(Math.sin(t*2.2)*4)+'deg) scale('+sscale+')';
 }
 window.set=set_;window.EV={caps:CAPS.map(c=>c[0]),sc:SC.map(x=>x[0]),med:[t_gro,t_ber,t_man,t_pina,t_abe,t_mus,t_amb,t_alm,t_pach],av:t_av,num:t_num,dicen:t_dicen,jug:t_jug,ins:t_ins,fort:t_fort,dur:DUR};
@@ -218,8 +220,8 @@ window.set=set_;window.EV={caps:CAPS.map(c=>c[0]),sc:SC.map(x=>x[0]),med:[t_gro,
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
 const hp=path.join(DIR,'page.html');fs.writeFileSync(hp,html.replace(/\$\{IM(\w+)\}/g,'').replace('const W=','const IMN='+JSON.stringify(IM.napoleon)+';const IM='+JSON.stringify(IM)+';const W='));
 p.on('console',m=>{const t=m.text();if(/CAP|rror/.test(t))console.log('page:',t)});p.on('pageerror',e=>console.log('PAGEERR',e.message));
-await p.goto('file://'+hp,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
-fs.writeFileSync(DIR+'/ev.json',JSON.stringify(await p.evaluate(()=>window.EV)));
+await p.goto('file://'+hp,{waitUntil:'networkidle'});await p.waitForFunction(()=>window.EV,null,{timeout:60000});await p.evaluate(()=>document.fonts.ready);
+{const ev=await p.evaluate(()=>window.EV);if(ev)fs.writeFileSync(DIR+'/ev.json',JSON.stringify(ev))}
 // poner las fotos de los medallones
 await p.evaluate(()=>{for(const k of Object.keys(IM)){const m=document.getElementById('m_'+k);if(m&&IM[k])m.querySelector('.ph').style.backgroundImage='url("'+IM[k]+'")'}});
 if(process.env.STILLS){for(const t of process.env.STILLS.split(',')){await p.evaluate(x=>window.set(x),+t);await p.screenshot({path:path.join(OUT,'s'+String(t).replace('.','_')+'.jpg'),type:'jpeg',quality:85})}await b.close();console.log('stills');return}
