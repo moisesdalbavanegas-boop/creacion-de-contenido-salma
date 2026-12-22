@@ -33,7 +33,7 @@ const html=`<!doctype html><meta charset=utf-8>${FONT}<style>
 #bar{position:absolute;left:0;right:0;top:78px;height:230px;display:flex;flex-direction:column;align-items:center;gap:20px}
 #chain{display:flex;align-items:center;gap:0}.chip{width:112px;height:112px;border-radius:30px;background:#0f1d33;border:4px solid #26405f;display:flex;align-items:center;justify-content:center;font-size:56px;opacity:.9}
 .chip svg{width:70px;height:70px}.link{width:34px;height:8px;background:#26405f}
-#rot{font-weight:800;font-size:30px;letter-spacing:3px;padding:12px 26px;border-radius:40px;background:#131b2b;border:3px solid #e24c4c;color:#fff;white-space:nowrap}
+#rot{font-weight:800;font-size:36px;letter-spacing:3px;padding:12px 26px;border-radius:40px;background:#131b2b;border:3px solid #e24c4c;color:#fff;white-space:nowrap}
 #rot b{color:#ff6b6b}
 #cap{position:absolute;left:50px;right:50px;top:350px;height:230px;display:flex;align-items:center;justify-content:center;text-align:center}
 .c{position:absolute;left:0;right:0;font-weight:800;font-size:92px;line-height:1.05;text-transform:uppercase;letter-spacing:-1px;text-shadow:0 6px 24px rgba(0,0,0,.6)}
@@ -41,14 +41,14 @@ const html=`<!doctype html><meta charset=utf-8>${FONT}<style>
 .edge{position:absolute;top:-10px;bottom:-10px;width:8px;background:#fff;box-shadow:0 0 22px #fff;opacity:0}
 #hero{position:absolute;left:0;right:0;top:600px;height:560px}
 .med{position:absolute;width:210px;text-align:center;opacity:0}.med .ph{overflow:hidden;width:210px;height:210px;border-radius:50%;background:#1b2a40 center/cover;border:6px solid #f2c14e;box-shadow:0 0 30px rgba(242,193,78,.45),inset 0 0 20px rgba(0,0,0,.4)}
-.med .lb{margin-top:12px;font-weight:800;font-size:34px;letter-spacing:1px;text-transform:uppercase;text-shadow:0 4px 12px #000}
-.tier{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:34px;letter-spacing:8px;color:#f2c14e;opacity:0}
+.med .lb{margin-top:12px;font-weight:800;font-size:35px;letter-spacing:-.5px;line-height:1.05;text-transform:uppercase;text-shadow:0 4px 12px #000}
+.tier{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:40px;letter-spacing:6px;color:#f2c14e;opacity:0}
 #bt{position:absolute;left:50%;width:300px;margin-left:-150px;top:600px}#bt svg{width:100%;display:block}
 #bts{position:absolute;left:50%;width:300px;margin-left:-150px;top:600px}#bts svg{width:100%;display:block}
 #flash{position:absolute;inset:0;background:#fff;opacity:0}
 .obj{position:absolute;opacity:0}
 #nap{left:130px;top:620px;width:820px;height:480px;border-radius:26px;overflow:hidden;border:8px solid #f2c14e;background:#1b2a40 center/cover;box-shadow:0 30px 70px rgba(0,0,0,.6)}
-#nap .t{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(0deg,rgba(0,0,0,.8),rgba(0,0,0,0));font-weight:700;font-size:30px;text-align:center}
+#nap .t{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(0deg,rgba(0,0,0,.8),rgba(0,0,0,0));font-weight:700;font-size:40px;line-height:1.1;text-align:center}
 #anio{left:0;right:0;top:640px;text-align:center;font-family:'Playfair Display';font-weight:800;font-size:260px;color:#f2c14e;text-shadow:0 0 50px rgba(242,193,78,.5)}
 .tag3{position:absolute;width:300px;text-align:center}.tag3 .bx{width:100px;margin:0 auto}.tag3 .bx svg{width:100%}
 .tg{display:inline-block;margin-top:10px;background:#ece6d3;color:#222;font-weight:800;font-size:30px;padding:8px 18px;border-radius:10px;transform:rotate(-3deg)}
@@ -64,7 +64,7 @@ const html=`<!doctype html><meta charset=utf-8>${FONT}<style>
 #tcoin{left:600px;top:690px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3b0,#f2c14e 55%,#a8761a);border:8px solid #a8761a;text-align:center;font-family:'Playfair Display';font-weight:800;font-size:120px;line-height:284px;color:#3a2605}
 #slash{left:560px;top:830px;width:390px;height:22px;background:#ff4d4d;border-radius:12px;transform:rotate(-35deg);transform-origin:left center}
 #info{left:90px;right:90px;top:640px;padding:44px 50px;border-radius:44px;background:linear-gradient(160deg,#122340,#0a1226);border:5px solid #f2c14e;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-#info .a{font-weight:800;font-size:60px;line-height:1.1;color:#f2c14e}#info .b{font-weight:700;font-size:44px;margin-top:14px}#info .w{display:inline-block;margin-top:24px;background:#25d366;color:#052b12;font-weight:800;font-size:56px;padding:18px 46px;border-radius:70px}
+#info .a{font-weight:800;font-size:60px;line-height:1.1;color:#f2c14e}#info .b{font-weight:700;font-size:50px;margin-top:14px}#info .w{display:inline-block;margin-top:24px;background:#25d366;color:#052b12;font-weight:800;font-size:56px;padding:18px 46px;border-radius:70px}
 #cm{left:90px;right:90px;top:660px;padding:34px 40px;border-radius:44px;background:#0f1b30;border:4px solid #f2c14e;font-weight:700;font-size:54px;display:flex;align-items:center;gap:20px}
 #cm .cur{display:inline-block;width:6px;height:60px;background:#fff;vertical-align:middle}#fol{left:0;right:0;top:850px;text-align:center;font-weight:800;font-size:44px;letter-spacing:3px}#fol b{color:#f2c14e}
 </style><body>
@@ -116,7 +116,7 @@ const CAPS=[[0.05,'Lo inspiró un <em>emperador</em>'],[W.find(w=>nrm(w.t)=='lo'
  [t_los-0.05,'Un <em>número</em><br>en el frasco'],[at('tanda',0),'Es el de<br>la <em>tanda</em>'],[t_dicen-0.05,'Dicen que <em>2010–2012</em><br>son las mejores'],[at('venden',0),'Las venden<br><em>carísimo</em>'],
  [t_osea-0.05,'Comprar uno original<br>es <em>jugársela</em>'],
  [t_por-0.05,'Por eso buscan<br>una <i>inspirada</i>'],[t_fort-0.9,'Sin pagar<br>una <em>fortuna</em>'],
- [t_nos-0.05,'Nosotros<br>tenemos <em>la nuestra</em>'],[t_gal-0.05,'Galería <em>Popular</em><br>G135 y G136'],[t_ven-0.05,'Ven, huélela y<br><em>compárala</em>'],
+ [t_nos-0.05,'Nosotros tenemos<br><em>la nuestra</em>'],[t_gal-0.05,'Galería <em>Popular</em><br>G135 y G136'],[t_ven-0.05,'Ven, huélela y<br><em>compárala</em>'],
  [t_cual-0.05,'¿Cuál tanda es<br>la <em>mejor</em>?'],[at('Cuéntamelo',0)-0.05,'Cuéntamelo<br>en <em>comentarios</em>']];
 CAPS.forEach(c=>{if(c[0]==null||isNaN(c[0]))console.log('CAP sin tiempo',c[1])});
 CAPS.sort((a,b)=>a[0]-b[0]);
@@ -182,9 +182,9 @@ function set_(t){
  const nq=eb((t-(t_nap-0.2))/0.7);set($('nap'),cl((t-(t_nap-0.2))/0.25)*cl((t_abre-0.3-t)/0.3),150*(1-nq),0,(0.8+0.2*nq)*1,0);$('nap').style.left='400px';$('nap').style.width='600px';$('nap').style.height='500px';$('nap').style.top='-20px';$('nap').style.backgroundImage=IMN?'url("'+IMN+'")':'none';$('nap').style.backgroundPosition='center '+(10+ts*3)+'%';$('nap').style.transform+=' translateX('+(Math.sin(t*1.1)*8)+'px)';
  // ESCENA 3-5: medallones
  tier('t1',t,t_abre,t_luego-0.2);tier('t2',t,t_luego,t_fondo-0.6);tier('t3',t,t_fondo-0.5,t_ahora-0.2);
- [['grosella',t_gro],['bergamota',t_ber],['manzana',t_man],['pina',t_pina]].forEach(([k,a],i)=>medShow(k,t,a-0.1,4,i,60,t_luego-0.15));
- medShow('abedul',t,t_abe-0.1,1,0,40,t_fondo-0.55);
- [['musgo',t_mus],['ambar',t_amb],['almizcle',t_alm],['pachuli',t_pach]].forEach(([k,a],i)=>medShow(k,t,a-0.1,4,i,60,t_ahora-0.15));
+ [['grosella',t_gro],['bergamota',t_ber],['manzana',t_man],['pina',t_pina]].forEach(([k,a],i)=>medShow(k,t,a-0.1,4,i,75,t_luego-0.15));
+ medShow('abedul',t,t_abe-0.1,1,0,80,t_fondo-0.55);
+ [['musgo',t_mus],['ambar',t_amb],['almizcle',t_alm],['pachuli',t_pach]].forEach(([k,a],i)=>medShow(k,t,a-0.1,4,i,75,t_ahora-0.15));
  ['abedul'].forEach(k=>{const m=$('m_'+k);m.style.width='280px';m.querySelector('.ph').style.cssText+=';width:280px;height:280px';m.style.left=((1080-280)/2-70)+'px'});
  // humo del abedul
  // líquido del frasco por etapa (sube la intensidad)
@@ -211,8 +211,8 @@ function set_(t){
  set($('cm'),s==10?cl((t-SC[10][0])/0.25):0,0,(1-eb((t-SC[10][0])/0.5))*80,1,0);set($('fol'),s==10?cl((t-(t_com-0.2))/0.3):0,0,(1-eb((t-(t_com-0.2))/0.5))*40,1,0);
  // Salmita: abajo, siempre con micro movimiento; cambia de gesto por escena y sube a abrazar el frasco en la versión inspirada
  const ex=s<2?'pensativa':s<5?'feliz':s==5?'sorprendida':s==6?'sorprendida':s==7?'guiño':s==8?'emocionada':s==9?'celebrando':'guiño';sal(ex);
- const sa=$('sal');const sq=eb((t-(t_fam+0.5))/0.7);let sx=60,sy=930,sscale=0.75;
- if(s==5){sx=385;sy=960;sscale=0.5}if(s==8){sx=640;sy=840;sscale=0.85}if(s==9){sx=770;sy=1010;sscale=0.6}if(s==10){sx=385;sy=930;sscale=0.8}
+ const sa=$('sal');const sq=eb((t-(t_fam+0.5))/0.7);let sx=60,sy=900,sscale=0.62;
+ if(s==1){sx=-35;sy=990;sscale=0.5}if(s==2||s==4){sx=800}if(s==5){sx=385;sy=960;sscale=0.5}if(s==8){sx=720;sy=900;sscale=0.7}if(s==9){sx=790;sy=1010;sscale=0.55}if(s==10){sx=385;sy=930;sscale=0.72}
  sa.style.left=sx+'px';sa.style.top=sy+'px';sa.style.opacity=cl((t-(t_fam+0.5))/0.3);sa.style.transform='translateY('+((1-cl(sq,0,1.1))*320+Math.sin(t*3)*8)+'px) rotate('+(Math.sin(t*2.2)*4)+'deg) scale('+sscale+')';
 }
 window.set=set_;window.EV={caps:CAPS.map(c=>c[0]),sc:SC.map(x=>x[0]),med:[t_gro,t_ber,t_man,t_pina,t_abe,t_mus,t_amb,t_alm,t_pach],av:t_av,num:t_num,dicen:t_dicen,jug:t_jug,ins:t_ins,fort:t_fort,dur:DUR};
