@@ -3,6 +3,15 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.14 · 2026-12-22
+- Carrusel 23-dic '6, 25 o 45 mil' con estilo letrero de tienda; plan de Navidad ajustado (sin local, máx. 4 p. m.); arreglo pa' que Salmita no desaparezca en los carruseles
+
+## v1.13 · 2026-12-22
+- Horario del local (8 a. m. a 6 p. m.): publicar antes de las 4 p. m.; sin fotos del local; Kit Nochebuena en carrusel y animado
+
+## v1.12 · 2026-12-22
+- Rutina 22-dic: se dice "ñapa" y no "yapa"; el video con historia (540) fue el más compartido; Kit Nochebuena con plan fácil de 4 fotos reales
+
 ## v1.11 · 2026-12-21
 - Rutina 21-dic: en TikTok el carrusel de fotos reales a las 6-7 p. m. rinde más que el video animado; plan de la semana de Navidad
 
