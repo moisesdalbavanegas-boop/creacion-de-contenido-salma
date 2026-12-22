@@ -15,6 +15,7 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 - **El local abre de 8 a. m. a 6 p. m.: no programar nada a las 6 p. m. ni después; lo mejor, antes de las 4 p. m.** (22-dic, pedido de Moisés)
 - **Sin fotos del local** hasta que Moisés termine de adecuarlo: usar diseños con Salmita, frascos de cerca o manos sobre fondo liso. (22-dic)
 - **Carruseles con Playwright:** si se reusa la misma página con `setContent`, un `const` en el script falla en la 2.ª imagen (Salmita desaparece sin avisar). Poner el script en un bloque `{}`, y verificar que Salmita mide más de 0 px. (22-dic)
+- **Voz con emoción y humana (pedido de Moisés, 22-dic):** `eleven_v3` con etiquetas de emoción (`[excited]`, `[warm][smiling]`, `[playful]`, `[cheerful]`), estabilidad 0, frases como habla la gente ("¡Ajá!", "mi vida"), velocidad casi natural (atempo 1.04) y comprobar con speech-to-text que diga lo escrito. Pedir una voz a la vez: con varias a la vez da 429. (22-dic)
 - **Voz sin eco (pedido de Moisés, 22-dic):** una toma por escena, sin reverberación ni efectos de sala; limpiar con `highpass=90`, `afftdn` y `loudnorm`, y sonidos bajitos (45 %) pa' que no tapen la voz. La duración de cada escena sale de la voz, no al revés. (22-dic)
 - Regalo extra = **"ñapa"**, no "yapa" (no es costeño). (22-dic)
 - Hashtags solo propios y de tema (#PerfumeTok). Nunca el de la marca original (por ejemplo #baccaratrouge540). (20-dic)
