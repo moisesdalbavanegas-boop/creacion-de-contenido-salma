@@ -14,17 +14,17 @@ h1{font-family:'Playfair Display';font-weight:900;font-size:112px;line-height:1.
 .mas{background:#7A1E2C;color:#FAF0DE;border-radius:36px;padding:30px 50px;font-size:52px;font-weight:700;line-height:1.25}
 .ch{display:flex;flex-wrap:wrap;gap:22px;justify-content:center}.ch span{border:4px solid #D9A35E;background:#fff;border-radius:60px;padding:16px 34px;font-size:42px;font-weight:600;color:#0B0806}
 .wa{background:#7A1E2C;color:#FAF0DE;border-radius:80px;padding:26px 52px;font-size:56px;font-weight:700}
-.m{width:230px}.m svg{width:100%;height:auto;display:block}`;
+.m{width:230px;flex:none}.m svg{width:100%;height:auto;display:block}`;
 const S=[
 ['emocionada',`<div class="k">KIT NOCHEBUENA</div><h1>¿Vas a regalar original? Te damos <i>ñapa</i>.</h1><div class="m"></div>`],
 ['',`<div class="k">EL REGALO</div><h1 style="font-size:88px">Original como Mandarin Sky</h1><div class="precio">$200.000</div><div class="mas">+ un 30 ml de regalo</div><div class="p">Uno pa' regalar y otro pa' ti</div>`],
-['guiño',`<div class="k">LA ÑAPA</div><h1 style="font-size:84px">El aroma del 30 ml lo escoges <i>tú</i></h1><div class="ch"><span>Vainilla Freak</span><span>Yara</span><span>Khamrah Qahwa</span><span>9PM</span><span>Choco Overdose</span></div><div class="p" style="font-size:38px">Preparados inspirados en esos aromas</div><div class="m" style="width:180px"></div>`],
+['guiño',`<div class="k">LA ÑAPA</div><h1 style="font-size:76px">El aroma del 30 ml lo escoges <i>tú</i></h1><div class="ch"><span>Vainilla Freak</span><span>Yara</span><span>Khamrah Qahwa</span><span>9PM</span><span>Choco Overdose</span></div><div class="p" style="font-size:38px">Preparados inspirados en esos aromas</div><div class="m" style="width:125px"></div>`],
 ['',`<div class="k">VEN A OLERLOS</div><h1 style="font-size:92px">Te lo envolvemos ahí mismo</h1><div class="p"><b>Galería Popular de Valledupar</b><br>Locales G135 y G136<br>Abrimos de 8 a. m. a 6 p. m.</div><div class="p" style="font-size:40px">Apártalo por WhatsApp</div><div class="wa">315 835 5822</div>`]];
 (async()=>{const b=await chromium.launch();
-for(const [red,h] of [['ig',1350],['tiktok',1920]]){const p=await b.newPage({viewport:{width:1080,height:h}});
+for(const [red,h] of [['ig',1350],['tiktok',1920]]){const p=await b.newPage({viewport:{width:1080,height:h}});p.on('pageerror',e=>console.log('ERR',String(e).slice(0,150)));
 for(let i=0;i<4;i++){const [e,c]=S[i];
-await p.setContent(`<!doctype html><meta charset=utf-8>${FONT}<style>:root{--h:${h}px}${css}</style><body><div class="cinta"></div><div class="tag"><div class="hoyo"></div>${c}</div><script>${JS};const m=document.querySelector('.m');if(m)m.innerHTML=salmita('${e}',{halo:false})</script>`,{waitUntil:'networkidle'});
+await p.setContent(`<!doctype html><meta charset=utf-8>${FONT}<style>:root{--h:${h}px}${css}</style><body><div class="cinta"></div><div class="tag"><div class="hoyo"></div>${c}</div><script>${JS};{const m=document.querySelector('.m');if(m)m.innerHTML=salmita('${e}',{halo:false})}</script>`,{waitUntil:'networkidle'});
 await p.evaluate(()=>document.fonts.ready);
-console.log(red,i+1,await p.evaluate(()=>{const t=document.querySelector('.tag');return [t.scrollHeight<=t.clientHeight+1,document.fonts.check('900 20px "Playfair Display"')&&[...document.fonts].some(f=>f.status=='loaded')]}));
+console.log(red,i+1,await p.evaluate(()=>{const t=document.querySelector('.tag');const m=document.querySelector('.m');return [t.scrollHeight<=t.clientHeight+1,m?Math.round(m.getBoundingClientRect().height):'sin-salmita',document.fonts.check('900 20px "Playfair Display"')&&[...document.fonts].some(f=>f.status=='loaded')]}));
 await p.screenshot({path:path.join(OUT,`S2-01-${red}-0${i+1}.jpg`),type:'jpeg',quality:92});}}
 await b.close()})();
