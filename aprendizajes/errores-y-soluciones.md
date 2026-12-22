@@ -10,6 +10,7 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 **Cuando algo falle o Moisés te corrija, en ese momento:** (1) agrega la fila completa en `errores-detalle.md`; (2) agrega UNA línea con la regla aquí, bajo su tema; (3) haz commit.
 
 ## Tono y marca
+- **Por ahora NO usar fotos ni videos del local** (Moisés aún lo está adecuando, 22-dic). Usar diseños, Salmita, frascos/productos en fondo limpio, manos, o capturas tipo chat. Volver a lo real cuando él avise.
 - **Nunca** "eche"; sí "ajá", "mi vida". (20-dic)
 - Hashtags solo propios y de tema (#PerfumeTok). Nunca el de la marca original (por ejemplo #baccaratrouge540). (20-dic)
 - **Sin música de fondo**, por ahora: solo voz + efectos sutiles. Cada etiqueta, gota, objeto y cambio de escena lleva su sonido (pop, tic, barrido, burbuja, latido) sincronizado con lo que entra. (20 y 21-dic)
@@ -38,6 +39,7 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 ## Subir y programar
 - **Exportar comprimido** (`-crf 23`, quedan de 3-4 MB y se ven igual): el Drive no deja más de ~7,5 MB por envío. (19-dic)
 - **Metricool necesita un enlace público al mp4:** copiar el mp4 a `contenido/publicar/` con `git add -f`, subir y usar la URL raw de GitHub; Metricool lo copia a su servidor. (20-dic)
+- **El local abre de 8 a. m. a 6 p. m.** Nada se publica ni se programa después de las 4 p. m. (en una historia o un post tardío nadie llega a tiempo a un local cerrado). Regla de Moisés, 22-dic. Esto manda sobre cualquier "mejor hora" de las métricas.
 - **Antes de programar,** mirar `getBestTimeToPostByNetwork` del día (el lunes 21-dic IG y TikTok tenían el pico a las 10 a. m.; Moisés no quería el video en la noche). (20-dic)
 
 ## Código

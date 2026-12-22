@@ -25,4 +25,4 @@ Ordenados por lo que más trae gente al local.
 
 
 ## Aprendido con datos (21-dic-2026)
-- TikTok: el carrusel de fotos reales rinde más que el video animado (160-2.740 vistas contra 96). Publicarlo a las 6-7 p. m.: el de las 7 p. m. sacó 10 veces más que los de las 10 a. m.
+- TikTok: el carrusel de fotos reales rinde más que el video animado (160-2.740 vistas contra 96). El de las 7 p. m. sacó 10 veces más que los de las 10 a. m., PERO el local cierra a las 6 p. m.: **no publicar después de las 4 p. m.** (regla de Moisés, 22-dic). Probar el mismo formato entre 2 y 4 p. m.
