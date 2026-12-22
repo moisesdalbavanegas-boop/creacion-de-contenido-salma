@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.13 · 2026-12-22
+- Horario del local (8 a. m. a 6 p. m.): publicar antes de las 4 p. m.; sin fotos del local; Kit Nochebuena en carrusel y animado
+
 ## v1.12 · 2026-12-22
 - Rutina 22-dic: se dice "ñapa" y no "yapa"; el video con historia (540) fue el más compartido; Kit Nochebuena con plan fácil de 4 fotos reales
 
