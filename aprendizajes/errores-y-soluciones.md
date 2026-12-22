@@ -11,6 +11,7 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 
 ## Tono y marca
 - **Por ahora NO usar fotos ni videos del local** (Moisés aún lo está adecuando, 22-dic). Usar diseños, Salmita, frascos/productos en fondo limpio, manos, o capturas tipo chat. Volver a lo real cuando él avise.
+- **"Ajá" y "mi vida" no a cada rato** (Moisés, 22-dic): casi nada, máximo uno por pieza y nunca en la voz de cada video. Tampoco la frase de Salmita "Ajá, ¿y pa' quién es el regalo?" en cada pieza. Revisar texto, voz y estados antes de mostrar. (22-dic)
 - **Nunca** "eche"; sí "ajá", "mi vida". (20-dic)
 - **El local abre de 8 a. m. a 6 p. m.: no programar nada a las 6 p. m. ni después; lo mejor, antes de las 4 p. m.** (22-dic, pedido de Moisés)
 - **Sin fotos del local** hasta que Moisés termine de adecuarlo: usar diseños con Salmita, frascos de cerca o manos sobre fondo liso. (22-dic)
