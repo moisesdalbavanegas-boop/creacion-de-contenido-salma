@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.11 · 2026-12-21
+- Rutina 21-dic: en TikTok el carrusel de fotos reales a las 6-7 p. m. rinde más que el video animado; plan de la semana de Navidad
+
 ## v1.10 · 2026-12-21
 - Los mods de ahorro (limits-meter, automode, cache-keeper, collision-guard, goal-meter) quedan declarados en .claude/settings.json del proyecto, y volver de versión ya no borra ese archivo
 

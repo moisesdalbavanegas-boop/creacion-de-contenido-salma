@@ -36,6 +36,7 @@ Se buscaron skills y repos de contenido para Instagram, TikTok, Reels, video y m
 | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 3.2k | 16 skills de animaciones para reels sin grabar nada. | Para Salmita. |
 | [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) | 7.2k | Cortos animados con personajes 2D en mundo 3D. | Futuro: historias de Salmita. |
 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5k | HTML a MP4 en tu computador. | Alternativa liviana a HyperFrames. |
+| [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | ? | Kit de video para Claude Code (visto 21-dic-2026). | Por revisar: solo si mejora lo que ya hacemos con Remotion. |
 | [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | 4k | Lista de 700+ repos de video para Claude, con pruebas. | Para revisar cada mes qué hay nuevo. |
 
 ## Listas grandes (para buscar más)

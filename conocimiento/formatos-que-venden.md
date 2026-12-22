@@ -22,3 +22,7 @@ Ordenados por lo que más trae gente al local.
 - 1 carrusel que enseña (se guarda).
 - Historias todos los días (a mano): encuesta, "lo que se llevó la gente hoy", cuenta regresiva.
 - Estado de WhatsApp diario con la oferta del día.
+
+
+## Aprendido con datos (21-dic-2026)
+- TikTok: el carrusel de fotos reales rinde más que el video animado (160-2.740 vistas contra 96). Publicarlo a las 6-7 p. m.: el de las 7 p. m. sacó 10 veces más que los de las 10 a. m.

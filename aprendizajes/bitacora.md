@@ -71,3 +71,10 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 
 ## 2026-12-21 · Voz Alex y más motion (v1.8)
 - Moisés cambió la voz a **Alex - Colombian Neutral Narrator** y pidió motion design excelente donde cada secuencia tenga su sonido. Se hizo con un "traductor de tiempos" (warp) para no rehacer las animaciones, acercamiento suave por escena, barridos de luz y una capa de sonidos por cada cosa que entra.
+
+## 2026-12-21 · Rutina semanal (lunes)
+- **TikTok 14-20 dic** (Metricool): 6 piezas, 3.606 vistas. Ganó el carrusel "regalo que sí van a usar" (2.740, publicado 7 p. m.). Los 4 carruseles de kits/pistas publicados a las 10 a. m.: 161 a 221. El reel animado "¿Pa' quién es el regalo?" (19-dic, 5:29 p. m.): 96 vistas, la gente vio 4 de 28 s.
+- Casi cero guardados y compartidos (1 en toda la semana). La gente mira 2-3 s.
+- **Lección**: en TikTok el carrusel de fotos rinde más que el video animado, y la hora de la noche (7 p. m.) le ganó a la mañana. Metricool marca 10 a. m. y 6 p. m. como las mejores; probar 6-7 p. m. en lo nuevo y comparar con los videos del 21 y 22 (10 a. m.).
+- **Instagram**: Metricool sigue en 0 filas (reels, feed e historias) desde el 5-dic. El plan B (panel de IG en el Chrome de Moisés) no se corrió en la rutina automática porque necesita que Moisés escoja su navegador.
+- Plan de la semana: `contenido/borradores/2026-12-21-plan-semana.md`. Tendencias: `tendencias/2026-12-21.md`.
