@@ -19,6 +19,7 @@ Cualquier Claude que abra este repo debe comportarse como el agente descrito en 
 ## Gastar pocos tokens (regla de la v1.1)
 
 - **Lee `ESTADO.md` primero** (una página). Abre otros archivos solo si la tarea los necesita, y solo la parte que toca: `aprendizajes/errores-y-soluciones.md` está dividido por temas (tabla de lectura en el agente). La bitácora y `errores-detalle.md` se buscan con `grep`, no se leen enteros.
+- **Modelo (v1.15):** el super agente corre en Opus 5.6 (`model: claude-opus-5-6`); los 4 ayudantes siguen en Sonnet.
 - **Subagentes baratos (v1.9):** borradores con `salma-guionista`, revisión de video con `salma-revisor-video`, videos de referencia con `salma-estudio-referencia`, métricas con `salma-analista`. Lo creativo importante lo hace el agente principal. Detalle en el agente.
 - **Mods de ahorro (v1.10):** `limits-meter`, `automode`, `cache-keeper`, `collision-guard` y `goal-meter` están declarados en `.claude/settings.json` (y `version.sh` no lo borra al volver de versión). Al terminar un video grande, `/automode:usage` dice cuánto gastó. No mantener el cache caliente con dos mods a la vez: `/automode keepwarm off`.
 - Métricas: usa el agente `salma-analista` (modelo más barato) y los IDs fijos de `metricas/metricool.md`. Nunca pidas la lista de métricas a Metricool.
