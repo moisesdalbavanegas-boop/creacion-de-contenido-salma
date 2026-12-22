@@ -20,7 +20,7 @@ Ganchos revisados con `herramientas/gancho.py` (todos FUERTE). Ayer hubo quiz y 
 
 ## Estado de WhatsApp (2 estados)
 1. **Mañana** (el reel, después de las 10 a. m.):
-   > Ajá, mi vida, ¿todavía sin regalo? Te quedan 2 días 🎁 Tenemos perfumes desde $6.000 y el Kit Aguinaldo a $25.000. Ven a olerlos a la Galería Popular, locales G135 y G136, o escríbeme por aquí.
+   > ¿Todavía sin regalo? Te quedan 2 días 🎁 Tenemos perfumes desde $6.000 y el Kit Aguinaldo a $25.000. Ven a olerlos a la Galería Popular, locales G135 y G136, o escríbeme por aquí.
 2. **Tarde** (video de las manos envolviendo):
    > Tú escoges el aroma y nosotros te lo envolvemos ahí mismo 💛 Dime pa' quién es el regalo y te ayudo a escogerlo. Salma Perfum, Galería Popular, locales G135 y G136. WhatsApp 315 835 5822.
 
