@@ -45,6 +45,7 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 
 ## Código
 - Al reemplazar texto con Python, verificar que aparece exactamente 1 vez (`assert s.count(a)==1`); un pedazo vacío dañó un archivo entero. La copia del repo lo salvó. (20-dic)
+- **Salmita desaparece desde la 2.ª imagen** cuando un `generar.js` usa la misma página para varias: meter el código entre llaves (`<script>{...}</script>`) y mirar que salga. Pasó sin avisar en el Kit Nochebuena, imagen 3. (22-dic)
 
 ## Cómo trabaja el agente
 - **Leer por niveles:** siempre `CLAUDE.md` + `ESTADO.md`; del resto, solo la sección que toca. La bitácora y `errores-detalle.md` se buscan con `grep`, no se leen enteros. (21-dic)

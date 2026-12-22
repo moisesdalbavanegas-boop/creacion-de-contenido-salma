@@ -84,3 +84,6 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - **Lección (por confirmar con más videos):** contar una historia con un dato curioso hace que la gente lo mande; en toda la semana del 14 al 20 hubo 1 compartido. No trajo más vistas que los otros de las 10 a. m. Comparar con "que tu perfume dure".
 - Kit Nochebuena: en TikTok ya había salido con diseño el 18-dic (113 vistas). Se le agregó un plan fácil: carrusel de 4 fotos reales a las 6 p. m.
 - Instagram: Metricool sigue en 0 filas de reels.
+
+## 2026-12-22 · Carrusel '6, 25 o 45 mil' (pa'l 23)
+- Hecho sin fotos del local: letreros de tienda con precio grande, un color por imagen. Falta el sí de Moisés. Medir contra el Kit Nochebuena (precio alto) pa' ver qué mueve más.

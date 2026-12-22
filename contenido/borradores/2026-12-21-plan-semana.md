@@ -3,6 +3,14 @@
 > Borrador. Nada se publica sin el sí de Moisés. Ganchos revisados con `herramientas/gancho.py` (nota entre paréntesis).
 > Ojo: el plan gratis de Metricool deja 20 publicaciones al mes por red; si diciembre ya está lleno, lo nuevo va como historia o se sube a mano desde la app.
 
+## CAMBIOS del 22-dic (manda sobre la tabla de abajo)
+Sin fotos del local y máximo 4 p. m. Local cerrado el 25, vuelve el 26.
+- **Mié 23, 12 m.** · Carrusel "6, 25 o 45 mil": HECHO, ver `2026-12-23-regalo-6-25-45.md`.
+- **Jue 24, 9 a. m.** · Historia "¿Te cogió la tarde con el regalo?" en diseño. Falta la hora de cierre del 24.
+- **Sáb 26, 12 m.** · Reel animado "¿Te regalaron plata? Ya sabes en qué gastarla".
+- **Dom 27, 12 m.** · Carrusel "¿Qué perfume estrenas este 31?" en diseño.
+- El reto a ciegas y el empaque en 30 segundos esperan a que el local esté listo.
+
 ## Lo que ya está programado
 - **Lun 21, 10 a. m.** · Reel/TikTok "¿Por qué el Baccarat Rouge se llama 540?" (voz Alejandro, frasco real). Historia IG 6 p. m.
 - **Mar 22, 10 a. m.** · Reel/TikTok "4 secretos pa' que tu perfume dure" (voz Alex). Historia IG 6 p. m.
