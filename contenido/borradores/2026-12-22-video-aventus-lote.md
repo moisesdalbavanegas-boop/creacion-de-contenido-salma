@@ -1,32 +1,32 @@
-# Video "el perfume por el que pelean un número" · Creed Aventus (inspirado) · borrador
+# Video Creed Aventus (inspirado) · guion v2 · borrador
 
-Estado: **guion para aprobar.** Voz: **El Faraón** (W1hAcdh0RNsPYUA7fkJh, colombiano, grave), aprobada por Moisés 22-dic. Referencia: `referencias/2026-12-22-scenterik-imagination.md`.
-Reglas de animación: `conocimiento/reglas-animacion-moises.md`. Casi nada de "ajá" ni "mi vida" (cero aquí).
+Estado: **guion v2 para aprobar** (Moisés pidió más trabajo en guion y edición, 22-dic). Voz: **El Faraón** (W1hAcdh0RNsPYUA7fkJh). Referencia: `referencias/2026-12-22-scenterik-imagination.md`. Reglas: `conocimiento/reglas-animacion-moises.md`. Cero "ajá" y "mi vida".
 
-## Datos verificados (Fragrenza, 26-sep-2025; Esquire no se pudo leer)
-Salió en 2010 · Creed dice que se inspira en Napoleón (frase "según Creed") · salida: grosella negra, bergamota, manzana y piña · corazón: abedul ahumado · fondo: musgo de roble, ámbar gris, almizcle y pachulí · se hace en lotes pequeños y varía entre lotes (el número va en el frasco; los de 2010-2012 se cotizan muy alto entre coleccionistas) · muchos "inspirados" salieron por su fama.
-Nunca decir que el nuestro es original: es **inspirado en**. No decir precios que no sabemos.
+## Datos verificados (Fragrenza, 26-sep-2025; Esquire no abrió)
+Salió en 2010 · Olivier y Erwin Creed · Napoleón como inspiración, "según Creed" · salida: grosella negra, bergamota, manzana y piña · corazón: abedul ahumado · fondo: musgo de roble, ámbar gris, almizcle y pachulí · se hace por tandas (lotes) y cada tanda huele un poco distinta; el número va impreso en el frasco; las de 2010-2012 se cotizan muy alto entre coleccionistas.
+Nuestro es **inspirado**, nunca original. Sin precios inventados.
 
-## Guion (≈110 palabras, ~42 s, 2 líneas máx. por pantalla)
-1. Según Creed, lo hicieron pensando en Napoleón. / Y hoy hay hombres que pelean por un número.
-2. Se llama Aventus y salió en 2010.
-3. Abre con grosella negra, bergamota, manzana y piña.
-4. En el corazón, abedul ahumado.
-5. Y de fondo, musgo de roble, ámbar gris, almizcle y pachulí.
-6. Pero tiene un problema: cada lote huele distinto.
-7. El número viene impreso en el frasco. / Y los de 2010 a 2012 se pagan como oro.
-8. Por eso tanta gente busca una versión inspirada, sin pagar una fortuna.
-9. En la Galería Popular, locales G135 y G136, tenemos la nuestra. Ven y huélela.
-10. ¿Cuál lote crees que es el mejor? Escríbelo abajo.
+## Guion v2 (≈135 palabras, ~52 s) · se dice "tanda", no "lote"
+1. Lo inspiró un emperador, lo hizo una familia y hoy medio mundo lo quiere. Pero tiene un problema.
+2. Se llama Aventus. Lo hizo la casa Creed en 2010, y cuentan que se inspiró en Napoleón.
+3. Abre con grosella negra, bergamota, manzana y piña. Fresco y frutal.
+4. Luego, abedul ahumado. Ese toque de humo es su firma.
+5. Y de fondo, musgo de roble, ámbar gris, almizcle y pachulí. Pa' cuando quieres que se note que llegaste.
+6. Ahora sí, el problema. No sale igual siempre: cada tanda que fabrican huele un poquito distinta.
+7. Los fanáticos se fijan en un número impreso en el frasco, el de la tanda. Dicen que las de 2010 a 2012 son las mejores, y las venden carísimo.
+8. O sea que comprar uno original es un poco jugársela.
+9. Por eso tanta gente busca una versión inspirada, sin pagar una fortuna.
+10. Nosotros tenemos la nuestra, en la Galería Popular, locales G135 y G136. Ven, huélela y compárala tú mismo.
+11. ¿Cuál tanda crees que es la mejor? Cuéntamelo en los comentarios.
 
-## Cómo se ve (a lo Salma, sin copiar la ballena)
-- Fondo gris humo y azul acero con haces de luz; dorado y amarillo piña de acento. Frasco **real** al centro con brillo (foto que mande Moisés; NO del local).
-- Arriba, **barra de 3 casillas** tipo etiqueta de lote ("LOTE 2010 · 2015 · HOY") que se va llenando; "AL FINAL: EL PROBLEMA" va con candado rojo.
-- Escena 3-5: íconos de cada nota entran uno tras otro con rebote (grosella, bergamota, manzana, piña, abedul, musgo, ámbar, almizcle).
-- Escena 7: el número de lote se "imprime" sobre el frasco; sube un contador de $ sin cifras.
-- Cierre: Salmita sobre el frasco, teléfono 315 835 5822 y "Galería Popular G135-G136".
-- Texto con máscara, por encima de y≈1180; parallax en fondo/medio/frente; micro movimiento siempre; cámara que acerca a lo que se nombra.
+## Edición (a lo Salma)
+- **Cadena de 4 íconos arriba** (lo que hace pegar al de referencia, a nuestro modo): corona (Napoleón) → frasco (la familia Creed) → número de tanda → **Salmita** (queda con "?" hasta el final). Rótulo "AL FINAL: EL PROBLEMA" con candado rojo que se abre en la escena 6.
+- Escenas 1-2: frasco real negro con "?" en agua de humo y haces de luz; la cámara se acerca y el "?" se revela como el frasco con brillo. Parallax en 3 capas.
+- Escenas 3-5: íconos de cada nota entran escalonados con rebote (grosella, bergamota, manzana, piña, abedul, musgo, ámbar, almizcle); la cámara sigue al ícono que se nombra; fondo cambia de color por etapa (frutal amarillo → humo gris → ámbar oscuro).
+- Escena 6-7: el número de tanda se "estampa" sobre el frasco; tres frascos casi iguales con números distintos y un olor que cambia de color; sube una etiqueta de $ sin cifras.
+- Escena 8: el frasco tiembla como una ruleta que no se detiene.
+- Escenas 9-11: Salmita sale del "?" abrazando nuestro frasco; Galería Popular G135-G136 y teléfono 315 835 5822; pregunta final con cursor parpadeando como en un comentario.
+- Texto con máscara que barre detrás de un borde (nunca pop ni fade), máx. 2 líneas, por encima de y≈1180. Micro movimiento siempre. Sonidos sutiles en cada entrada (sin música de fondo).
 
 ## Falta de Moisés
-- Foto del frasco de Aventus (o de nuestro inspirado), fondo limpio, sin el local.
-- El sí al guion. Hora de salida propuesta: sábado 26 a las 12 m.
+Foto del frasco (fondo limpio, sin el local) y el sí al guion. Hora propuesta: sábado 26, 12 m.
