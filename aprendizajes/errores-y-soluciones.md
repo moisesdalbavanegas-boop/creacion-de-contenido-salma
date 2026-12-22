@@ -11,6 +11,7 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 
 ## Tono y marca
 - **Nunca** "eche"; sí "ajá", "mi vida". (20-dic)
+- Regalo extra = **"ñapa"**, no "yapa" (no es costeño). (22-dic)
 - Hashtags solo propios y de tema (#PerfumeTok). Nunca el de la marca original (por ejemplo #baccaratrouge540). (20-dic)
 - **Sin música de fondo**, por ahora: solo voz + efectos sutiles. Cada etiqueta, gota, objeto y cambio de escena lleva su sonido (pop, tic, barrido, burbuja, latido) sincronizado con lo que entra. (20 y 21-dic)
 - Revisar las fechas escritas dentro de un texto o chat (uno decía "ya es el 24" y salía el 22). (20-dic)

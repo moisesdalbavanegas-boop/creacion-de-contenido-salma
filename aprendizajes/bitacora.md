@@ -78,3 +78,9 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - **Lección**: en TikTok el carrusel de fotos rinde más que el video animado, y la hora de la noche (7 p. m.) le ganó a la mañana. Metricool marca 10 a. m. y 6 p. m. como las mejores; probar 6-7 p. m. en lo nuevo y comparar con los videos del 21 y 22 (10 a. m.).
 - **Instagram**: Metricool sigue en 0 filas (reels, feed e historias) desde el 5-dic. El plan B (panel de IG en el Chrome de Moisés) no se corrió en la rutina automática porque necesita que Moisés escoja su navegador.
 - Plan de la semana: `contenido/borradores/2026-12-21-plan-semana.md`. Tendencias: `tendencias/2026-12-21.md`.
+
+## 2026-12-22 · Rutina diaria (martes)
+- **Video del 540 en TikTok** (lun 21-dic, 10 a. m.; medido a las ~20 horas): 190 vistas, 11 likes, 4 comentarios, **9 compartidos**, 1 guardado; la gente vio 6 de 53 s en promedio. El del regalo (19-dic) va en 161 vistas, 4 likes y 0 compartidos.
+- **Lección (por confirmar con más videos):** contar una historia con un dato curioso hace que la gente lo mande; en toda la semana del 14 al 20 hubo 1 compartido. No trajo más vistas que los otros de las 10 a. m. Comparar con "que tu perfume dure".
+- Kit Nochebuena: en TikTok ya había salido con diseño el 18-dic (113 vistas). Se le agregó un plan fácil: carrusel de 4 fotos reales a las 6 p. m.
+- Instagram: Metricool sigue en 0 filas de reels.

@@ -11,7 +11,7 @@ Ganchos revisados con `herramientas/gancho.py` (todos FUERTE). Para variar de ay
 | 2 | 10:30 a. m. | Compartir el reel del 540 apenas salga (tocar el avión ✈️ del reel → "Agregar a tu historia") | "¿Sabes por qué se llama 540?" | Quiz: "¿Por qué 540? A) Es el precio B) Grados del horno C) Es un número de la suerte" (correcta: B) | 96 |
 | 3 | 1 p. m. | Dos frascos de 30 ml en el mostrador, uno al lado del otro, sin decir cuál es cuál | "Adivina tú: ¿cuál cuesta $6.000?" | Encuesta: "El de la izquierda / El de la derecha". En la tarde contestar en otra historia: "¡Los dos! Desde $6.000 aquí" | 91 |
 | 4 | 5 p. m. | Video de 4 s: Salma oliendo la tira de un aroma dulce (Vainilla Freak o Choco Overdose), con cara de gusto | "¿Cuánto te gusta este olor?" | Deslizador con emoji 😍 + "Vainilla Freak, aquí en la Galería" | 86 |
-| 5 | Noche | Foto de un original en su caja junto a un 30 ml envuelto (adelanto del Kit Nochebuena) | "¿Vas a regalar original? Te damos yapa." | "Mañana te cuento 👀" + "Galería Popular, locales G135-G136" | 86 |
+| 5 | Noche | Foto de un original en su caja junto a un 30 ml envuelto (adelanto del Kit Nochebuena) | "¿Vas a regalar original? Te damos ñapa." | "Mañana te cuento 👀" + "Galería Popular, locales G135-G136" | 86 |
 
 **Ojo:** a quien conteste el quiz, la encuesta o el deslizador, respóndele ese mismo día por mensaje ("¡Qué nota! Ese aroma lo tenemos, ¿te lo aparto?"). Ahí empieza la venta.
 **Ojo 3:** el 540 de Salma es una versión **inspirada** (preparado), nunca decir que es el original.
@@ -21,7 +21,7 @@ Ganchos revisados con `herramientas/gancho.py` (todos FUERTE). Para variar de ay
 1. **Mañana** (el reel del 540, después de las 10 a. m.):
    > Ajá, ¿sabías que dicen que el 540 se llama así por los grados del horno donde se hace el cristal rojo? 🔥 Mira el video en nuestro Instagram @perfum.salma, y si quieres oler nuestra versión inspirada en el 540, aquí la tienes: Galería Popular, locales G135 y G136.
 2. **Tarde** (foto de la historia 5):
-   > ¿Vas a regalar original? Mañana te cuento la yapa que trae 🎁 Faltan 3 días pa' Nochebuena. Escríbenos QUIERO al 315 835 5822 y te lo apartamos, mi vida.
+   > ¿Vas a regalar original? Mañana te cuento la ñapa que trae 🎁 Faltan 3 días pa' Nochebuena. Escríbenos QUIERO al 315 835 5822 y te lo apartamos, mi vida.
 
 ## Qué tiene que grabar Moisés (5 minutos)
 - Nada pa' la historia 1: la imagen ya está hecha.
