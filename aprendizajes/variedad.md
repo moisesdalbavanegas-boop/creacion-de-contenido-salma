@@ -33,3 +33,4 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 | 2026-12-22 | Kit Nochebuena (carrusel) | verde pino + crema + vino | 4 etiquetas de regalo colgadas | papel de regalo a rayas, Salmita emocionada y guiño, sin fotos |
 | 2026-12-23 | 6, 25 o 45 mil (carrusel) | un color por imagen: vino, amarillo, rosado, menta, crema | letrero de tienda con estrella de precio | letra gorda Lilita One, frascos dibujados con moño, Salmita sorprendida y guiño |
 | 2026-12-23 | Kit Nochebuena animado | verde pino + crema + vino | etiqueta que cuelga, precio que cuenta, caja con lazo, 16 s | `plantillas/video-kit-nochebuena`, solo sonidos sutiles |
+| 2026-12-23 | Kit Nochebuena animado con voz | verde pino + crema + vino | 26,6 s, cada escena dura lo que dura la voz | voz Alex limpia, sonidos suaves |
