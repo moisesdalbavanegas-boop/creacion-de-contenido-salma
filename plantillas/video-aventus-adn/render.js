@@ -23,10 +23,10 @@ const html = `<!doctype html><meta charset=utf-8>${FONT}<style>
 .abs{position:absolute;opacity:0}
 .gold{color:#f2c14e}.mono{font-family:'JetBrains Mono',monospace;font-weight:700}
 #hud{position:absolute;left:50px;right:50px;top:56px;height:200px}
-#hud .r1{display:flex;justify-content:space-between;align-items:center;font-size:30px;letter-spacing:2px;font-weight:700}
-#hud .pill{border:3px solid #f2c14e;color:#f2c14e;border-radius:40px;padding:8px 22px;font-size:28px;font-weight:800;letter-spacing:1px;white-space:nowrap}
+#hud .r1{display:flex;justify-content:space-between;align-items:center;font-size:34px;letter-spacing:2px;font-weight:700}
+#hud .pill{border:3px solid #f2c14e;color:#f2c14e;border-radius:40px;padding:8px 22px;font-size:32px;font-weight:800;letter-spacing:1px;white-space:nowrap}
 #segs{display:flex;gap:10px;margin-top:22px}#segs i{flex:1;height:8px;border-radius:4px;background:#2a2a33;position:relative;overflow:hidden}#segs i b{position:absolute;left:0;top:0;bottom:0;background:#f2c14e;width:0}
-#chap{margin-top:16px;font-size:34px;letter-spacing:4px;color:#cfc7b0;font-weight:800;text-align:center;height:46px;overflow:hidden}#chap span{display:block}
+#chap{margin-top:16px;font-size:38px;letter-spacing:4px;color:#cfc7b0;font-weight:800;text-align:center;height:46px;overflow:hidden}#chap span{display:block}
 #cap{position:absolute;left:40px;right:40px;top:310px;height:220px;display:flex;align-items:center;justify-content:center;text-align:center}
 .c{position:absolute;left:0;right:0;font-weight:800;font-size:88px;line-height:1.04;text-transform:uppercase;letter-spacing:-1px;text-shadow:0 6px 24px rgba(0,0,0,.7)}
 .c.s{font-size:72px}.c em{font-style:normal;color:#f2c14e}
@@ -37,8 +37,8 @@ const html = `<!doctype html><meta charset=utf-8>${FONT}<style>
 .bt .liq div{position:absolute;left:0;right:0;border-top:3px solid rgba(5,6,11,.9)}
 .rb,.rf{position:absolute;left:0;top:0;width:340px;height:600px;pointer-events:none}
 .chip{border-radius:50%;background:#1b2a40 center/cover;border:4px solid #f2c14e;box-shadow:0 0 22px rgba(242,193,78,.45);flex:none}
-.row{position:absolute;display:flex;align-items:center;gap:16px;font-weight:800;font-size:42px;text-transform:uppercase;white-space:nowrap}
-.hd{position:absolute;font-weight:800;font-size:30px;letter-spacing:5px;color:#f2c14e;white-space:nowrap}
+.row{position:absolute;display:flex;align-items:center;gap:16px;font-weight:800;font-size:46px;text-transform:uppercase;white-space:nowrap}
+.hd{position:absolute;font-weight:800;font-size:36px;letter-spacing:3px;color:#f2c14e;white-space:nowrap}
 #year{left:0;width:1080px;text-align:center;font-family:'Playfair Display';font-weight:800;font-size:210px;line-height:1;color:#f2c14e;text-shadow:0 0 60px rgba(242,193,78,.45)}
 #nap{width:500px;height:330px;border-radius:26px;overflow:hidden;border:6px solid #f2c14e;background:#1b2a40 center 8%/cover;box-shadow:0 30px 70px rgba(0,0,0,.7)}
 #nap .t{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,0));font-weight:800;font-size:42px;text-align:center;letter-spacing:2px}
@@ -60,19 +60,19 @@ const html = `<!doctype html><meta charset=utf-8>${FONT}<style>
 <div id=bg></div><div id=glow></div><div id=rays></div><div id=dust></div>
 <div id=cam>
  ${bottle('hero')}
- <div class="abs mono" id="decod" style="left:0;width:1080px;top:556px;text-align:center;font-size:30px;letter-spacing:4px;color:#f2c14e">DECODIFICANDO ADN…</div>
+ <div class="abs mono" id="decod" style="left:0;width:1080px;top:556px;text-align:center;font-size:38px;letter-spacing:3px;color:#f2c14e">DECODIFICANDO ADN…</div>
  <div class="abs" id="scan"></div>
- <div class="abs" id="year">2010</div><div class="abs hd" id="y250" style="left:540px;width:500px;text-align:center;top:800px;font-size:34px;white-space:normal;line-height:1.2">PARA LOS 250 AÑOS<br>DE CREED</div>
- <div class="abs" id="nap"><div class="t">NAPOLEÓN</div></div><div class="abs" id="seg" style="left:530px;top:790px"><span class="tag t3" style="font-size:32px">SEGÚN OLIVIER CREED</span></div>
+ <div class="abs" id="year">2010</div><div class="abs hd" id="y250" style="left:540px;width:500px;text-align:center;top:800px;font-size:40px;letter-spacing:1px;white-space:normal;line-height:1.15">PARA LOS 250 AÑOS<br>DE CREED</div>
+ <div class="abs" id="nap"><div class="t">NAPOLEÓN</div></div><div class="abs" id="seg" style="left:530px;top:790px"><span class="tag t3" style="font-size:38px">SEGÚN OLIVIER CREED</span></div>
  <div id="rows"></div>
- <svg class="abs" id="lock" viewBox="0 0 100 110"><g id="shackle" style="transform-origin:28px 48px"><path d="M26 48 V32 a24 24 0 0 1 48 0 V48" fill="none" stroke="#f2c14e" stroke-width="10" stroke-linecap="round"/></g><rect x="14" y="46" width="72" height="56" rx="12" fill="#f2c14e"/><circle cx="50" cy="70" r="7" fill="#201400"/><rect x="46.5" y="72" width="7" height="16" rx="3" fill="#201400"/></svg>
+ <svg class="abs" id="lock" viewBox="0 0 100 110"><g id="shackle" style="transform-origin:74px 48px"><path d="M26 48 V32 a24 24 0 0 1 48 0 V48" fill="none" stroke="#f2c14e" stroke-width="10" stroke-linecap="round"/></g><rect x="14" y="46" width="72" height="56" rx="12" fill="#f2c14e"/><circle cx="50" cy="70" r="7" fill="#201400"/><rect x="46.5" y="72" width="7" height="16" rx="3" fill="#201400"/></svg>
  <div class="abs" id="ne">≠</div>
  <div class="abs" id="lA"></div><div class="abs" id="lB"></div>
  <div class="abs" id="box"><svg viewBox="0 0 620 400" width="620" height="400"><defs><linearGradient id="bx" x1="0" x2="1"><stop offset="0" stop-color="#f1ead8"/><stop offset="1" stop-color="#d8cfb6"/></linearGradient></defs>
   <polygon points="40,110 580,110 620,60 80,60" fill="#e4dcc4"/><rect x="40" y="110" width="540" height="270" rx="10" fill="url(#bx)"/><polygon points="580,110 620,60 620,330 580,380" fill="#bfb597"/>
   <rect x="70" y="140" width="190" height="14" rx="7" fill="#9a9072"/><rect x="70" y="168" width="130" height="14" rx="7" fill="#b3a98a"/>
-  <rect x="330" y="290" width="220" height="62" rx="8" fill="#ffffff"/><text id="codeTxt" x="440" y="334" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="34" fill="#1a1a1a" letter-spacing="3">A 12 B 34</text>
-  <text x="440" y="280" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="24" fill="#6b6247" letter-spacing="3">CÓDIGO DE LOTE</text></svg>
+  <rect x="330" y="290" width="220" height="62" rx="8" fill="#ffffff"/><text id="codeTxt" x="440" y="334" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="40" fill="#1a1a1a" letter-spacing="3">A 12 B 34</text>
+  <text x="440" y="280" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="34" fill="#6b6247" letter-spacing="2">CÓDIGO DE LOTE</text></svg>
   <div id="lens" style="position:absolute;left:0;top:0;width:150px;height:150px;border-radius:50%;border:10px solid #f2c14e;background:rgba(255,255,255,.12);box-shadow:0 0 40px rgba(242,193,78,.6)"></div>
   <div id="lensH" style="position:absolute;left:0;top:0;width:12px;height:80px;background:#f2c14e;border-radius:6px;transform-origin:50% 0"></div></div>
  <div class="abs" id="ej" style="left:0;width:1080px;top:1090px;text-align:center"><span class="tag t3">EJEMPLO DE CÓDIGO</span></div>
@@ -170,11 +170,11 @@ function set_(t){
  // === ESCENA 1: año y Napoleón ===
  const yq=eb((t-t_salio)/0.7);const yv=Math.round(2000+10*eo((t-t_salio)/0.9));
  const y=$('year');y.textContent=yv;set(y,cl((t-t_salio)/0.2)*(s==1?1:0),230,0,0.8+0.2*yq,0);y.style.top='560px';y.style.left='0';y.style.width='1080px';y.style.textAlign='center';y.style.transform='translate(250px,'+((1-cl(yq,0,1.1))*-60)+'px) scale('+(0.8+0.2*yq)+')';
- const y2=$('y250');const q2=eb((t-(t_salio+0.9))/0.6);set(y2,cl((t-(t_salio+0.9))/0.2)*(s==1?1:0),0,(1-cl(q2,0,1.1))*40,1,0);y2.style.left='550px';y2.style.top='790px';y2.style.width='480px';y2.style.textAlign='center';
- const sg=$('seg');const q3=eb((t-t_oliv)/0.6);set(sg,cl((t-t_oliv)/0.2)*(s==1?1:0),0,(1-cl(q3,0,1.1))*50,1,0);sg.style.top='842px';sg.style.left='540px';
- const nq=eb((t-(t_nap-0.35))/0.8);const np=$('nap');set(np,cl((t-(t_nap-0.35))/0.25)*(s==1?cl((SC[2]-t)/0.3):0),(1-nq)*260,0,0.85+0.15*nq,(1-nq)*6+Math.sin(t*1.2)*0.6);np.style.left='530px';np.style.top='925px';np.style.backgroundPosition='center '+(8+ts*1.2)+'%';np.style.height='250px';
+ const y2=$('y250');const q2=eb((t-(t_salio+0.9))/0.6);set(y2,cl((t-(t_salio+0.9))/0.2)*(s==1?1:0),0,(1-cl(q2,0,1.1))*40,1,0);y2.style.left='550px';y2.style.top='770px';y2.style.width='480px';y2.style.textAlign='center';
+ const sg=$('seg');const q3=eb((t-t_oliv)/0.6);set(sg,cl((t-t_oliv)/0.2)*(s==1?1:0),0,(1-cl(q3,0,1.1))*50,1,0);sg.style.top='880px';sg.style.left='540px';
+ const nq=eb((t-(t_nap-0.35))/0.8);const np=$('nap');set(np,cl((t-(t_nap-0.35))/0.25)*(s==1?cl((SC[2]-t)/0.3):0),(1-nq)*260,0,0.85+0.15*nq,(1-nq)*6+Math.sin(t*1.2)*0.6);np.style.left='530px';np.style.top='945px';np.style.backgroundPosition='center '+(8+ts*1.2)+'%';np.style.height='225px';
  // === ESCENA 2: capas ===
- let acc=0;LAY.forEach((l,i)=>{const d=$('ly'+i);const q=eb((t-(l[3]-0.1))/0.7);const hh=l[2]*cl(q,0,1.08);d.style.bottom=(600-base+acc)+'px';d.style.height=hh+'px';acc+=l[2]});
+ let acc=0;LAY.forEach((l,i)=>{const d=$('ly'+i);const q=eb((t-(l[3]-0.1))/0.7);const hh=l[2]*cl(q,0,1.08);d.style.bottom=(600-base+acc)+'px';d.style.height=hh+'px';d.style.display=hh<2?'none':'block';acc+=l[2]});
  // el líquido sube con ondas suaves
  liq.style.opacity=s==2||(s==1&&false)?1:(s>=3?cl(1-(t-SC[3])/0.3):0);
  ROWS.forEach((r,i)=>{const e=$('rw'+i);const a=r[3];const q=eb((t-a)/0.5);const vis=s==2?cl((t-a)/0.15):(s>=3?cl(1-(t-SC[3])/0.3)*1:0);
@@ -182,9 +182,9 @@ function set_(t){
  // === ESCENA 3: candado, ≠, lotes, caja ===
  const lq=eb((t-t_ahora)/0.7);const lk=$('lock');const un=cl((t-t_cada)/0.4);
  set(lk,cl((t-t_ahora)/0.2)*(s==3&&t<t_cada+0.7?1:0)*(t<t_cada+0.4?1:cl((t_cada+0.7-t)/0.3)),0,(1-cl(lq,0,1.1))*-120+(t>=t_cada?-un*60:0),(0.6+0.4*lq)*(1-0.3*un),(1-cl(lq))*-20+Math.sin(t*2)*2);
- lk.style.left='440px';lk.style.top='650px';$('shackle').style.transform='translateY('+(-un*12*(un<1?Math.sin(un*Math.PI):1)-un*10)+'px) rotate('+(-un*38)+'deg)';
+ lk.style.left='440px';lk.style.top='650px';$('shackle').style.transform='translateY('+(-un*10)+'px) rotate('+(un*32)+'deg)';
  const nq4=eb((t-(t_cada+0.7))/0.6);const ne=$('ne');set(ne,cl((t-(t_cada+0.7))/0.2)*(s==3&&t<t_porEso-0.1?1:0)*cl((t_porEso-0.1-t)/0.3),0,(1-cl(nq4,0,1.1))*-120,0.6+0.4*nq4,Math.sin(t*3)*2);ne.style.top='760px';
- [['lA',t_unos,235],['lB',t_otros,845]].forEach(([id,a,cxx],k)=>{const e=$(id);const q=eb((t-a)/0.7);const vis=s==3?cl((t-a)/0.2)*(t<t_porEso-0.1?1:cl((t_porEso+0.2-t)/0.3)):0;
+ [['lA',t_unos,235],['lB',t_otros,845]].forEach(([id,a0,cxx],k)=>{const a=t_cada+0.75+k*0.25;const hot=cl((t-a0)/0.4);const e=$(id);const q=eb((t-a)/0.7);e.querySelector('.gl').style.opacity=0.25+0.75*hot;e.querySelectorAll('.oc,.smk').forEach(c=>c.style.opacity=hot);const vis=s==3?cl((t-a)/0.2)*(t<t_porEso-0.1?1:cl((t_porEso+0.2-t)/0.3)):0;
   const sl=t>=t_porEso-0.1?eo((t-(t_porEso-0.1))/0.4)*(k?400:-400):0;
   place(e,cxx+sl,850,340,600,0.76*(0.7+0.3*cl(q,0,1.1)),' rotate('+((1-cl(q,0,1.1))*(k?10:-10)+Math.sin(t*1.5+k)*1.5)+'deg)');e.style.opacity=vis;e.style.zIndex=2;
   e.querySelectorAll('.oc').forEach(c=>{const i=+c.dataset.i;const ang=t*1.8+i*3.1+k;c.style.left=(128+Math.cos(ang)*150)+'px';c.style.top=(60+Math.sin(ang)*40+i*80)+'px'});});
@@ -194,8 +194,8 @@ function set_(t){
  lens.style.opacity=lh.style.opacity=bv*(t>t_cod+0.6?1:0);
  const ej=$('ej');set(ej,cl((t-(t_cod+0.5))/0.2)*(s==3?1:0),0,0,1,0);ej.style.top='1100px';
  // === ESCENA 4: local ===
- const iq=eb((t-(t_nos+0.25))/0.7);const inf=$('info');set(inf,cl((t-(t_nos+0.25))/0.2)*(s==4?cl((SC[5]-t)/0.3):0),0,(1-cl(iq,0,1.1))*200,0.88+0.12*iq,0);inf.style.top='770px';inf.style.transform+=' translateY('+Math.sin(t*2)*4+'px)';
- const pq=eb((t-t_nos)/0.6);const ip=$('insp');set(ip,cl((t-t_nos)/0.2)*(s==4?cl((SC[5]-t)/0.3):0),0,(1-cl(pq,0,1.1))*-60,1,0);ip.style.top='640px';
+ const iq=eb((t-(t_nos+0.25))/0.7);const inf=$('info');set(inf,cl((t-(t_nos+0.25))/0.2)*(s==4?cl((SC[5]-t)/0.3):0),0,(1-cl(iq,0,1.1))*200,0.88+0.12*iq,0);inf.style.top='670px';inf.style.transform+=' translateY('+Math.sin(t*2)*4+'px)';
+ const pq=eb((t-t_nos)/0.6);const ip=$('insp');set(ip,cl((t-t_nos)/0.2)*(s==4?cl((SC[5]-t)/0.3):0),0,(1-cl(pq,0,1.1))*-60,1,0);ip.style.top='585px';
  // === ESCENA 5: comentario ===
  const txt='¿Cuál lote es el mejor?';const n=Math.floor(cl((t-(t_y+0.1))/Math.max(0.5,(t_com-t_y)*0.75))*txt.length);$('cmt').textContent=txt.slice(0,n);$('cur').style.opacity=(Math.floor(t*2.5)%2)?0:1;
  const cm=$('cm');set(cm,cl((t-SC[5])/0.25)*(s==5?1:0),0,(1-eb((t-SC[5])/0.5))*80,1,0);cm.style.top='640px';
