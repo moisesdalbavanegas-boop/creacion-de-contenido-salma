@@ -2,6 +2,12 @@
 
 Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después de revisar resultados (habilidad `salma-aprender`). La copia corta va en la pestaña "Aprendizajes" del Sheet.
 
+## 2026-12-22 · Los reels que enseñan explotaron
+
+- "4 secretos para que tu perfume dure" (IG 1.317 vistas, 65 likes, 16 guardados, 8 compartidos) y "¿Por qué el Baccarat 540?" (IG 1.241; TikTok 9 compartidos) = 20 veces más que fotos de kits (20-40).
+- Lección: curiosidad o promesa útil + tips concretos + "mándaselo al que…". Fotos de kits = catálogo, no traen gente nueva. Salmita sola no pega.
+- Metricool volvió a traer IG el 22-dic (tardó ~3 días tras reconectar).
+
 ## 2026-12-21 · v1.9: gastar menos tokens sin bajar la calidad
 
 - Moisés pidió revisar el gasto de tokens y la eficiencia del super agente. Se encontró una contradicción de lectura (`CLAUDE.md` vs el agente) y que `errores-y-soluciones.md` iba a crecer sin tope.
