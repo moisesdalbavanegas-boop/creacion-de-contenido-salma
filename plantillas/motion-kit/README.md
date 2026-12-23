@@ -20,12 +20,17 @@ ffmpeg -i $W/v.mp4 -i $W/s.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -af loudnor
 - Video nuevo = copiar `muestra.html`, cambiar historia, paleta y objeto hilo. **No repetir la gota, el barrio y la caja tal cual.** `PAGINA=`, `DUR=` y `RAPIDO=` (momentos con desenfoque) se pasan por variable.
 - Recortar frascos: `convert foto -fuzz 5% -fill none -draw 'matte 0,0 floodfill'`; con vidrio claro usar 0.8% o se come el borde.
 
-## Con voz (v2, 23-dic)
-`tiempos-voz.json` = los momentos de la animación cuadrados con la voz (`TIEMPOS=` los lee `render.js` y `sonidos.py`). `voz.py` graba las frases, `voz-pista.py` las pone en su segundo, y los sonidos se mezclan bajos y se apagan cuando habla la voz (`sidechaincompress`). Se comprueba con speech-to-text que cada palabra clave caiga donde sale en pantalla (quedó a ±0,1 s).
+## Con voz (v3 humana, 23-dic)
+La voz se graba en **4 frases largas de corrido** (`voz.py`), con texto como habla la gente y pocas etiquetas de emoción. La v2, grabada en 7 pedacitos con `afftdn` y similitud alta, a Moisés no le sonó humana.
+Los tiempos de la animación **salen de la voz**: `armar-tiempos.py` lee en qué segundo dice cada palabra clave y escribe `tiempos-voz.json` y los segundos de cada frase.
 ```bash
-python3 plantillas/motion-kit/voz.py $W/v faraon   # tasharen o faraon
-python3 plantillas/motion-kit/voz-pista.py $W/v $W/pista.wav
-TIEMPOS=plantillas/motion-kit/tiempos-voz.json node plantillas/motion-kit/render.js $W/v.mp4
-python3 plantillas/motion-kit/sonidos.py $W/s.wav plantillas/motion-kit/tiempos-voz.json
-ffmpeg -i $W/pista.wav -i $W/s.wav -filter_complex "[1:a]volume=.5[s];[s][0:a]sidechaincompress=threshold=0.02:ratio=6:attack=5:release=250[d];[0:a][d]amix=inputs=2:normalize=0,loudnorm=I=-15:TP=-1.5[o]" -map "[o]" $W/mezcla.wav
+W=/tmp/mk; cd $W
+python3 plantillas/motion-kit/voz.py                                   # graba y transcribe en ./h
+python3 plantillas/motion-kit/armar-tiempos.py h 1 t.json p.json       # tiempos desde la voz
+python3 plantillas/motion-kit/voz-pista.py h 1 p.json pista.wav        # pone cada frase en su segundo
+python3 plantillas/motion-kit/sonidos.py s.wav t.json
+E=$(python3 -c "import json;print(json.load(open('t.json'))['end'])")
+ffmpeg -i pista.wav -i s.wav -filter_complex "[0:a]apad=whole_dur=$E,asplit=2[v1][v2];[1:a]volume=.5[s];[s][v2]sidechaincompress=threshold=0.02:ratio=6:attack=5:release=250[d];[v1][d]amix=inputs=2:normalize=0,loudnorm=I=-15:TP=-1.5[o]" -map "[o]" -t $E mezcla.wav
+TIEMPOS=$W/t.json node plantillas/motion-kit/render.js v.mp4   # y unir con mezcla.wav
 ```
+Para la voz de Creed, cambiar `V` en `voz.py` por `W1hAcdh0RNsPYUA7fkJh` (El Faraón).
