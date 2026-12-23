@@ -4,7 +4,7 @@ Voz: El Faraón (W1hAcdh0RNsPYUA7fkJh, eleven_v3). Reel/TikTok vertical, ~45 s. 
 Falta el sí de Moisés. Mismo tema que propuso el hilo del contenido del día para el jue 31; si Moisés aprueba, ese hilo no lo repite.
 
 ## Guion (≈115 palabras)
-1. **Gancho (0-3 s):** "¿Por qué el mismo perfume huele rico en tu amigo y raro en ti?"
+1. **Gancho (0-3 s):** "¿Por qué tu perfume huele distinto en ti?" (gancho 86/100, FUERTE) y enseguida: "En tu amigo huele rico y en ti, raro."
 2. "Tranquilo. El perfume no cambia. Cambia tu piel."
 3. "Primero, el tipo de piel. La piel grasosa guarda el aroma y lo suelta despacio. La piel seca se lo bebe como una esponja, y a las pocas horas ya no queda nada."
 4. "Segundo, tu temperatura. Con el calor de Valledupar, el aroma sale más fuerte y más rápido."
