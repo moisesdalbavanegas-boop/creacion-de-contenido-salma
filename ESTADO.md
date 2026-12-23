@@ -27,7 +27,7 @@
 | Variar diseños | `aprendizajes/variedad.md` |
 | Saber qué perfumes hay | `conocimiento/catalogo-perfumes.md` (solo nombrar esos) |
 | Lo que Moisés pide en videos | `conocimiento/lecciones-videos-moises.md` |
-| Hacer un video animado | `conocimiento/formula-video-animado.md` (de los 17 videos de referencia) |
+| Hacer un video animado | `conocimiento/formula-video-animado.md` (guion) + `conocimiento/tecnicas-motion.md` (movimientos) · código: `plantillas/motion-kit/` · vocabulario pa' diseñar (bento, vidrio, exploded view…): `conocimiento/vocabulario-diseno.md` · voz de los próximos videos: **El Faraón** (23-dic) |
 | Moisés manda un video de referencia | habilidad `salma-referencia-video` (mide, propone y pregunta antes de crear) |
 | Borrador / revisar video | agentes `salma-guionista` · `salma-revisor-video` (Sonnet, más baratos) |
 | Tendencias | el archivo más nuevo de `tendencias/` |

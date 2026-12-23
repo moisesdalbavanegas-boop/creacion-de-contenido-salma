@@ -16,3 +16,8 @@ Salió del rechazo del Aventus de 65 s y de la aprobación del de 45 s.
 De cada video de referencia se toma el **molde**: diseño, estructura, ritmo y tipo de animación. Lo demás es propio de Salma: historia, frases, textos en pantalla, imágenes e identidad. Moisés no quiere ser la copia de nadie.
 - Antes de entregar, comparar los textos en pantalla con los de la referencia; si coinciden, cambiarlos.
 - Caso Aventus: se cambiaron "DECODIFICANDO ADN" → "LEYENDO EL FRASCO", "SECRETO AL FINAL" → "HAY TRUCO AL FINAL" y "CAP 1/4" → "PARADA 1" (v3).
+
+## Voces (23-dic-2026)
+- **Voz de los próximos videos: El Faraón** (la del video de Creed, `W1hAcdh0RNsPYUA7fkJh`). Lo dijo Moisés.
+- Excepción: el video de práctica "¿A qué hueles?" lleva **Tasharen** (`0dc6BXbwClTmVawBcrHw`), la voz clonada que Moisés creó.
+- Al armar el video, cuadrar las escenas a lo que dice la voz (no al revés) y comprobar con speech-to-text.
