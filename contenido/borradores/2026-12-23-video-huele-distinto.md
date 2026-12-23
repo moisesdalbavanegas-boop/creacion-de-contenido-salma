@@ -4,12 +4,12 @@ Voz: El Faraón (W1hAcdh0RNsPYUA7fkJh, eleven_v3). Reel/TikTok vertical, ~50 s. 
 Moisés pidió (23-dic): desarrollar la idea con un poco de ciencia que enganche, y NO mencionar Valledupar en esa parte: decir "climas cálidos o tropicales".
 Mismo tema que propuso el hilo del contenido del día para el jue 31; Moisés lo escogió aquí. Falta su sí.
 
-## Guion (≈165 palabras, ~55 s a 2,8 palabras por segundo)
+## Guion (≈170 palabras, ~57 s a 2,8 palabras por segundo)
 1. **Gancho (0-3 s):** "¿Por qué tu perfume huele distinto en ti?"
 2. "En tu amigo huele delicioso y en ti, raro. Y no es culpa del frasco."
 3. **Uno, tu piel.** "La piel grasosa retiene el aroma y lo suelta despacio. La piel seca se lo bebe como una esponja, y se va rápido."
 4. **Dos, tus bacterias.** "En tu piel viven millones de bacterias. Ellas transforman el sudor en tu olor natural, y lo que comes, tus hormonas y hasta tus medicinas lo cambian. Ese olor se mezcla con el perfume. Por eso nadie huele igual."
-5. **Tres, el que casi nadie sabe: tu nariz.** "Los humanos tenemos unos 400 genes para oler, y no todos tenemos la misma versión. Con una sustancia llamada androstenona, unos sienten un olor dulce, como a vainilla, y otros sienten un olor fuerte y desagradable. Es la misma sustancia. Cambia la nariz."
+5. **Tres, el que casi nadie sabe: tu nariz.** "Los humanos tenemos unos 400 genes para oler, y no todos tenemos la misma versión. Un ejemplo es la androstenona: una sustancia natural que sale en el sudor. Unos la sienten dulce, como a vainilla, y otros, fuerte y desagradable. Es la misma sustancia. Cambia la nariz."
 6. **Y el clima.** "En climas cálidos o tropicales, el calor hace que el aroma salga más fuerte y se evapore más rápido."
 7. **Resumen:** "Tu piel, tus bacterias, tu nariz y el clima. Por eso ese perfume solo huele así en ti."
 8. **Truco:** "Antes de comprar, pruébalo en tu piel y espera una hora. Ahí está el aroma de verdad."
