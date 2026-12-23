@@ -10,13 +10,13 @@
 - Redes: IG perfum.salma · TikTok salmaperfum2 · Metricool brandId 8478924 (gratis: 20 publicaciones/mes por red).
 - Nada se publica sin el sí de Moisés. Tono costeño. Nada que parezca IA. Reglas completas: `CLAUDE.md`.
 
-## Lo que sabemos de las métricas (actualizado 21-dic-2026)
-- **Lo real gana**: en IG lo más visto fue el video del mostrador (371) y una persona a cámara (152); los diseños animados ~100.
-- TikTok: ganó el carrusel "regalo que sí van a usar" (2.740, 7 p. m.). Los carruseles de las 10 a. m.: ~200. El reel animado del 19-dic: 96 vistas. Carrusel en TikTok: probar entre 2 y 4 p. m. (el de 7 p. m. rindió, pero el local ya cierra).
-- La gente mira 2-4 s. Arrancar con cara/producto real. Casi nadie comparte ni guarda.
-- IG 30 días: 2.396 vistas, 381 cuentas, 556 seguidores, 39 visitas al perfil. Historias es lo más visto (de seguidores).
-- Metricool no trae IG desde el 5-dic → usar el plan B de `metricas/metricool.md` (panel de Instagram en Chrome).
-- Detalle: `metricas/informe-2026-12-20.md` · historial: `metricas/historial.csv`.
+## Lo que sabemos de las métricas (actualizado 22-dic-2026)
+- **GANA: reels que enseñan o cuentan una historia.** "4 secretos para que tu perfume dure" (IG 1.317 vistas, 65 likes, 16 guardados, solo 31% se salta en 3 s) y "¿Por qué el Baccarat se llama 540?" (IG 1.241; TikTok 9 compartidos).
+- **NO se mueven:** fotos/carruseles de kits con precio en IG (20-40 de alcance), animados de Salmita sola (57-105 vistas).
+- Fórmula: gancho de curiosidad o promesa útil + tips concretos + "mándaselo al que…" + local y WhatsApp.
+- Lo real (mostrador, persona a cámara) también gana. TikTok: el carrusel "regalo que sí van a usar" (2.740) sigue siendo el récord.
+- Metricool volvió a traer IG el 22-dic (reels y posts; historias aún en 0). Si falla: plan B en `metricas/metricool.md`.
+- Detalle: `metricas/informe-2026-12-22.md` (antes: `informe-2026-12-20.md`) · historial: `metricas/historial.csv`.
 
 ## Dónde está cada cosa (abrir solo si hace falta)
 | Para… | Abre |
@@ -49,6 +49,5 @@
 - Moisés pidió una historia: descanso el 25-dic y se retoma el 26 (la hace el otro hilo). Horario del local: **8 a. m. a 6 p. m.**: publicar todo antes de las 4 p. m.
 - Historias del 22-dic: `contenido/borradores/2026-12-22-historias-y-estado.md`. Para el 23 y 24 falta: costo y hora de corte del domicilio, y horario del 24.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
-- Metricool sin datos de IG desde el 5-dic (ya se reconectó el 19-dic). Si sigue: soporte de Metricool.
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
 - Preguntar a Moisés: mensajes de WhatsApp y visitas que llegaron por redes.

@@ -46,6 +46,8 @@ Metricool la copia a su servidor. Para cambiar la imagen de un post programado: 
 
 ## Plan B: estadísticas de Instagram sin Metricool (probado 20-dic)
 
+(22-dic: Metricool volvió a traer reels y posts de IG después de reconectar; tardó ~3 días. Historias aún en 0.)
+
 Metricool dejó de traer Instagram el 5-dic. Alternativa que sí funciona (Moisés ya tiene sesión abierta en su Chrome):
 1. Abrir `https://www.instagram.com/accounts/insights/?timeframe=30` (Panel para profesionales → Insights).
 2. Leer: visualizaciones (seguidores / no seguidores), espectadores, interacciones, contenido destacado (por vistas y por interacciones), visitas al perfil, seguidores y horas de actividad.
