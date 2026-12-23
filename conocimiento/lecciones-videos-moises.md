@@ -11,3 +11,8 @@ Salió del rechazo del Aventus de 65 s y de la aprobación del de 45 s.
 7. **Las reglas de animación** están en `reglas-animacion-moises.md` (falta su punto 1).
 8. Perfume preparado: decir siempre "INSPIRADA en…, no es el original".
 9. Moisés ve el video primero; si dice sí, se programa. Aprobó el Aventus el 22-dic y va el **sáb 26-dic 12 m.**
+
+## Molde, no copia (pedido de Moisés, 22-dic noche)
+De cada video de referencia se toma el **molde**: diseño, estructura, ritmo y tipo de animación. Lo demás es propio de Salma: historia, frases, textos en pantalla, imágenes e identidad. Moisés no quiere ser la copia de nadie.
+- Antes de entregar, comparar los textos en pantalla con los de la referencia; si coinciden, cambiarlos.
+- Caso Aventus: se cambiaron "DECODIFICANDO ADN" → "LEYENDO EL FRASCO", "SECRETO AL FINAL" → "HAY TRUCO AL FINAL" y "CAP 1/4" → "PARADA 1" (v3).

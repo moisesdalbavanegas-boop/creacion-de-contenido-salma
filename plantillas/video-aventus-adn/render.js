@@ -60,7 +60,7 @@ const html = `<!doctype html><meta charset=utf-8>${FONT}<style>
 <div id=bg></div><div id=glow></div><div id=rays></div><div id=dust></div>
 <div id=cam>
  ${bottle('hero')}
- <div class="abs mono" id="decod" style="left:0;width:1080px;top:556px;text-align:center;font-size:38px;letter-spacing:3px;color:#f2c14e">DECODIFICANDO ADN…</div>
+ <div class="abs mono" id="decod" style="left:0;width:1080px;top:556px;text-align:center;font-size:38px;letter-spacing:3px;color:#f2c14e">LEYENDO EL FRASCO…</div>
  <div class="abs" id="scan"></div>
  <div class="abs" id="year">2010</div><div class="abs hd" id="y250" style="left:540px;width:500px;text-align:center;top:800px;font-size:40px;letter-spacing:1px;white-space:normal;line-height:1.15">PARA LOS 250 AÑOS<br>DE CREED</div>
  <div class="abs" id="nap"><div class="t">NAPOLEÓN</div></div><div class="abs" id="seg" style="left:530px;top:790px"><span class="tag t3" style="font-size:38px">SEGÚN OLIVIER CREED</span></div>
@@ -80,7 +80,7 @@ const html = `<!doctype html><meta charset=utf-8>${FONT}<style>
  <div class="abs" id="info"><div class="a">GALERÍA POPULAR<br>DE VALLEDUPAR</div><div class="b">Locales G135 y G136<br>De 8 a. m. a 6 p. m.</div><div class="w">315 835 5822</div></div>
  <div class="abs" id="cm"><span id="cmt"></span><span class="cur" id="cur"></span></div><div class="abs" id="fol">SIGUE A <b>@PERFUM.SALMA</b></div>
 </div>
-<div id="hud"><div class="r1"><span>SALMA · HISTORIA #1</span><span class="pill" id="pill">SECRETO AL FINAL 🔒</span></div><div id="segs"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><div id="chap"><span id="chapt"></span></div></div>
+<div id="hud"><div class="r1"><span>SALMA · HISTORIA #1</span><span class="pill" id="pill">HAY TRUCO AL FINAL 🔒</span></div><div id="segs"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><div id="chap"><span id="chapt"></span></div></div>
 <div id="cap"></div><div id="flash"></div><div id="sal"></div>
 <script>${JS}
 const W=${JSON.stringify(WORDS)};const DUR=${DUR};
@@ -93,7 +93,7 @@ t_ahora=at('Ahora'),t_secreto=at('secreto'),t_cada=at('Cada'),t_unos=at('unos'),
 t_nos=at('Nosotros'),t_te=at('Te'),t_loc=at('locales'),t_y=at('tú'),t_com=at('Cuéntamelo');
 const t_fin=W[W.length-1].e;
 const SC=[0,t_llama-0.2,t_lee-0.2,t_ahora-0.2,t_nos-0.2,t_y-0.2,DUR];
-const CHAP=['','CAP 1/4 · EL NACIMIENTO','CAP 2/4 · LA FÓRMULA','CAP 3/4 · EL SECRETO','CAP 4/4 · NOSOTROS','TU TURNO'];
+const CHAP=['','PARADA 1 · EL NACIMIENTO','PARADA 2 · LA FÓRMULA','PARADA 3 · EL SECRETO','PARADA 4 · NOSOTROS','TU TURNO'];
 const CAPS=[[t_lo,'Lo inspiró<br>un <em>emperador</em>'],[t_guarda-0.05,'Y guarda un<br><em>secreto</em>'],[t_que-0.05,'Que no viene<br>en la <em>etiqueta</em>'],
 [t_llama-0.05,'Se llama<br><em>Aventus</em>'],[t_salio-0.05,'Salió en<br><em>2010</em>'],[t_cuentan-0.05,'Cuentan que se<br>inspiró en <em>Napoleón</em>'],
 [t_lee-0.05,'Se lee de abajo<br><em>hacia arriba</em>'],[t_fondo-0.05,'De fondo:<br><em>musgo y ámbar</em>'],[t_cor-0.05,'En el corazón:<br><em>abedul ahumado</em>'],[t_arr-0.05,'Y arriba:<br><em>la fruta</em>'],
@@ -144,7 +144,7 @@ function set_(t){
  $('hud').style.opacity=cl(t/0.4);$('hud').style.transform='translateY('+((1-eo(t/0.6))*-100)+'px)';
  [0,1,2,3].forEach(i=>{const b=document.querySelectorAll('#segs b')[i];const a=SC[i+1];const full=t>=SC[i+2]||(i==3&&s==5);b.style.width=(full?100:(s==i+1?cl(ts/dur)*100:(s>i+1?100:0)))+'%'});
  const ct=$('chapt');if(ct.textContent!=CHAP[s]){ct.textContent=CHAP[s]}$('chap').style.opacity=CHAP[s]?1:0;
- $('pill').textContent=t>=t_cada?'SECRETO REVELADO 🔓':'SECRETO AL FINAL 🔒';$('pill').style.borderColor=t>=t_cada?'#43d6c4':'#f2c14e';$('pill').style.color=t>=t_cada?'#43d6c4':'#f2c14e';
+ $('pill').textContent=t>=t_cada?'TRUCO LISTO 🔓':'HAY TRUCO AL FINAL 🔒';$('pill').style.borderColor=t>=t_cada?'#43d6c4':'#f2c14e';$('pill').style.color=t>=t_cada?'#43d6c4':'#f2c14e';
  cap(t);
  // === FRASCO HÉROE ===
  const h=$('hero'),out=h.querySelector('.out'),ph=h.querySelector('.ph');
@@ -165,7 +165,7 @@ function set_(t){
  h.querySelectorAll('.ringB path,.ringB ellipse').forEach(e=>e.style.clipPath='inset(0 0 50% 0)');h.querySelectorAll('.ringF ellipse').forEach(e=>e.style.clipPath='inset(50% 0 0 0)');
  // linea de escaneo y destello
  const sc0=cl((t-0.9)/1.5);$('scan').style.opacity=(s==0&&t>0.9&&t<rev-0.1)?1:0;$('scan').style.top=(590+sc0*560)+'px';
- const dc=$('decod');dc.style.opacity=s==0&&t>0.7?1:0;dc.textContent=t<rev?'DECODIFICANDO ADN'+'.'.repeat(1+Math.floor(t*3)%3):'ADN DECODIFICADO ✓';dc.style.color=t<rev?'#f2c14e':'#43d6c4';
+ const dc=$('decod');dc.style.opacity=s==0&&t>0.7?1:0;dc.textContent=t<rev?'LEYENDO EL FRASCO'+'.'.repeat(1+Math.floor(t*3)%3):'FRASCO LEÍDO ✓';dc.style.color=t<rev?'#f2c14e':'#43d6c4';
  const fl=t>=rev&&t<rev+0.5?1-(t-rev)/0.5:0;$('flash').style.opacity=0.8*fl*fl;
  // === ESCENA 1: año y Napoleón ===
  const yq=eb((t-t_salio)/0.7);const yv=Math.round(2000+10*eo((t-t_salio)/0.9));
