@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.16 · 2026-12-23
+- Motion kit: 9 técnicas de animación sin cortes aprendidas del video de @itskeo5, con código reutilizable y una muestra propia
+
 ## v1.15 · 2026-12-22
 - El super agente corre en Opus 5.6 (los 4 ayudantes y las tareas programadas siguen igual)
 

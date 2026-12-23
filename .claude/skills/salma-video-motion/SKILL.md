@@ -10,6 +10,7 @@ Primero corre la habilidad de cuenta **`estudio-video-salma`** (instala Remotion
 ## Antes de empezar (obligatorio)
 
 - Lee `aprendizajes/errores-y-soluciones.md` (secciones *Voz*, *Video* y *Subir y programar*) y `aprendizajes/variedad.md`. Si Moisés mandó un video de referencia, corre primero `salma-referencia-video` y espera su "va". El video nuevo debe cambiar al menos 2 de 3 cosas frente al anterior: paleta, formato y plantilla. Al terminar, agrega su fila en `variedad.md`.
+- **Lee `conocimiento/tecnicas-motion.md`** (23-dic): escribe primero la cadena de objetos que une las escenas sin cortes. Las piezas ya hechas están en `plantillas/motion-kit/kit.js`.
 - **Lee `conocimiento/formula-video-animado.md`** (guion, motion y estilo sacados de los 17 videos que le gustan a Moisés). Moisés quiere esa fluidez, ese motion y ese estilo. Revisa también `referencias/` por si mandó más.
 - Voz: Angela, generada en la página de ElevenLabs y montada con `herramientas/voz_elevenlabs.py --audio`.
 - Exporta para redes comprimido (`-crf 23`, 3-4 MB).

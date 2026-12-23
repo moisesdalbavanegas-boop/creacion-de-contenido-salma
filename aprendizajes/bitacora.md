@@ -87,3 +87,8 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 
 ## 2026-12-22 · Carrusel '6, 25 o 45 mil' (pa'l 23)
 - Hecho sin fotos del local: letreros de tienda con precio grande, un color por imagen. Falta el sí de Moisés. Medir contra el Kit Nochebuena (precio alto) pa' ver qué mueve más.
+
+## 2026-12-23 · Aprender motions (referencia @itskeo5)
+- La fluidez viene de tres cosas: cero cortes (cada escena nace de un objeto), 60 cuadros por segundo y desenfoque en lo rápido.
+- Three.js dentro del navegador, dibujado cuadro por cuadro, da 3D limpio en unos 3 min por video de 20 s.
+- Errores corregidos en la práctica: la gota cambiaba de tamaño al pasar de 2D a 3D (ahora crece con rebote al caer); el pin se salía de pantalla (la cámara ahora se corre con él); el toldo tapaba los números del local.
