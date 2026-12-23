@@ -17,7 +17,8 @@
 <script type=module>
 import * as K from './kit.js'; const { THREE, cl, lerp, pr, io, out, inn, spr } = K; const $ = i => document.getElementById(i);
 await document.fonts.load('800 50px Pop'); await document.fonts.load('600 50px Pop'); await document.fonts.load('800 50px Play');
-const T = { iris: 1.55, stops: [2.1, 3.15, 4.2], fall: 5.35, land: 6.05, hop: 9.35, pin: 9.85, net: 9.95, fold: 10.4, open: 12.45, dive: 15.05, dark: 15.62, sal: 15.75, fly: 17.55, end: 20.4 };
+const T = { iris: 1.55, stops: [2.1, 3.15, 4.2], fall: 5.35, land: 6.05, hop: 9.35, pin: 9.85, net: 9.95, fold: 10.4, open: 12.45, dive: 15.05, dark: 15.62, sal: 15.75, fly: 17.55, end: 20.4, gap: .28 }; Object.assign(T, window.__T || {}); // __T: tiempos que salen de la voz (tiempos-voz.json)
+T.buscar ??= T.land + .15; T.precio ??= T.open + .3;
 const R = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); R.setSize(1080, 1920, false); R.setPixelRatio(1); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFShadowMap;
 const TL = new THREE.TextureLoader(); const tex = async n => { const x = await TL.loadAsync('/as/' + n + '.png'); x.colorSpace = THREE.SRGBColorSpace; x.anisotropy = 8; x.generateMipmaps = true; return x; };
 const NM = ['yara', 'invictus', 'br540', 'sauvage', 'vie', '9pm', 'aventus', 'eros', 'jeanpaul']; const TX = {}; for (const n of NM) TX[n] = await tex(n);
@@ -61,6 +62,7 @@ const shade = document.createElement('div'); shade.style.cssText = 'position:abs
 const t3 = K.title($('s3'), [{ t: 'VEN A', s: 176, c: 'n' }, { t: 'BUSCARLO.', s: 176, c: 'v' }], 'top:270px');
 const t3b = K.title($('s3'), [{ t: 'AQUÍ EN LA', s: 128, c: 'n' }, { t: 'GALERÍA POPULAR', s: 104, c: 'v' }], 'top:280px');
 const t4 = K.title($('s3'), [{ t: 'DESDE', s: 128, c: 'n' }, { t: '<b id=num>$6.000</b>', s: 236, c: 'v' }], 'top:250px');
+const t4a = K.title($('s3'), [{ t: 'INSPIRADOS EN', s: 116, c: 'n' }, { t: 'LOS QUE TE GUSTAN', s: 100, c: 'v' }], 'top:310px');
 const t4b = K.title($('s3'), [{ t: 'preparados · inspirados en los que te gustan', s: 44, c: 'pill n' }], 'top:650px');
 const x3 = $('c3').getContext('2d');
 
@@ -114,11 +116,11 @@ window.seek = t => {
     const right = new THREE.Vector3().setFromMatrixColumn(C3.matrixWorld, 0), sk = inn(pr(t, T.dive - .1, T.dark - .05)); fan.forEach((m, i) => { const ord = [3, 2, 4, 1, 5, 0, 6].indexOf(i), u = spr(t, T.open + .28 + ord * .1, .62, .3), o = i - 3; m.visible = t > T.open + .28 + ord * .1 && sk < 1; const tgt = PLOT.clone().addScaledVector(right, o * .74); tgt.y = 4.0 - o * o * .085 + Math.sin(t * 2.2 + i * 1.3) * .05 + (i % 2 ? .22 : -.16); const uu = u * (1 - sk); m.position.lerpVectors(PLOT.clone().setY(1.1), tgt, uu); m.position.y += Math.sin(Math.PI * cl(uu)) * .55; m.scale.setScalar(Math.max(.01, lerp(.15, 1, uu))); m.quaternion.copy(C3.quaternion); m.rotateZ(-o * .075 + (1 - u) * 1.2); m.material.depthTest = uu < .5; });
     sun.target.position.copy(t < T.hop ? head : PLOT); sun.position.copy(sun.target.position).add(new THREE.Vector3(9, 17, 8)); R.shadowMap.autoUpdate = true; R.render(S3, C3); x3.drawImage(R.domElement, 0, 0); }
   if (t >= T.fall - .35 && t < T.land) { const g = spr(t, T.fall - .35, .35, .3); const a = [540, 1090], sv = t; const [bx_, by_] = window.__land || (cam3(T.land), window.__land = K.toPx(PATH.at(0).setY(.75), C3)); if (dn > 0) cam3(sv); const e = pr(t, T.fall - .05, T.land), y = lerp(a[1], by_, inn(e)) - Math.sin(Math.PI * e) * 90 * (e > 0); putDrop(lerp(a[0], bx_, e), y, lerp(g * 1.15, .98, e), Math.sin(Math.PI * e) * .45); } else if (t >= T.land) putDrop(0, 0, 0, 0, 0, 0);
-  t3.at(t, T.land + .15, T.hop - .15); t3b.at(t, T.fold + .55, T.open - .15); t4.at(t, T.open + .3, T.dive - .02); t4b.at(t, T.open + .75, T.dive - .02);
-  const n = out(pr(t, T.open + .35, T.open + 1.15)); $('num').textContent = '$' + (Math.round(lerp(50, 6, n)) ) + '.000';
+  t3.at(t, T.buscar, T.hop - .15); t3b.at(t, T.fold + (T.gustan ? .3 : .55), T.open - .15); if (T.gustan) t4a.at(t, T.gustan, T.precio - .22); t4.at(t, T.precio, T.dive - .02); t4b.at(t, T.precio + .45, T.dive - .02);
+  const n = out(pr(t, T.precio + .05, T.precio + .85)); $('num').textContent = '$' + (Math.round(lerp(50, 6, n)) ) + '.000';
   // --- 4: oscuro desde adentro de la caja
   const ic = K.toPx(new THREE.Vector3(PLOT.x, 2.2, PLOT.z - .5), C3); K.iris(s4, ic[0], ic[1], inn(pr(t, T.dark - .16, T.dark + .12)));
-  const ft = T.fly; L.forEach(o => { const a = spr(t, T.sal + o.r * .28 + o.i * .035, .5, .22); if (o.k < 0) { const b = inn(pr(t, ft - .1 + o.i * .012, ft + .18 + o.i * .012)); o.e.style.transform = `translateY(${(1 - a) * 118 + b * 118}%)`; o.w.style.visibility = b >= 1 ? 'hidden' : 'visible'; }
+  const ft = T.fly; L.forEach(o => { const a = spr(t, T.sal + o.r * T.gap + o.i * .035, .5, .22); if (o.k < 0) { const b = inn(pr(t, ft - .1 + o.i * .012, ft + .18 + o.i * .012)); o.e.style.transform = `translateY(${(1 - a) * 118 + b * 118}%)`; o.w.style.visibility = b >= 1 ? 'hidden' : 'visible'; }
     else { const u = spr(t, ft + o.k * .035, .62, .16), m = pr(u, .35, .72), e = LG[o.k]; o.w.style.overflow = u > 0 ? 'visible' : 'hidden'; const sc = lerp(1, 290 / o.fs, u), X = lerp(o.x, e.X, u), Y = lerp(o.y, LY, u) - Math.sin(Math.PI * cl(u)) * (o.r ? 60 : -40); o.e.style.transform = u > 0 ? `translate(${X - o.x}px,${Y - o.y}px) scale(${sc})` : `translateY(${(1 - a) * 118}%)`; o.e.style.opacity = 1 - pr(m, .5, 1); o.w.style.visibility = m >= 1 ? 'hidden' : 'visible'; e.style.visibility = m > 0 ? 'visible' : 'hidden'; e.style.opacity = pr(m, 0, .5); e.style.transform = `translate(${X}px,${Y}px) scale(${lerp(o.fs / 290, 1, u)})`; } });
   tp.at(t, ft + .5); ti.at(t, ft + .7);
   if (t > ft + .55) { const f = pr(t, ft + .55, ft + .95), h = t - ft - .95, sq = h > 0 ? -Math.exp(-h * 7) * Math.cos(h * 22) * .35 : f * .5; putDrop(540, lerp(-80, 470, f * f) - (h > 0 && h < .4 ? Math.sin(h / .4 * Math.PI) * 30 : 0) + Math.sin(t * 2.4) * 4, .95, sq); }

@@ -36,3 +36,4 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 | 2026-12-23 | Kit Nochebuena animado con voz | verde pino + crema + vino | 26,6 s, cada escena dura lo que dura la voz | voz Alex limpia, sonidos suaves |
 
 | 2026-12-23 | Práctica '¿A qué hueles?' (sin publicar) | negro, rosado, azul claro, champaña, arena y vino | una gota lleva la historia sin cortes, 20,4 s | carrusel de frascos reales, barrio en maqueta 3D, local que se arma como caja, letras que forman SALMA |
+| 2026-12-23 | Práctica '¿A qué hueles?' con voz Tasharen | (igual que la práctica sin voz) | 24,4 s, voz cuadrada con la animación | sonidos bajan cuando habla la voz |
