@@ -3,7 +3,7 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
-## v1.16 · 2026-12-23
+## v1.17 · 2026-12-23
 - Los 4 ayudantes (guionista, revisor de video, estudio de referencia, analista) pasan a Sonnet 5.6 (claude-sonnet-5-6); probado con llamada corta
 
 ## v1.15 · 2026-12-22

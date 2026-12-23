@@ -87,3 +87,4 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 
 ## 2026-12-22 · Carrusel '6, 25 o 45 mil' (pa'l 23)
 - Hecho sin fotos del local: letreros de tienda con precio grande, un color por imagen. Falta el sí de Moisés. Medir contra el Kit Nochebuena (precio alto) pa' ver qué mueve más.
+- 23-dic: Moisés pasó los 4 ayudantes a Sonnet 5.6 (v1.17). Probado: responden con claude-sonnet-5-6. Ojo: PR 21 también usa v1.16; al unir, renumerar una.
