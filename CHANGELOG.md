@@ -4,7 +4,7 @@ Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.s
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
 ## v1.17 · 2026-12-23
-- Voz Tasharen en la práctica de motions (cuadrada con la animación); vocabulario de diseño (10 técnicas de 2 videos de referencia); voz de los próximos videos: El Faraón
+- Los 4 ayudantes (guionista, revisor de video, estudio de referencia, analista) pasan a Sonnet 5.6 (claude-sonnet-5-6); probado con llamada corta
 
 ## v1.16 · 2026-12-23
 - Motion kit: 9 técnicas de animación sin cortes aprendidas del video de @itskeo5, con código reutilizable y una muestra propia

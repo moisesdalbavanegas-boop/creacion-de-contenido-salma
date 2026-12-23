@@ -97,3 +97,4 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Moisés aprobó la práctica de motions ("captaste lo que quería"). Para ese video quiere su voz clonada **Tasharen** (ElevenLabs 0dc6BXbwClTmVawBcrHw); **desde ahora, los videos usan la voz de Creed: El Faraón (W1hAcdh0RNsPYUA7fkJh)**.
 - Mandó 2 videos de @josh.gtz.mkt sobre pedirle diseño a la IA por nombre de técnica. Guardado en `conocimiento/vocabulario-diseno.md`.
 - Voz: la voz clonada va en eleven_v3 con etiquetas de emoción y estabilidad 0,5. Evitar que la voz diga "Perfum": se transcribe como "perfume"; en el cierre se dice solo "Salma".
+- 23-dic: Moisés pasó los 4 ayudantes a Sonnet 5.6 (v1.17). Probado: responden con claude-sonnet-5-6. Ojo: PR 21 también usa v1.16; al unir, renumerar una.

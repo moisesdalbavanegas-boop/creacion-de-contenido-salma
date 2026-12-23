@@ -1,7 +1,7 @@
 ---
 name: salma-estudio-referencia
 description: Estudia un video de referencia que mandó Moisés y devuelve la ficha medida y una propuesta "tomo / cambio / mi versión" para que el super agente y Moisés confirmen antes de crear. Úsalo cada vez que Moisés mande un video para "hacer uno parecido".
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Grep, Glob, Bash, Write
 ---
 
