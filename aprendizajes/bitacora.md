@@ -115,3 +115,6 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Moisés pidió subir la similitud de Tasharen "lo más que se pueda". En ElevenLabs la similitud llega a 1.0 (`similarity_boost`), con `use_speaker_boost` encendido. Script: `plantillas/motion-kit/voz-similitud.py` (variante "1" = máxima, "2" = .6 sin boost).
 - Resultado medido contra las muestras reales: similitud 1.0 NO siempre acerca la voz; en varias frases subió el tono (f0) y empeoró la distancia. Lo que más acerca es la muestra buena + frases largas + estabilidad .5. Decidir por oído de Moisés.
 - Regla: antes de afinar una voz clonada de una persona real, confirmar que ella sabe y está de acuerdo en que su voz se use en los videos de Salma.
+
+## 23-dic · Herramientas de animación revisadas (v1.22)
+- Moisés dio Remotion, Blender, Google Flow y Flow Music como ayudas posibles (no para usarlas todas ya). Estado y notas de seguridad en `catalogo/repos-github.md`. Earshot encontrado; se prueba en el video "¿Por qué huele distinto en ti?".

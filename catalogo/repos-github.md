@@ -52,3 +52,12 @@ Se buscaron skills y repos de contenido para Instagram, TikTok, Reels, video y m
 - Repos chinos/vietnamitas de micro-dramas: no aplican al negocio.
 
 La habilidad `salma-tendencias` revisa GitHub cada semana y agrega aquí lo nuevo.
+
+## Herramientas de animación y 3D revisadas el 23-dic-2026 (pedido de Moisés)
+| Herramienta | Estado hoy | Nota |
+|---|---|---|
+| Remotion (`npm i remotion`, v4.0.551 disponible) | No instalado; el kit propio (`plantillas/motion-kit/`: navegador + three.js) funciona y le gustó a Moisés. | Skills oficiales [remotion-dev/skills](https://github.com/remotion-dev/skills) revisadas: solo guías en texto, sin scripts que se ejecuten solos. Usar solo si un video lo necesita (subtítulos animados, transiciones). |
+| Blender 3D | No instalado. Hace falta Blender abierto en el Mac de Moisés. | Conector más usado: [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) (nombre actual en GitHub; antes `blender-mcp`; ~40.800 estrellas, GPL-3.0). Se activa con una sesión remota en su computador. |
+| Google Flow (imágenes) y Flow Music (música) | Sin conector en la cuenta; solo se pueden usar a mano y mandar el archivo. | Reglas: nada que parezca hecho con IA y sin música de fondo (a menos que Moisés lo pida). |
+| Earshot ([Leonxlnx/earshot](https://github.com/Leonxlnx/earshot), ~7.700 estrellas) | Por instalar y probar en el video "¿Por qué huele distinto en ti?". | Hace sonidos con palabras y "escucha" audios. No transcribe ni compara voces (eso lo hace ElevenLabs). |
+

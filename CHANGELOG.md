@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.22 · 2026-12-23
+- Catálogo de herramientas de animación/3D revisadas (Remotion, Blender, Flow, Earshot) y borrador del video 'huele distinto en ti'
+
 ## v1.21 · 2026-12-23
 - Voz Tasharen con similitud máxima (script voz-similitud.py), video v4 y regla de consentimiento para voces clonadas
 
