@@ -19,9 +19,9 @@ Archivos: `contenido/carruseles/2026-12-22-kit-nochebuena/` (`S2-01-ig-01 a 04.j
 
 ## Texto del post (revisado con `herramientas/texto_post.py`: listo pa' IG y TikTok)
 ```
-¿Vas a regalar original? Ajá, te damos ñapa 🎁
+¿Vas a regalar original? Te damos ñapa 🎁
 
-Kit Nochebuena: un perfume original (como el Mandarin Sky, a $200.000) y de regalo un 30 ml del aroma que tú escojas. Uno pa' regalar y otro pa' ti, mi vida.
+Kit Nochebuena: un perfume original (como el Mandarin Sky, a $200.000) y de regalo un 30 ml del aroma que tú escojas. Uno pa' regalar y otro pa' ti.
 
 Te lo envolvemos ahí mismo, listo pa'l arbolito. Faltan 2 días pa' Nochebuena.
 

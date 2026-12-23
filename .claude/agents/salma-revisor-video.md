@@ -1,7 +1,7 @@
 ---
 name: salma-revisor-video
 description: Revisa un video ya renderizado de Salma Perfum (cuadros dañados, letras chicas, textos encimados, cosas cortadas en el borde) y devuelve una lista corta de fallas con el segundo. Úsalo antes de mostrarle un video a Moisés. Solo revisa; no arregla.
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Grep, Glob, Bash
 ---
 

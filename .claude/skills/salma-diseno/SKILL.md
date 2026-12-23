@@ -3,6 +3,8 @@ name: salma-diseno
 description: Usar para hacer imágenes y diseños de Salma Perfum (posts, historias, flyers, portadas) con Canva, Adobe o HTML, usando fotos reales y los colores del manual.
 ---
 
+> Antes de diseñar, lee `conocimiento/vocabulario-diseno.md`: nombrar 2-3 técnicas (bento grid, glassmorphism, gradient mesh, exploded view, knolling, text behind subject…) en vez de "moderno".
+
 # Diseño
 
 1. **Foto real primero.** Pídele a Moisés la foto del producto o del local. Si no hay, usa las que estén en la carpeta de Drive "Salma Perfum - Contenido redes". Nada de imágenes generadas por IA de perfumes o personas.

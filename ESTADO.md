@@ -26,7 +26,8 @@
 | Errores ya resueltos | `aprendizajes/errores-y-soluciones.md` (solo la sección que toca) · historia completa: `errores-detalle.md` con `grep` |
 | Variar diseños | `aprendizajes/variedad.md` |
 | Saber qué perfumes hay | `conocimiento/catalogo-perfumes.md` (solo nombrar esos) |
-| Hacer un video animado | `conocimiento/formula-video-animado.md` (de los 17 videos de referencia) |
+| Lo que Moisés pide en videos | `conocimiento/lecciones-videos-moises.md` |
+| Hacer un video animado | `conocimiento/formula-video-animado.md` (guion) + `conocimiento/tecnicas-motion.md` (movimientos) · código: `plantillas/motion-kit/` · vocabulario pa' diseñar (bento, vidrio, exploded view…): `conocimiento/vocabulario-diseno.md` · voz de los próximos videos: **El Faraón** (23-dic) |
 | Moisés manda un video de referencia | habilidad `salma-referencia-video` (mide, propone y pregunta antes de crear) |
 | Borrador / revisar video | agentes `salma-guionista` · `salma-revisor-video` (Sonnet, más baratos) |
 | Tendencias | el archivo más nuevo de `tendencias/` |
@@ -39,13 +40,14 @@
 - **Horario SOLO del jueves 24-dic: 8 a. m. a 7 p. m.** (dicho por Moisés el 22-dic noche). El horario normal sigue siendo 8 a. m. a 6 p. m. y el 25 no se abre (se vuelve el 26).
 
 ## Pendientes
-- **Carrusel "6, 25 o 45 mil" (S2-02, mié 23-dic 12 m. (el kit animado sale a las 10 a. m.), IG + TikTok)**: APROBADO por Moisés y PROGRAMADO en Metricool (IG 480829809, TikTok 480829843). Después: revisar cómo le fue. `contenido/borradores/2026-12-23-regalo-6-25-45.md`. Si dice sí: programar en Metricool. El plan de la semana ya está ajustado (sin local, máx. 4 p. m.).
-- Historias en Metricool (IG): chat de WhatsApp hoy 22-dic **1 p. m.** (movida desde las 6 p. m.) · aviso "descansamos el 25, volvemos el 26" el **jue 24-dic 11 a. m.** (uuid 8225283054185104687; imagen v2 con el horario del 24 en `contenido/publicar/`). Moisés dio el visto bueno del aviso y dejó la hora a mi criterio.
+- **Carrusel "6, 25 o 45 mil" (S2-02, mié 23-dic 12 m. (el kit animado sale a las 10 a. m.), IG + TikTok)**: APROBADO por Moisés y PROGRAMADO en Metricool (IG 481017861, TikTok 481017876). Después: revisar cómo le fue. `contenido/borradores/2026-12-23-regalo-6-25-45.md`. Si dice sí: programar en Metricool. El plan de la semana ya está ajustado (sin local, máx. 4 p. m.).
+- **Video animado Creed Aventus ADN (45 s, voz El Faraón, v2)**: Moisés rechazó el de 65 s (frasco dibujado, muy largo). El nuevo usa la FOTO REAL del Aventus (Fragrantica, `fimgs.net`, ya permitido en la red) y está listo para que lo vea: `/mnt/project-files/aventus/aventus-adn-v2.mp4`. Guion y datos verificados: `contenido/borradores/2026-12-22-video-aventus-adn.md`. Referencia: `referencias/2026-12-22-danfragancias-aventus.md`. Programa: `plantillas/video-aventus-adn/` (voz.py, render.js, sonidos.py). Falta el sí de Moisés (y opcional su foto del frasco inspirado). Falta pedirle el punto 1 de sus reglas de animación.
+- Historias en Metricool (IG): chat de WhatsApp hoy 22-dic **1 p. m.** (movida desde las 6 p. m.) · aviso "descansamos el 25, volvemos el 26" el **jue 24-dic 11 a. m.** (uuid 8225283054185104687; imagen en `contenido/publicar/`). Moisés dio el visto bueno del aviso y dejó la hora a mi criterio.
 - Plan de la semana de Navidad (borrador, falta el sí de Moisés): `contenido/borradores/2026-12-21-plan-semana.md`. Preguntar hasta qué hora abren el 24-dic.
 - Video 540 **publicado** el lun 21-dic, 10 a. m. (IG + TikTok). TikTok a las ~20 h: 190 vistas, 4 comentarios y 9 compartidos (lo más compartido hasta ahora). Moisés: responder los comentarios.
 - Video "la ciencia de que el perfume dure" (voz Alex, 62 s): **aprobado por Moisés** y programado en Metricool para el **martes 22-dic a las 10 a. m.** en IG Reel + TikTok (post 477915527, uuid -7483985633835399097). Después de publicado: revisar cómo le fue.
 - **Kit Nochebuena (S2-01)**: aprobado por Moisés y PROGRAMADO hoy mar 22-dic 3 p. m. en Metricool, carrusel de 4 imágenes sin fotos del local: Instagram post 480830636 y TikTok post 480830671 (ids nuevos tras corregir la imagen 3). Después: revisar cómo le fue.
-- **Kit Nochebuena ANIMADO con voz Alex sin eco** (26,6 s, sin fotos del local; Moisés pidió animado, con voz y sin eco): programado mié 23-dic 10 a. m., IG Reel + TikTok (post 480877371). Archivo: `/mnt/project-files/contenido/videos/salma-kit-nochebuena-animado_voz-alex_v2.mp4`. Plantilla: `plantillas/video-kit-nochebuena/`. Moisés puede pedir cambios antes de las 10 a. m.
+- **Kit Nochebuena ANIMADO con voz Alex con emoción, sin eco y sin "ajá" ni "mi vida"** (28,7 s, v4): programado mié 23-dic 10 a. m., IG Reel + TikTok (uuid 7367274505857287364). Archivo: `/mnt/project-files/contenido/videos/salma-kit-nochebuena-animado_voz-alex_v4-sin-aja.mp4`. Plantilla: `plantillas/video-kit-nochebuena/`.
 - Moisés pidió una historia: descanso el 25-dic y se retoma el 26 (la hace el otro hilo). Horario del local: **8 a. m. a 6 p. m.**: publicar todo antes de las 4 p. m.
 - Historias del 22-dic: `contenido/borradores/2026-12-22-historias-y-estado.md`. Para el 23 y 24 falta: costo y hora de corte del domicilio, y horario del 24.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".

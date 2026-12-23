@@ -87,3 +87,14 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 
 ## 2026-12-22 · Carrusel '6, 25 o 45 mil' (pa'l 23)
 - Hecho sin fotos del local: letreros de tienda con precio grande, un color por imagen. Falta el sí de Moisés. Medir contra el Kit Nochebuena (precio alto) pa' ver qué mueve más.
+
+## 2026-12-23 · Aprender motions (referencia @itskeo5)
+- La fluidez viene de tres cosas: cero cortes (cada escena nace de un objeto), 60 cuadros por segundo y desenfoque en lo rápido.
+- Three.js dentro del navegador, dibujado cuadro por cuadro, da 3D limpio en unos 3 min por video de 20 s.
+- Errores corregidos en la práctica: la gota cambiaba de tamaño al pasar de 2D a 3D (ahora crece con rebote al caer); el pin se salía de pantalla (la cámara ahora se corre con él); el toldo tapaba los números del local.
+
+## 2026-12-23 · Voz Tasharen y vocabulario de diseño
+- Moisés aprobó la práctica de motions ("captaste lo que quería"). Para ese video quiere su voz clonada **Tasharen** (ElevenLabs 0dc6BXbwClTmVawBcrHw); **desde ahora, los videos usan la voz de Creed: El Faraón (W1hAcdh0RNsPYUA7fkJh)**.
+- Mandó 2 videos de @josh.gtz.mkt sobre pedirle diseño a la IA por nombre de técnica. Guardado en `conocimiento/vocabulario-diseno.md`.
+- Voz: la voz clonada va en eleven_v3 con etiquetas de emoción y estabilidad 0,5. Evitar que la voz diga "Perfum": se transcribe como "perfume"; en el cierre se dice solo "Salma".
+- 23-dic: Moisés pasó los 4 ayudantes a Sonnet 5.6 (v1.17). Probado: responden con claude-sonnet-5-6. Ojo: PR 21 también usa v1.16; al unir, renumerar una.
