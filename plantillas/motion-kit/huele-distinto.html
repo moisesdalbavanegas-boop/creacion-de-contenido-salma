@@ -1,0 +1,181 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:Pop;font-weight:800;src:url(/nm/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Pop;font-weight:600;src:url(/nm/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#111;font-family:Pop;position:relative}
+.sc{position:absolute;inset:0;overflow:hidden}svg.f{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+.title{position:absolute;left:0;right:0;text-align:center;font-weight:800;letter-spacing:-.04em}
+.ln{overflow:hidden;padding:.02em 0;line-height:1.2}.ln span{display:inline-block;will-change:transform;white-space:nowrap}
+.chip{position:absolute;left:0;top:0;transform-origin:50% 50%;font-weight:800;white-space:nowrap;border-radius:60px;padding:.28em .8em;letter-spacing:-.02em;line-height:1.1}
+.big{position:absolute;left:0;right:0;text-align:center;font-weight:800;letter-spacing:-.04em;line-height:1.05}
+</style><body>
+<div class=sc id=s1></div><div class=sc id=s2></div><div class=sc id=s3></div><div class=sc id=s4></div><div class=sc id=s5></div><div class=sc id=s6></div>
+<script type=module>
+import * as K from './kit.js'; const { cl, lerp, pr, io, out, inn, spr, noise } = K; const $ = i => document.getElementById(i);
+await document.fonts.load('800 50px Pop'); await document.fonts.load('600 50px Pop');
+const T = Object.assign({ w: {}, end: 72 }, window.__T || {}); const SEG = ['A', 'B', 'C', 'D', 'E', 'F'];
+// segundo en que se dice una palabra (la n-ésima vez que aparece)
+const wd = (g, w, n = 0) => { const a = (T.w[g] || []).filter(x => x[0] === w); return a.length ? a[Math.min(n, a.length - 1)][1] : 0; };
+const NS = 'http://www.w3.org/2000/svg';
+const svg = (p, h = '') => { const s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', '0 0 1080 1920'); s.setAttribute('class', 'f'); s.innerHTML = h; p.appendChild(s); return s; };
+const E = (p, tag, a = {}) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+const chip = (p, txt, css) => { const d = document.createElement('div'); d.className = 'chip'; d.style.cssText = css; d.textContent = txt; p.appendChild(d); return d; };
+const big = (p, txt, css) => { const d = document.createElement('div'); d.className = 'big'; d.style.cssText = css; d.innerHTML = txt; p.appendChild(d); return d; };
+// pone un chip centrado en (x,y), aparece con rebote en t0 y se va en t1
+const put = (d, x, y, t, t0, t1 = 999, sc = 1) => { const a = spr(t, t0, .5, .3), b = inn(pr(t, t1, t1 + .3)); const s = Math.max(0.001, a * (1 - b) * sc); d.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) scale(${s})`; d.style.opacity = cl(a * 3) * (1 - b); };
+const amb = (sc, col, n, seed = 0) => { const v = svg(sc); sc.insertBefore(v, sc.firstChild); const g = []; for (let i = 0; i < n; i++) g.push(E(v, 'circle', { fill: col })); return t => g.forEach((c, i) => { const f = (t * (.05 + noise(i + seed) * .05) + noise(i * 2.3 + seed)) % 1; c.setAttribute('cx', noise(i * 5.1 + seed) * 1080 + Math.sin(t * .8 + i) * 30); c.setAttribute('cy', 1980 - f * 2100); c.setAttribute('r', 16 + noise(i + 7 + seed) * 34); c.setAttribute('opacity', .28 * Math.sin(Math.PI * f)); }); };
+const sal = (sc, expr, x, y, h, t0, t1 = 1e3, flip = 1) => { const d = document.createElement('img'); d.src = `/as/salmita-${expr}.svg`; d.style.cssText = `position:absolute;left:0;top:0;height:${h}px;transform-origin:50% 100%;opacity:0`; sc.appendChild(d); return t => { const a = spr(t, t0, .6, .3), b = inn(pr(t, t1, t1 + .3)), s = Math.max(.001, a * (1 - b)); d.style.transform = `translate(${x - h * .385}px,${y - h}px) translateY(${Math.sin(t * 3.2) * -10 * (1 - b)}px) rotate(${Math.sin(t * 2.4) * 4 * flip}deg) scale(${s})`; d.style.opacity = cl(a * 3) * (1 - b); }; };
+const PAL = { wine: '#7A1E2C', gold: '#D9A35E', cream: '#FAF0DE', ink: '#1d120d' };
+const person = (p, cx, cy, sc, skin, hair) => { const g = E(p, 'g', { transform: `translate(${cx},${cy}) scale(${sc})` }); E(g, 'path', { d: 'M-190,260 C-190,100 -110,60 0,60 C110,60 190,100 190,260 Z', fill: skin === 'a' ? '#4a6a8a' : '#a0453c' }); E(g, 'circle', { cx: 0, cy: -40, r: 105, fill: skin === 'a' ? '#D79B6E' : '#8d5a3b' }); E(g, 'path', { d: skin === 'a' ? 'M-108,-60 C-110,-170 100,-190 108,-60 C60,-120 -50,-120 -108,-60Z' : 'M-108,-50 C-120,-180 120,-190 108,-50 C95,-110 -90,-110 -108,-50Z', fill: hair }); E(g, 'circle', { cx: -36, cy: -35, r: 9, fill: '#1d120d' }); E(g, 'circle', { cx: 36, cy: -35, r: 9, fill: '#1d120d' }); return g; };
+const cloud = (p, cx, cy, col, n, t, t0, spread = 1, rise = 1) => { // nube de olor hecha de círculos que suben y se agrandan
+  const g = []; for (let i = 0; i < n; i++) { const el = E(p, 'circle', { fill: col }); g.push(el); } return u => g.forEach((el, i) => { const ph = (u - t0) * .9 + i / n, f = ph - Math.floor(ph), on = u > t0 ? 1 : 0; const x = cx + (noise(i * 3.1) - .5) * 190 * spread + Math.sin(u * 1.6 + i) * 22, y = cy - f * 330 * rise; el.setAttribute('cx', x); el.setAttribute('cy', y); el.setAttribute('r', (28 + noise(i + 9) * 34) * (.4 + f)); el.setAttribute('opacity', on * Math.sin(Math.PI * f) * .55); }); };
+const molecule = (p, cx, cy, s, col) => { // andrógeno: tres hexágonos y un pentágono unidos
+  const hex = (x, y) => [0, 1, 2, 3, 4, 5].map(i => `${x + s * Math.cos(Math.PI / 3 * i + Math.PI / 6)},${y + s * Math.sin(Math.PI / 3 * i + Math.PI / 6)}`).join(' ');
+  const dx = s * Math.sqrt(3), g = E(p, 'g', { transform: `translate(${cx},${cy})`, fill: 'none', stroke: col, 'stroke-width': 7, 'stroke-linejoin': 'round' });
+  E(g, 'polygon', { points: hex(-dx * 1.5, s * .6) }); E(g, 'polygon', { points: hex(-dx * .5, -s * .9) }); E(g, 'polygon', { points: hex(dx * .5, s * .6) });
+  E(g, 'polygon', { points: [0, 1, 2, 3, 4].map(i => `${dx * 1.55 + s * .95 * Math.cos(-Math.PI / 2 + i * 2 * Math.PI / 5 + .1)},${-s * .3 + s * .95 * Math.sin(-Math.PI / 2 + i * 2 * Math.PI / 5 + .1)}`).join(' ') });
+  E(g, 'line', { x1: -dx * 1.5 - s * .87, y1: s * 1.6, x2: -dx * 1.5 - s * 1.3, y2: s * 2.2 }); return g; };
+
+// ================= ESCENA 1 · el gancho (A)
+const s1 = $('s1'); s1.style.background = '#F7E4DA'; const a0 = T.w.A?.[0]?.[1] || .15;
+const t1 = K.title(s1, [{ t: '¿POR QUÉ TU', s: 100 }, { t: 'PERFUME', s: 158, c: 'w' }, { t: 'HUELE', s: 158 }, { t: 'DISTINTO', s: 158, c: 'w' }, { t: 'EN TI?', s: 158 }], 'top:90px;color:#1d120d');
+t1.sp.forEach((s, i) => { if (i === 1 || i === 3) s.style.color = PAL.wine; });
+const v1 = svg(s1); const pA = person(v1, 270, 1330, 1.15, 'a', '#3a2418'), pB = person(v1, 810, 1330, 1.15, 'b', '#1d120d');
+const bt = E(v1, 'g', { transform: 'translate(540,1235)' }); E(bt, 'image', { href: '/as/invictus.png', x: -80, y: -120, width: 160, height: 237 });
+const l1 = chip(s1, 'TU AMIGO', 'font-size:56px;background:#1d120d;color:#FAF0DE'), l2 = chip(s1, 'TÚ', 'font-size:56px;background:#1d120d;color:#FAF0DE');
+const r1 = chip(s1, 'delicioso 😍'.replace(' 😍', ''), 'font-size:70px;background:#F2A9B5;color:#7A1E2C'), r2 = chip(s1, 'raro', 'font-size:70px;background:#8a9a58;color:#1d120d');
+const q = chip(s1, '?', 'font-size:120px;background:transparent;color:#7A1E2C;padding:0');
+const n1 = e => e; const upd1 = t => {
+  const am = wd('A', 'amigo'), ti = wd('A', 'ti', 1), ra = wd('A', 'raro');
+  t1.at(t, a0 + .05, 1e3); const pa = spr(t, am - .3, .6, .25), pb = spr(t, am - .1, .6, .25);
+  pA.setAttribute('transform', `translate(270,${lerp(1850, 1330, pa)}) scale(1.15)`); pB.setAttribute('transform', `translate(810,${lerp(1850, 1330, pb)}) scale(1.15)`); bt.setAttribute('transform', `translate(540,${lerp(1850, 1215, spr(t, am - .2, .6, .3))}) scale(1.4)`);
+  put(l1, 270, 1490, t, am - .1); put(l2, 810, 1490, t, am);
+  // la nube del amigo arranca en "delicioso", la tuya en "raro"
+  put(r1, 270, 1060, t, wd('A', 'delicioso')); put(r2, 810, 1060, t, ra - .1); put(q, 960, 1250, t, ra + .1);
+};
+// las nubes empiezan en su palabra
+let cLs, cRs; { const am = wd('A', 'delicioso'), ra = wd('A', 'raro'); cLs = cloud(v1, 270, 1150, '#F2A9B5', 18, 0, am, .9, .8); cRs = cloud(v1, 810, 1150, '#8a9a58', 18, 0, ra, .9, .8); }
+const upd1b = t => { upd1(t); cLs(t); cRs(t); };
+
+// ================= ESCENA 2 · tu piel (B)
+const s2 = $('s2'); s2.style.background = '#F2C9A0'; const b0 = T.w.B?.[0]?.[1] || 7;
+const t2 = K.title(s2, [{ t: '1 · TU PIEL', s: 150 }], 'top:150px;color:#7A1E2C');
+const am2 = amb(s2, '#FAF0DE', 10, 1); const v2 = svg(s2);
+const block = (x, y, dry) => { const g = E(v2, 'g', { transform: `translate(${x},${y})` }); E(g, 'rect', { x: 50, y: 0, width: 340, height: 900, rx: 170, fill: dry ? '#C98A62' : '#E8A57A' }); E(g, 'rect', { x: 50, y: 0, width: 70, height: 900, rx: 35, fill: dry ? '#B87A54' : '#D9946A', opacity: .5 }); return g; };
+const gL = block(70, 780, false), gR = block(570, 780, true);
+const oil = []; for (let i = 0; i < 5; i++) oil.push(E(gL, 'ellipse', { cx: 150 + (i % 2) * 110 + (i > 2 ? 20 : 0), cy: 110 + i * 85, rx: 16, ry: 44, fill: '#FFF6E4', opacity: .5, transform: `rotate(-18 ${150 + (i % 2) * 110} ${110 + i * 85})` }));
+const pores = []; for (let i = 0; i < 12; i++) pores.push(E(gR, 'rect', { x: 100 + (i % 4) * 75 + (noise(i) - .5) * 20, y: 60 + Math.floor(i / 4) * 120 + (noise(i + 3)) * 40, width: 5, height: 38, rx: 2.5, fill: '#8d5a3b', opacity: .55, transform: `rotate(${(noise(i * 2) - .5) * 70} 200 200)` }));
+const pL = [], pR = []; for (let i = 0; i < 22; i++) { pL.push(E(v2, 'circle', { r: 11, fill: '#FFF6E4' })); pR.push(E(v2, 'circle', { r: 11, fill: '#FFF6E4' })); }
+const spray = (x0, cx) => { const g = E(v2, 'g', { transform: `translate(${x0},440) scale(1.6)` }); E(g, 'rect', { x: -40, y: 0, width: 80, height: 110, rx: 14, fill: PAL.gold, stroke: PAL.wine, 'stroke-width': 6 }); E(g, 'rect', { x: -14, y: -34, width: 28, height: 36, rx: 6, fill: PAL.wine }); E(g, 'rect', { x: -52, y: -48, width: 56, height: 18, rx: 6, fill: '#1d120d' }); return g; };
+const spL = spray(290), spR = spray(790);
+const lbL = chip(s2, 'GRASOSA', 'font-size:74px;background:#F4C24D;color:#7A1E2C'), lbR = chip(s2, 'SECA', 'font-size:74px;background:#9c5f3a;color:#FAF0DE');
+const ch1 = chip(s2, 'lo retiene', 'font-size:78px;background:#7A1E2C;color:#FAF0DE'), ch2 = chip(s2, 'se lo bebe', 'font-size:78px;background:#7A1E2C;color:#FAF0DE'), ch3 = chip(s2, 'y se va rápido', 'font-size:66px;background:#1d120d;color:#FAF0DE');
+const sal2 = sal(s2, 'feliz', 150, 1860, 320, wd('B', 'esponja') + .3);
+const upd2 = t => { am2(t);
+  t2.at(t, b0 + .45, 1e3); const g1 = wd('B', 'grasosa'), g2 = wd('B', 'seca'), esp = wd('B', 'esponja'), rap = wd('B', 'rápido');
+  gL.setAttribute('transform', `translate(70,${lerp(2000, 780, spr(t, b0 + .9, .7, .2))})`); gR.setAttribute('transform', `translate(570,${lerp(2000, 780, spr(t, b0 + 1.0, .7, .2))})`);
+  put(lbL, 290, 710, t, g1 - .2); put(lbR, 790, 710, t, g2 - .2);
+  const sp = (g, x, t0) => g.setAttribute('transform', `translate(${x},${440 + Math.sin(cl((t - t0) * 9, 0, 6.3)) * 14 * (t > t0 && t < t0 + .8 ? 1 : 0)}) scale(1.6) rotate(${t > t0 && t < t0 + .8 ? -14 : 0})`); sp(spL, 290, g1 + .25); sp(spR, 790, g2 + .25);
+  pL.forEach((c, i) => { const t0 = g1 + .35 + i * .035, u = pr(t, t0, t0 + .55), x = 290 + (noise(i * 3) - .5) * 160; let y = lerp(520, 780 + 6, inn(u)); const sit = t > t0 + .55; c.setAttribute('cx', x + (sit ? Math.sin(t * 2 + i) * 3 : 0)); c.setAttribute('cy', y - (sit ? 14 : 0) - (sit ? Math.sin(t * 1.2 + i * 2) * 6 : 0)); c.setAttribute('opacity', u > 0 ? 1 : 0); });
+  pR.forEach((c, i) => { const t0 = g2 + .35 + i * .035, u = pr(t, t0, t0 + .55), x = 790 + (noise(i * 5) - .5) * 160; const sink = pr(t, t0 + .55, t0 + 1.6 + (i % 5) * .15); let y = u < 1 ? lerp(520, 790, inn(u)) : 790 + sink * (160 + noise(i + 4) * 280); c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('opacity', u > 0 ? (1 - inn(sink)) : 0); });
+  oil.forEach((o, i) => { o.setAttribute('ry', 44 + Math.sin(t * 2 + i) * 4); o.setAttribute('opacity', .35 + .25 * Math.sin(t * 2.5 + i * 1.3)); }); sal2(t); put(ch1, 290, 1450, t, wd('B', 'retiene')); put(ch2, 790, 1450, t, esp - .3); put(ch3, 790, 1560, t, rap - .1);
+};
+
+// ================= ESCENA 3 · tus bacterias (C)
+const s3 = $('s3'); s3.style.background = '#3A0F18'; const c0 = T.w.C?.[0]?.[1] || 15;
+const t3 = K.title(s3, [{ t: '2 · TUS', s: 130 }, { t: 'BACTERIAS', s: 160 }], 'top:120px;color:#FAF0DE'); t3.sp[1].style.color = PAL.gold;
+const v3 = svg(s3);
+const LX = 540, LY = 1290, LR = 330; const df3 = E(v3, 'defs'); const cp = E(df3, 'clipPath', { id: 'lc' }); E(cp, 'circle', { cx: LX, cy: LY, r: LR });
+E(v3, 'line', { x1: LX - 235, y1: LY + 235, x2: LX - 380, y2: LY + 380, stroke: '#D9A35E', 'stroke-width': 56, 'stroke-linecap': 'round' });
+E(v3, 'circle', { cx: LX, cy: LY, r: LR, fill: '#F6D9C6' }); const lg = E(v3, 'g', { 'clip-path': 'url(#lc)' });
+for (let i = 0; i < 26; i++) E(lg, 'circle', { cx: LX + (noise(i * 4) - .5) * 640, cy: LY + (noise(i * 4 + 1) - .5) * 640, r: 26 + noise(i) * 30, fill: 'none', stroke: '#E8B9A0', 'stroke-width': 5, opacity: .8 });
+E(v3, 'circle', { cx: LX, cy: LY, r: LR, fill: 'none', stroke: '#D9A35E', 'stroke-width': 26 });
+const bac = []; const BC = ['#2E9C94', '#8A5AC4', '#E8603F', '#3E7BC4']; for (let i = 0; i < 14; i++) { const an = i * 2.4, rd = 50 + (i % 5) * 46, x = LX + Math.cos(an) * rd, y = LY + Math.sin(an) * rd, g = E(lg, 'g'); const rod = i % 3 !== 0; if (rod) E(g, 'rect', { x: -20, y: -44, width: 40, height: 88, rx: 20, fill: BC[i % 4] }); else E(g, 'circle', { r: 30, fill: BC[i % 4] }); E(g, 'circle', { cx: -6, cy: -10, r: 5, fill: '#FFFFFF', opacity: .55 }); bac.push({ g, x, y, r: (noise(i * 7) - .5) * 4 }); }
+const drops = []; for (let i = 0; i < 9; i++) drops.push(E(v3, 'path', { d: 'M0,-34 C8,-16 26,-4 26,14 A26,26 0 1 1 -26,14 C-26,-4 -8,-16 0,-34Z', fill: '#7fb8e6' }));
+const smokeG = []; { const sd = wd('C', 'sudor'); smokeG.push(cloud(v3, 420, 1200, '#F4C24D', 22, 0, sd + .5, 1.7, 2.4), cloud(v3, 660, 1200, '#F4C24D', 22, 0, sd + .7, 1.7, 2.4)); }
+const mixC = cloud(v3, 540, 1180, '#F2A9B5', 22, 0, wd('C', 'mezcla') - .2, 2.2, 1.8);
+const k1 = chip(s3, 'LO QUE COMES', 'font-size:62px;background:#E8603F;color:#FAF0DE'), k2 = chip(s3, 'TUS HORMONAS', 'font-size:62px;background:#8A5AC4;color:#FAF0DE'), k3 = chip(s3, '+ TU PERFUME', 'font-size:72px;background:#F2A9B5;color:#7A1E2C'), k4 = chip(s3, 'TU OLOR', 'font-size:78px;background:#F4C24D;color:#3A0F18');
+const sal3 = sal(s3, 'pensativa', 930, 1860, 330, wd('C', 'bacterias') + .2);
+const upd3 = t => { sal3(t);
+  t3.at(t, c0 + .3, 1e3); const sd = wd('C', 'sudor'), cm = wd('C', 'comes'), hm = wd('C', 'hormonas'), mz = wd('C', 'mezcla');
+  bac.forEach((b, i) => { const a = spr(t, c0 + 1.2 + i * .05, .5, .4); b.g.setAttribute('transform', `translate(${b.x + Math.sin(t * 2 + i) * 14},${b.y + Math.sin(t * 2.6 + i * 2) * 12}) rotate(${b.r * 40 + t * 30 * (i % 2 ? 1 : -1)}) scale(${Math.max(.001, a) * 1.1})`); });
+  drops.forEach((d, i) => { const t0 = sd - .55 + i * .09, u = pr(t, t0, t0 + .55); const x = 360 + i * 45; d.setAttribute('transform', `translate(${x},${lerp(930, 1180, inn(u))}) scale(${u < 1 && u > 0 ? 1.4 : 0})`); });
+  smokeG.forEach(f => f(t)); put(k4, 540, 800, t, sd + .6, cm - .35);
+  put(k1, 540, 560, t, cm - .2, mz + 1.5); put(k2, 540, 700, t, hm - .2, mz + 1.5); mixC(t); put(k3, 540, 840, t, mz, 999);
+};
+
+// ================= ESCENA 4 · tu nariz (D)
+const s4 = $('s4'); s4.style.background = '#0F2A3A'; const d0 = T.w.D?.[0]?.[1] || 26;
+const t4 = K.title(s4, [{ t: '3 · TU NARIZ', s: 150 }], 'top:120px;color:#FAF0DE');
+const v4 = svg(s4); const dots = []; const GX = 262, GY = 470, GS = 29;
+for (let i = 0; i < 400; i++) dots.push(E(v4, 'circle', { r: 12, fill: '#4a6f88' }));
+const nz = E(v4, 'g'); E(nz, 'path', { d: 'M0,-170 C-18,-20 -120,70 -80,150 C-50,200 70,205 100,150 C130,95 45,75 45,-10 C45,-70 35,-120 0,-170Z', fill: '#D79B6E' }); E(nz, 'ellipse', { cx: 52, cy: 150, rx: 17, ry: 11, fill: '#8a5a3a' }); E(nz, 'ellipse', { cx: -22, cy: 156, rx: 17, ry: 11, fill: '#8a5a3a' });
+const waves = [0, 1, 2, 3].map(i => E(v4, 'path', { d: 'M0,-60 C-34,-30 -34,30 0,60', fill: 'none', stroke: '#F4C24D', 'stroke-width': 14, 'stroke-linecap': 'round' }));
+const num = big(s4, '400', 'top:250px;font-size:210px;color:#D9A35E'); const sub = chip(s4, 'genes para oler', 'font-size:72px;background:#FAF0DE;color:#0F2A3A');
+const molG = molecule(v4, 540, 700, 84, '#F4C24D'); const molL = chip(s4, 'ANDROSTENONA', 'font-size:84px;background:#F4C24D;color:#0F2A3A'), molS = chip(s4, 'una sustancia del sudor', 'font-size:60px;background:#FAF0DE;color:#0F2A3A');
+const pA2 = person(v4, 270, 1290, 1, 'a', '#3a2418'), pB2 = person(v4, 810, 1290, 1, 'b', '#1d120d');
+const bubA = chip(s4, 'DULCE · vainilla', 'font-size:44px;background:#F2A9B5;color:#7A1E2C'), bubB = chip(s4, 'FUERTE · desagradable', 'font-size:40px;background:#8a9a58;color:#1d120d');
+const same = big(s4, 'MISMA SUSTANCIA<br><span style="color:#D9A35E">DISTINTA NARIZ</span>', 'top:1520px;font-size:78px;color:#FAF0DE');
+const sal4 = sal(s4, 'sorprendida', 540, 1860, 300, wd('D', 'androstenona') + .6, wd('D', 'misma') - .3);
+const upd4 = t => { sal4(t);
+  t4.at(t, d0 + .5, 1e3); const n4 = wd('D', '400'), ver = wd('D', 'versión'), an = wd('D', 'androstenona'), du = wd('D', 'dulce'), fu = wd('D', 'fuerte'), mi = wd('D', 'misma');
+  const nzA = spr(t, wd('D', 'nariz') - .2, .6, .25) * (1 - inn(pr(t, n4 - .25, n4 + .05))); nz.setAttribute('transform', `translate(600,720) scale(${Math.max(.001, nzA) * 1.9})`); waves.forEach((w, i) => { const f = ((t * .9 + i / 4) % 1); w.setAttribute('transform', `translate(${lerp(120, 330, f)},760) scale(${1.5 + f * .3})`); w.setAttribute('opacity', nzA * Math.sin(Math.PI * f)); });
+  const gridOn = pr(t, an - .6, an - .1); // la cuadrícula se va y llega la molécula
+  dots.forEach((d, i) => { const gx = i % 20, gy = Math.floor(i / 20); const on = pr(t, n4 - .2 + (i / 400) * 1.1, n4 + .1 + (i / 400) * 1.1); const diff = t > ver ? noise(i * 1.7) > .5 : false; d.setAttribute('cx', GX + gx * GS); d.setAttribute('cy', GY + 120 + gy * GS + (1 - out(on)) * 40); d.setAttribute('r', 10 * spr(t, n4 + (i / 400) * 1.1, .4, .3) * (1 - inn(gridOn))); d.setAttribute('fill', t > ver + .1 && diff ? '#F2A9B5' : (on > .5 ? '#FAF0DE' : '#4a6f88')); d.setAttribute('opacity', on > 0 ? 1 : 0); });
+  num.style.transform = `scale(${spr(t, n4 - .1, .5, .3) * (1 - inn(gridOn))})`; put(sub, 540, 1230, t, n4 + .7, an - .5);
+  molG.setAttribute('transform', `translate(540,${lerp(-300, 700, spr(t, an - .2, .7, .2))}) rotate(${Math.sin(t * 1.2) * 5})`); molG.setAttribute('opacity', pr(t, an - .3, an));
+  put(molL, 540, 400, t, an + .1); put(molS, 540, 980, t, wd('D', 'sudor') - .1);
+  const pa = spr(t, an + 1.3, .6, .25); pA2.setAttribute('transform', `translate(270,${lerp(1900, 1290, pa)}) scale(1)`); pB2.setAttribute('transform', `translate(810,${lerp(1900, 1290, pa)}) scale(1)`);
+  put(bubA, 270, 1140, t, du - .1); put(bubB, 810, 1140, t, fu - .1); same.style.transform = `scale(${spr(t, mi - .1, .55, .3)})`; same.style.opacity = t > mi - .1 ? 1 : 0;
+};
+
+// ================= ESCENA 5 · el clima (E)
+const s5 = $('s5'); const e0 = T.w.E?.[0]?.[1] || 43; const bg5 = () => { s5.style.background = 'linear-gradient(180deg,#F8C46A,#E2603F)'; }; bg5();
+const t5 = K.title(s5, [{ t: '4 · EL CLIMA', s: 150 }], 'top:120px;color:#3A0F18');
+const am5 = amb(s5, '#FFF3C4', 10, 2); const v5 = svg(s5); const sun = E(v5, 'g', { transform: 'translate(860,520) scale(1.3)' }); for (let i = 0; i < 12; i++) E(sun, 'rect', { x: -10, y: -170, width: 20, height: 60, rx: 10, fill: '#FFE9A8', transform: `rotate(${i * 30})` }); E(sun, 'circle', { r: 100, fill: '#FFD75E' });
+const th = E(v5, 'g', { transform: 'translate(210,700) scale(1.3)' }); E(th, 'rect', { x: -38, y: -300, width: 76, height: 520, rx: 38, fill: '#FAF0DE' }); E(th, 'circle', { cx: 0, cy: 250, r: 78, fill: '#FAF0DE' }); const hg = E(th, 'rect', { x: -20, y: 0, width: 40, height: 0, rx: 20, fill: '#D1291F' }); E(th, 'circle', { cx: 0, cy: 250, r: 60, fill: '#D1291F' });
+const trail = E(v5, 'path', { d: 'M360,1380 C480,1180 560,1500 680,1260 C780,1070 860,1330 960,1130', fill: 'none', stroke: '#7A1E2C', 'stroke-width': 42, 'stroke-linecap': 'round' }); const TL = 1100; trail.setAttribute('stroke-dasharray', TL);
+const cl1 = chip(s5, 'más fuerte', 'font-size:84px;background:#7A1E2C;color:#FAF0DE'), cl2 = chip(s5, 'y se evapora más rápido', 'font-size:62px;background:#1d120d;color:#FAF0DE');
+const rc = ['PIEL', 'BACTERIAS', 'NARIZ', 'CLIMA'].map((x, i) => chip(s5, x, `font-size:76px;background:${['#F4C24D', '#8fcf6f', '#F2A9B5', '#FFD75E'][i]};color:#3A0F18`));
+const fin = big(s5, 'ESE PERFUME<br>SOLO HUELE ASÍ<br><span style="color:#FAF0DE">EN TI</span>', 'top:820px;font-size:128px;color:#3A0F18');
+const sal5 = sal(s5, 'feliz', 930, 1860, 340, wd('E', 'cálidos') + .2, wd('E', 'por') - .2);
+const sal5b = sal(s5, 'guino', 540, 1860, 440, wd('E', 'por') + .2);
+const upd5 = t => { am5(t); sal5b(t);
+  t5.at(t, e0 + .3, 1e3); const ca = wd('E', 'cálidos'), fu = wd('E', 'fuerte'), ev = wd('E', 'evapora'), pe = wd('E', 'por'), ti = wd('E', 'ti');
+  const sh = spr(t, e0 + .5, .6, .2); sun.setAttribute('transform', `translate(860,${lerp(-300, 520, sh)}) scale(1.3) rotate(${t * 18})`); th.setAttribute('transform', `translate(210,${lerp(2300, 720, spr(t, e0 + .6, .7, .2))}) scale(1.3)`);
+  const hh = lerp(40, 470, io(pr(t, ca, ca + 1.5))); hg.setAttribute('y', 250 - hh); hg.setAttribute('height', hh);
+  const draw = io(pr(t, fu - .3, fu + .7)), gone = io(pr(t, ev + .1, ev + 1.5)); trail.setAttribute('stroke-dashoffset', (1 - draw) * TL + gone * TL * 1.0 * -1);
+  trail.setAttribute('stroke-dasharray', `${TL * (1 - 0)} ${TL * 2}`); trail.style.opacity = t > fu - .3 ? 1 : 0; trail.setAttribute('stroke-dashoffset', -(gone * TL) + (1 - draw) * TL);
+  const rec = t > pe - .1 ? 1 : 0; put(cl1, 640, 1010, t, fu - .1, pe - .2); put(cl2, 560, 1560, t, ev - .1, pe - .2);
+  const fade = inn(pr(t, pe - .2, pe + .1)); sun.style.opacity = th.style.opacity = trail.style.opacity = (1 - fade) * (t > fu - .3 ? 1 : 1); trail.style.opacity = t > fu - .3 ? 1 - fade : 0;
+   fin.style.transform = `scale(${spr(t, wd('E', 'solo') - .1, .55, .3)})`; fin.style.opacity = t > wd('E', 'solo') - .1 ? 1 : 0;
+  rc.forEach((c, i) => { const m = io(pr(t, wd('E', 'solo') - .2, wd('E', 'solo') + .3)); put(c, 540, lerp(400 + i * 150, 300, m), t, pe + .05 + i * .22 - .1, wd('E', 'solo') + .3); });
+};
+
+// ================= ESCENA 6 · truco y cierre (F)
+const s6 = $('s6'); s6.style.background = '#FAF0DE'; const f0 = T.w.F?.[0]?.[1] || 52;
+const t6 = K.title(s6, [{ t: 'PRUÉBALO', s: 150, c: 'w' }, { t: 'EN TU PIEL', s: 120 }], 'top:130px;color:#1d120d'); t6.sp[0].style.color = PAL.wine;
+const am6 = amb(s6, '#D9A35E', 12, 3); const v6 = svg(s6); const wr = E(v6, 'g', { transform: 'translate(540,880)' }); E(wr, 'rect', { x: -200, y: -150, width: 400, height: 300, rx: 150, fill: '#D79B6E' }); E(wr, 'circle', { r: 150, fill: '#FAF0DE', stroke: '#1d120d', 'stroke-width': 14 });
+for (let i = 0; i < 12; i++) E(wr, 'rect', { x: -4, y: -136, width: 8, height: i % 3 ? 14 : 28, fill: '#1d120d', transform: `rotate(${i * 30})` }); const hand = E(wr, 'rect', { x: -6, y: -110, width: 12, height: 120, rx: 6, fill: PAL.wine }); const hand2 = E(wr, 'rect', { x: -8, y: -70, width: 16, height: 80, rx: 8, fill: '#1d120d' }); E(wr, 'circle', { r: 14, fill: '#1d120d' });
+const pin = E(v6, 'g'); E(pin, 'path', { d: 'M0,0 C-110,-150 -150,-200 -150,-290 A150,150 0 1 1 150,-290 C150,-200 110,-150 0,0Z', fill: '#7A1E2C' }); E(pin, 'circle', { cx: 0, cy: -290, r: 62, fill: '#FAF0DE' });
+const hr = chip(s6, '1 HORA', 'font-size:110px;background:#7A1E2C;color:#FAF0DE'); const gal = chip(s6, 'GALERÍA POPULAR · VALLEDUPAR', 'font-size:56px;background:#1d120d;color:#FAF0DE'); const loc1 = chip(s6, 'LOCAL G135', 'font-size:62px;background:#D9A35E;color:#1d120d'), loc2 = chip(s6, 'LOCAL G136', 'font-size:62px;background:#D9A35E;color:#1d120d');
+const wa = chip(s6, 'WhatsApp 315 835 5822', 'font-size:72px;background:#25a85a;color:#FFFFFF'); const share = big(s6, 'MÁNDASELO AL QUE DICE QUE<br>SU PERFUME <span style="color:#7A1E2C">NO LE HUELE IGUAL</span>', 'top:900px;font-size:62px;color:#1d120d;padding:0 70px'); const logo = big(s6, 'SALMA <span style="color:#7A1E2C">PERFUM</span>', 'top:1230px;font-size:112px;color:#1d120d');
+const sal6 = sal(s6, 'emocionada', 170, 1860, 380, wd('F', 'hora') + .3, wd('F', 'galería') - .2);
+const sal6b = sal(s6, 'celebrando', 540, 1860, 480, wd('F', 'mándaselo') - .1);
+const upd6 = t => { am6(t); sal6(t); sal6b(t);
+  t6.at(t, f0 + .1, wd('F', 'galería') - .3); const ho = wd('F', 'hora'), ga = wd('F', 'galería'), g1 = wd('F', 'g135'), g2 = wd('F', 'g136'), es = wd('F', 'escríbenos'), md = wd('F', 'mándaselo');
+  const tide = inn(pr(t, ga - .2, ga + .3)); wr.setAttribute('transform', `translate(540,${lerp(2100, 900, spr(t, f0 + .6, .7, .2)) - tide * 1300}) scale(${1.3 - tide * .2})`);
+  hand.setAttribute('transform', `rotate(${io(pr(t, ho - .4, ho + .9)) * 360})`); hand2.setAttribute('transform', `rotate(${io(pr(t, ho - .4, ho + .9)) * 30})`); put(hr, 540, 1270, t, ho, ga - .3);
+  pin.setAttribute('transform', `translate(540,${lerp(1500, 1180, spr(t, ga, .6, .35))}) scale(${Math.max(.001, spr(t, ga, .5, .3)) * (1 - inn(pr(t, es - .3, es + .1))) * 1.5})`);
+  put(gal, 540, 280, t, ga, 1e3); put(loc1, 290, 480, t, g1 - .1); put(loc2, 790, 480, t, g2 - .1); put(wa, 540, 700, t, es + .1);
+  const ph = wd('F', '3158355822'); share.style.transform = `scale(${spr(t, md - .1, .5, .3)})`; share.style.opacity = t > md - .1 ? 1 : 0; logo.style.transform = `scale(${spr(t, wd('F', 'huele') - .1, .6, .3)})`; logo.style.opacity = t > wd('F', 'huele') - .1 ? 1 : 0;
+};
+
+// ===== orden de escenas con iris: cada escena nace de un punto de la anterior
+const S = [[s1, 0, null], [s2, 0, [540, 1235]], [s3, 0, [290, 1000]], [s4, 0, [540, 1000]], [s5, 0, [860, 520]], [s6, 0, [540, 900]]];
+window.seek = t => {
+  const st = SEG.map(g => (T.w[g] || [[0, 0]])[0][1] - .3); const iT = [0, st[1], st[2], st[3], st[4], st[5]];
+  S.forEach(([el, , pt], i) => { if (i === 0) { el.style.visibility = 'visible'; return; } const u = io(pr(t, iT[i] - .1, iT[i] + .75)); K.iris(el, pt[0], pt[1], u); });
+  upd1b(t); upd2(t); upd3(t); upd4(t); upd5(t); upd6(t);
+};
+window.T = T; window.ready = true; window.seek(0);
+</script>

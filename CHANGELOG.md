@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.23 · 2026-12-23
+- Video huele-distinto v2: marca 'Salma Perfum', etiquetas sin encimar, piel con brazos, lupa con microbios, Salmita en cada escena, frasco real en el gancho, cierre más corto
+
 ## v1.22 · 2026-12-23
 - Catálogo de herramientas de animación/3D revisadas (Remotion, Blender, Flow, Earshot) y borrador del video 'huele distinto en ti'
 
