@@ -39,7 +39,8 @@
 
 ## Pendientes
 - **Carrusel "6, 25 o 45 mil" (S2-02)**: aprobado y programado mié 23-dic 12 m. (IG 481017861, TikTok 481017876). Después: revisar cómo le fue.
-- **Falta el sí de Moisés:** historias del 23-dic (`contenido/borradores/2026-12-23-historias-y-estado.md`) y pieza del 24, 9 a. m., "¿Te cogió la tarde? Hoy abrimos hasta las 7" (`contenido/borradores/2026-12-24-hasta-las-7.md`). Imágenes listas.
+- **Falta el sí de Moisés:** historias del 23-dic (`contenido/borradores/2026-12-23-historias-y-estado.md`) (imágenes listas).
+- **"¿Te cogió la tarde? Hoy abrimos hasta las 7"**: aprobada por Moisés (23-dic) y PROGRAMADA jue 24-dic 9 a. m.: historia de Instagram (483074828) y foto en TikTok (483074858). `contenido/borradores/2026-12-24-hasta-las-7.md`. Después: revisar cómo le fue.
 - **Video Creed Aventus (v3, voz El Faraón)**: aprobado y programado sáb 26-dic 12 m., IG Reel + TikTok (481576929). Falta el punto 1 de las reglas de animación de Moisés.
 - **"¿A qué hueles tú?"** (voz Tasharen): programado dom 27-dic 12 m., IG Reel + TikTok (481798001).
 - Historias de IG programadas: 24-dic 11 a. m. (descanso; dice 24-dic de 8 a. m. a 7 p. m.) · 26-dic 9 a. m. "¡Ya volvimos!" · 27-dic 10 a. m. "¿Qué aroma estrenas este 31?" · 28-dic 10 a. m. "¿Te regalaron plata?".
