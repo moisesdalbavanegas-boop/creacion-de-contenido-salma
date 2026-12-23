@@ -1,6 +1,6 @@
 # Historias y estado de WhatsApp · miércoles 23 dic 2026
 
-Estado: **borrador, falta el sí de Moisés.** Las piezas grandes de hoy ya están aprobadas y salen solas (Metricool):
+Estado: **las 2 imágenes las subió el agente por pedido de Moisés (Metricool): lista de regalos hoy 3:10 p. m. (483076987), dulce o fresco hoy 3:40 p. m. (483077018).** Metricool no pone caja de preguntas ni encuesta, así que las imágenes traen una caja que invita a responder por WhatsApp. Las piezas grandes de hoy ya están aprobadas y salen solas (Metricool):
 **10 a. m.** Kit Nochebuena animado (solo historia de Instagram) · **12 m.** carrusel "6, 25 o 45 mil" (Instagram y TikTok).
 Hoy no hay reel nuevo, así que no hubo tiempos que revisar. Ganchos revisados con `herramientas/gancho.py`.
 
