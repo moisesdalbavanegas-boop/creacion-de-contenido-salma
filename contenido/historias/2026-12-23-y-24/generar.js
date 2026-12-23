@@ -13,7 +13,7 @@ h1{top:215px;left:70px;right:70px;text-align:center;font:400 112px/1.04 'Lilita 
 .hoja:before{content:'';position:absolute;left:105px;top:0;bottom:0;width:5px;background:#e79aa8}
 .r{font:700 100px/132px Caveat;height:132px;display:flex;justify-content:space-between}.ok{color:#2b7a4b}.no{color:#C4283C}
 .m{width:230px;left:790px;top:1045px;transform:rotate(6deg)}`,
-`<h1>¿Pa' quién te falta regalo todavía?</h1><div class="hoja">${lista.map(([a,k])=>`<div class="r"><span>${a}</span><span class="${k?'ok':'no'}">${k?'✓':'¡falta!'}</span></div>`).join('')}</div><div class="m"></div>${pie('#0B0806')}`],
+`<h1>¿Pa' quién te falta regalo todavía?</h1><div class="hoja">${lista.map(([a,k])=>`<div class="r"><span>${a}</span><span class="${k?'ok':'no'}">${k?'✓':'¡falta!'}</span></div>`).join('')}</div><div class="m"></div><div style="top:1385px;left:110px;right:110px;text-align:center;background:#7A1E2C;color:#FAF0DE;border-radius:34px;padding:34px 24px;font:400 62px/1.12 'Lilita One';box-shadow:0 12px 0 rgba(0,0,0,.2)">Escríbeme pa' quién es y cuánto quieres gastar<br>y te digo qué llevarle</div>${pie('#0B0806')}`],
 '2026-12-23-2-dulce-o-fresco':['',`h1{top:210px;left:70px;right:70px;text-align:center;font:900 100px/1.08 'Playfair Display';color:#FAF0DE;z-index:2}h1 i{color:#F3D6A0;font-weight:800}
 body{background:#0F1B3D}.l,.d{top:640px;height:545px;width:480px;border-radius:44px;padding:56px 24px;text-align:center}
 .l{left:45px;background:#E9B26B;color:#4A1420}.d{right:45px;background:#9FD8E8;color:#0F2A4A}
@@ -22,7 +22,7 @@ body{background:#0F1B3D}.l,.d{top:640px;height:545px;width:480px;border-radius:4
 <h1>¿Qué te vas a echar <i>mañana en la noche?</i></h1>
 <div class="l"><div class="t">Dulce</div><div class="q">pa' que te abracen</div><div class="n">Vainilla Freak<br>Choco Overdose<br>Yara</div></div>
 <div class="d"><div class="t">Fresco</div><div class="q">pa' bailar sin afán</div><div class="n">Hawas Ice<br>Acqua di Giò<br>Nautica Voyage</div></div>
-<div style="top:1215px;width:100%;text-align:center;font-size:34px;font-weight:500;color:#FAF0DE">Versiones inspiradas, desde $6.000</div>${pie('#FAF0DE')}`],
+<div style="top:1215px;width:100%;text-align:center;font-size:34px;font-weight:500;color:#FAF0DE">Versiones inspiradas, desde $6.000</div><div style="top:1270px;left:110px;right:110px;text-align:center;background:#F3D6A0;color:#4A1420;border-radius:34px;padding:34px 24px;font:400 62px/1.12 'Lilita One';box-shadow:0 12px 0 rgba(0,0,0,.2)">Escríbeme «dulce» o «fresco»<br>y te lo aparto</div>${pie('#FAF0DE')}`],
 '2026-12-24-1-hasta-las-7':['sorprendida',`body{background:#7A1E2C;color:#FAF0DE}
 h1{top:215px;left:60px;right:60px;text-align:center;font:400 136px/1 'Lilita One'}
 .b{top:1130px;left:90px;right:90px;text-align:center;background:#FFD23F;color:#7A1E2C;border-radius:36px;padding:34px 20px;font:400 84px/1.08 'Lilita One';transform:rotate(-2deg);box-shadow:0 14px 0 rgba(0,0,0,.25)}
