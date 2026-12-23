@@ -3,6 +3,12 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.17 · 2026-12-23
+- Los 4 ayudantes (guionista, revisor de video, estudio de referencia, analista) pasan a Sonnet 5.6 (claude-sonnet-5-6); probado con llamada corta
+
+## v1.15 · 2026-12-22
+- El super agente corre en Opus 5.6 (los 4 ayudantes y las tareas programadas siguen igual)
+
 ## v1.14 · 2026-12-22
 - Carrusel 23-dic '6, 25 o 45 mil' con estilo letrero de tienda; plan de Navidad ajustado (sin local, máx. 4 p. m.); arreglo pa' que Salmita no desaparezca en los carruseles
 

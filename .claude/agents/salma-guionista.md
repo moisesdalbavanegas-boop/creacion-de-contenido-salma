@@ -1,7 +1,7 @@
 ---
 name: salma-guionista
 description: Borrador de ganchos, guiones, textos de post, historias y carruseles de Salma Perfum (contenido de rutina). Úsalo cuando el super agente necesite un primer borrador barato; el super agente lo pule. NO para lanzamientos grandes ni para la idea de un video animado nuevo.
-model: sonnet
+model: claude-sonnet-5-6
 tools: Read, Grep, Glob, Bash, Write
 ---
 

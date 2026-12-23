@@ -11,10 +11,12 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 
 ## Tono y marca
 - **Por ahora NO usar fotos ni videos del local** (Moisés aún lo está adecuando, 22-dic). Usar diseños, Salmita, frascos/productos en fondo limpio, manos, o capturas tipo chat. Volver a lo real cuando él avise.
+- **"Ajá" y "mi vida" no a cada rato** (Moisés, 22-dic): casi nada, máximo uno por pieza y nunca en la voz de cada video. Tampoco la frase de Salmita "Ajá, ¿y pa' quién es el regalo?" en cada pieza. Revisar texto, voz y estados antes de mostrar. (22-dic)
 - **Nunca** "eche"; sí "ajá", "mi vida". (20-dic)
 - **El local abre de 8 a. m. a 6 p. m.: no programar nada a las 6 p. m. ni después; lo mejor, antes de las 4 p. m.** (22-dic, pedido de Moisés)
 - **Sin fotos del local** hasta que Moisés termine de adecuarlo: usar diseños con Salmita, frascos de cerca o manos sobre fondo liso. (22-dic)
 - **Carruseles con Playwright:** si se reusa la misma página con `setContent`, un `const` en el script falla en la 2.ª imagen (Salmita desaparece sin avisar). Poner el script en un bloque `{}`, y verificar que Salmita mide más de 0 px. (22-dic)
+- **Voz con emoción y humana (pedido de Moisés, 22-dic):** `eleven_v3` con etiquetas de emoción (`[excited]`, `[warm][smiling]`, `[playful]`, `[cheerful]`), estabilidad 0, frases como habla la gente ("¡Ajá!", "mi vida"), velocidad casi natural (atempo 1.04) y comprobar con speech-to-text que diga lo escrito. Pedir una voz a la vez: con varias a la vez da 429. (22-dic)
 - **Voz sin eco (pedido de Moisés, 22-dic):** una toma por escena, sin reverberación ni efectos de sala; limpiar con `highpass=90`, `afftdn` y `loudnorm`, y sonidos bajitos (45 %) pa' que no tapen la voz. La duración de cada escena sale de la voz, no al revés. (22-dic)
 - Regalo extra = **"ñapa"**, no "yapa" (no es costeño). (22-dic)
 - Hashtags solo propios y de tema (#PerfumeTok). Nunca el de la marca original (por ejemplo #baccaratrouge540). (20-dic)
@@ -40,6 +42,8 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 - **Formato "captura pequeña + diseño alrededor"** (le gusta): chat como screenshot dentro de un celular y afuera titular, marca y botón. Plantillas: `generar-chat-whatsapp.py` + `generar-marco-celular.py` en `contenido/historias/2026-12-20-al-22/`. (20-dic)
 - **Chat que parezca WhatsApp de verdad:** barra verde #008069, fondo #EFEAE2, burbujas blancas (entran) y #D9FDD3 (salen), chulitos azules, hora pequeña, emojis estilo iPhone (PNG de Apple de `raw.githubusercontent.com/iamcal/emoji-data/master/img-apple-160/<código>.png`; el Chrome del servidor pinta emojis de Android). (20-dic)
 - **Letra legible en el celular:** dentro de una captura, mínimo ~30 px en la imagen final de 1080×1920. Truco: sacar el chat a 900×1600 y meterlo en un celular de 670 px de ancho. (20-dic)
+- **Reglas de animación de Moisés (22-dic):** rebote al final de cada entrada, entradas escalonadas, parallax, micro movimiento, cámara que sigue lo importante, texto con máscara (no pop ni fade), máx. 2 líneas y texto por encima de y≈1180. Detalle: `conocimiento/reglas-animacion-moises.md`.
+- **Fotos de internet (22-dic):** solo Wikimedia (upload/commons/en.wikipedia) pasa la red y limita fuerte (429). Bajar de a una con pausa de 20-40 s, URL del original, y reintentar; tarda minutos. No hay foto libre de frascos de marca (ej. Aventus): pedirle a Moisés foto de SU frasco. Si el motor (Playwright) se cae con `IM is not defined`/`EV undefined`, es que se midió antes de cargar la página: esperar `waitForFunction(()=>window.EV)`. En un video de 1080×1920, todo lo importante (incl. fotos y tarjetas) arriba de y≈1180; los hijos de `#hero` miden desde y=600.
 
 ## Subir y programar
 - **Exportar comprimido** (`-crf 23`, quedan de 3-4 MB y se ven igual): el Drive no deja más de ~7,5 MB por envío. (19-dic)
