@@ -104,3 +104,17 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Mandó 2 videos de @josh.gtz.mkt sobre pedirle diseño a la IA por nombre de técnica. Guardado en `conocimiento/vocabulario-diseno.md`.
 - Voz: la voz clonada va en eleven_v3 con etiquetas de emoción y estabilidad 0,5. Evitar que la voz diga "Perfum": se transcribe como "perfume"; en el cierre se dice solo "Salma".
 - 23-dic: Moisés pasó los 4 ayudantes a Sonnet 5.6 (v1.17). Probado: responden con claude-sonnet-5-6. Ojo: PR 21 también usa v1.16; al unir, renumerar una.
+
+## 2026-12-23 (noche) · La voz sonó robótica (Moisés: "hazlo que se escuche más humano")
+- Causas probables, corregidas en la v3: frases cortas grabadas por separado (cada una arranca con el mismo tono), similitud 0,85 y refuerzo de voz encendidos en una voz clonada, limpiador de ruido `afftdn` sobre toda la mezcla, y texto con tono de anuncio.
+- Ahora: 4 frases largas de corrido, `similarity_boost` 0,6, `use_speaker_boost` apagado, estabilidad 0,3, sin `afftdn`, y la animación se cuadra a la voz (no al revés).
+- Ojo: los puntos suspensivos "..." y la etiqueta [pause] meten pausas de 2 s; usar solo comas.
+- Pendiente: la prueba final es el oído de Moisés; el tono se midió (variación de 3,7 a 5,1 semitonos por frase), no se escuchó.
+
+## 23-dic · Voz con similitud al máximo (v1.21)
+- Moisés pidió subir la similitud de Tasharen "lo más que se pueda". En ElevenLabs la similitud llega a 1.0 (`similarity_boost`), con `use_speaker_boost` encendido. Script: `plantillas/motion-kit/voz-similitud.py` (variante "1" = máxima, "2" = .6 sin boost).
+- Resultado medido contra las muestras reales: similitud 1.0 NO siempre acerca la voz; en varias frases subió el tono (f0) y empeoró la distancia. Lo que más acerca es la muestra buena + frases largas + estabilidad .5. Decidir por oído de Moisés.
+- Regla: antes de afinar una voz clonada de una persona real, confirmar que ella sabe y está de acuerdo en que su voz se use en los videos de Salma.
+
+## 23-dic · Herramientas de animación revisadas (v1.22)
+- Moisés dio Remotion, Blender, Google Flow y Flow Music como ayudas posibles (no para usarlas todas ya). Estado y notas de seguridad en `catalogo/repos-github.md`. Earshot encontrado; se prueba en el video "¿Por qué huele distinto en ti?".
