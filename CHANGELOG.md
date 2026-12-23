@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.20 · 2026-12-23
+- Voz más humana en la práctica de motions (4 frases largas de corrido, sin limpiador de ruido, animación cuadrada a la voz); herramientas armar-tiempos y voz-pista
+
 ## v1.18 · 2026-12-23
 - Voz Tasharen en la práctica de motions (cuadrada con la animación); vocabulario de diseño (10 técnicas de 2 videos de referencia); voz de los próximos videos: El Faraón
 
