@@ -52,3 +52,7 @@
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
 - Preguntar a Moisés: mensajes de WhatsApp y visitas que llegaron por redes.
+
+## Historias programadas en Meta Business Suite (24-dic, Metricool en límite)
+- 24-dic 9:00 "¿Te cogió la tarde?" · 24-dic 11:00 descanso 25-dic · 26-dic 9:00 "¡Ya volvimos!" · 27-dic 10:00 "Estrena el 31" — todas programadas.
+- Falta: 28-dic "te regalaron plata" y las del 29-31. No volver a subir las ya programadas.
