@@ -38,17 +38,17 @@
 - **Sin fotos ni videos del local por ahora** (lo está adecuando). Buscar otras opciones: diseños, Salmita, productos en fondo limpio, manos, chats.
 
 ## Pendientes
-- **Carrusel "6, 25 o 45 mil" (S2-02)**: aprobado y programado mié 23-dic 12 m. (IG 481017861, TikTok 481017876). Después: revisar cómo le fue.
-- Historias del 23-dic (`contenido/borradores/2026-12-23-historias-y-estado.md`): programadas hoy 3:10 p. m. (483076987) y 3:40 p. m. (483077018), IG (imágenes listas).
-- **"¿Te cogió la tarde? Hoy abrimos hasta las 7"**: aprobada por Moisés (23-dic) y PROGRAMADA jue 24-dic 9 a. m.: historia de Instagram (483074828) y foto en TikTok (483074858). `contenido/borradores/2026-12-24-hasta-las-7.md`. Después: revisar cómo le fue.
-- **Video Creed Aventus (v3, voz El Faraón)**: aprobado y programado sáb 26-dic 12 m., IG Reel + TikTok (481576929). Falta el punto 1 de las reglas de animación de Moisés.
-- **"¿A qué hueles tú?"** (voz Tasharen): programado dom 27-dic 12 m., IG Reel + TikTok (481798001).
+- **Carrusel "6, 25 o 45 mil" (S2-02)**: **NO salió** el 23-dic (Metricool: "límite de la cuenta"), ni en IG ni en TikTok. Si se reusa, cambiar "Mañana es Nochebuena" y la hora de cierre.
+- Historias del 23-dic: **NO salieron** (mismo límite). "Dulce o fresco" se rehízo para el 24-dic, 2 p. m.: `contenido/borradores/2026-12-24-historias-y-estado.md` (falta el sí de Moisés).
+- **"¿Te cogió la tarde? Hoy abrimos hasta las 7"**: aprobada. Historia de IG por Meta (24-dic 9 a. m.). La foto de TikTok sigue en Metricool (483074858) y puede fallar por el límite: revisar después de las 9.
+- **Video Creed Aventus (v3, voz El Faraón)**: aprobado; reel de IG programado en Meta sáb 26-dic 12 m. **Falta programarlo en TikTok** (TikTok Studio). Falta el punto 1 de las reglas de animación de Moisés.
+- **"¿A qué hueles tú?"** (voz Tasharen, dom 27-dic 12 m.): falta que Moisés agregue el video en Meta y también programarlo en TikTok; la copia de Metricool (481798001) puede fallar por el límite.
 - Historias de IG programadas: 24-dic 11 a. m. (descanso; dice 24-dic de 8 a. m. a 7 p. m.) · 26-dic 9 a. m. "¡Ya volvimos!" · 27-dic 10 a. m. "¿Qué aroma estrenas este 31?" · 28-dic 10 a. m. "¿Te regalaron plata?".
 - Plan del 29 al 31 (falta el sí de Moisés, horario del 30, 31 y 1-ene, y precio de la recarga): `/mnt/project-files/contenido/borradores/2026-12-23-plan-29-al-31.md`.
 - Video 540 **publicado** el lun 21-dic, 10 a. m. (IG + TikTok). TikTok a las ~20 h: 190 vistas, 4 comentarios y 9 compartidos (lo más compartido hasta ahora). Moisés: responder los comentarios.
 - Video "la ciencia de que el perfume dure": publicado mar 22-dic 10 a. m. (IG y TikTok).
 - **Kit Nochebuena (S2-01)**: publicado mar 22-dic 3 p. m. (IG y TikTok). Revisar cómo le fue.
-- **Kit Nochebuena ANIMADO v4 (28,7 s, voz Alex)**: programado mié 23-dic 10 a. m. **solo como historia de Instagram** (481051400), no como reel ni en TikTok. Plantilla: `plantillas/video-kit-nochebuena/`.
+- **Kit Nochebuena ANIMADO v4 (28,7 s, voz Alex)**: la historia de IG del 23-dic **NO salió** (límite de Metricool). Plantilla: `plantillas/video-kit-nochebuena/`.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
 - Preguntar a Moisés: mensajes de WhatsApp y visitas que llegaron por redes.

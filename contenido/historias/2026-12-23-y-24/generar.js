@@ -30,8 +30,12 @@ h1{top:215px;left:60px;right:60px;text-align:center;font:400 136px/1 'Lilita One
 `<h1>¿Te cogió<br>la tarde?</h1><svg viewBox="0 0 600 600" style="width:560px;left:150px;top:530px"><circle cx="300" cy="300" r="280" fill="#FAF0DE" stroke="#D9A35E" stroke-width="22"/>${marcas}<line x1="300" y1="300" x2="300" y2="110" stroke="#0B0806" stroke-width="16" stroke-linecap="round"/><line x1="300" y1="300" x2="300" y2="165" stroke="#C4283C" stroke-width="24" stroke-linecap="round" transform="rotate(210 300 300)"/><circle cx="300" cy="300" r="20" fill="#0B0806"/></svg><div class="m"></div>
 <div class="b">Hoy abrimos hasta<br>las 7 p. m.</div>
 <div style="top:1405px;left:80px;right:80px;text-align:center;font-size:46px;font-weight:600;line-height:1.35">Perfumes desde $6.000.<br>Ven y te lo llevas envuelto.</div>${pie('#F3D6A0')}`]};
+// 24-dic: la misma pregunta, para "esta noche" (la del 23 no alcanzó a salir)
+{const [e,c,h]=P['2026-12-23-2-dulce-o-fresco'];P['2026-12-24-2-dulce-o-fresco-esta-noche']=[e,c.replace('900 100px','900 104px').replace(/top:640px;height:545px/,'top:530px;height:545px'),
+h.replace('echar <i>mañana en la noche?','echar<br><i>esta noche?').replace('top:1215px','top:1125px').replace('font-size:34px','font-size:40px').replace('top:1270px','top:1250px').replace('Escríbeme «dulce» o «fresco»<br>y te lo aparto','Escríbeme cuál y te lo aparto.<br>Hoy abrimos hasta las 7 p. m.').replace('400 62px','400 56px')]}
+const solo=process.argv[2]; // opcional: nombre de una sola imagen
 (async()=>{const b=await chromium.launch();
-for(const [n,[e,css,html]] of Object.entries(P)){const p=await b.newPage({viewport:{width:1080,height:1920}});
+for(const [n,[e,css,html]] of Object.entries(P)){if(solo&&n!==solo)continue;const p=await b.newPage({viewport:{width:1080,height:1920}});
 await p.setContent(`<!doctype html><meta charset=utf-8>${FONT}<style>${base}${css}</style><body>${html}<script>{${JS};const m=document.querySelector('.m');if(m)m.innerHTML=salmita('${e}')}</script>`,{waitUntil:'networkidle'});
 await p.evaluate(()=>document.fonts.ready);
 console.log(n,await p.evaluate(()=>[document.fonts.check('20px "Lilita One"'),document.querySelector('.m')?.getBoundingClientRect().height]));
