@@ -55,4 +55,5 @@
 
 ## Historias programadas en Meta Business Suite (24-dic, Metricool en límite)
 - 24-dic 9:00 "¿Te cogió la tarde?" · 24-dic 11:00 descanso 25-dic · 26-dic 9:00 "¡Ya volvimos!" · 27-dic 10:00 "Estrena el 31" — todas programadas.
-- Falta: 28-dic "te regalaron plata" y las del 29-31. No volver a subir las ya programadas.
+- 28-dic 10:00 "te regalaron plata" también programada. Imágenes 29, 30 y 31 listas (contenido/historias/2026-12-29-al-31/), falta programarlas. Reels 26 y 27 (12 m.): Moisés los sube a mano en Meta.
+- Horario (Moisés, 24-dic): 30 y 31 abren 8 a. m.–7 p. m. (igual que el 24). Vuelven a abrir el **5 de enero**. Recarga: precio sin confirmar.
