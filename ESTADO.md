@@ -40,12 +40,12 @@
 ## Pendientes
 - **Carrusel "6, 25 o 45 mil" (S2-02)**: **NO salió** el 23-dic (Metricool: "límite de la cuenta"), ni en IG ni en TikTok. Si se reusa, cambiar "Mañana es Nochebuena" y la hora de cierre.
 - Historias del 23-dic: **NO salieron** (mismo límite). "Dulce o fresco" se rehízo para el 24-dic, 2 p. m.: `contenido/borradores/2026-12-24-historias-y-estado.md` (falta el sí de Moisés).
-- **25-dic (cerrado):** historia "¿A qué huele tu 25 de diciembre?" y estado de WhatsApp listos, falta el sí de Moisés: `contenido/borradores/2026-12-25-historias-y-estado.md` (ahí está también el texto de Aventus pa' TikTok).
+- **26-dic:** historia nueva "¿Te regalaron perfume o te tocaron medias?" (2 p. m.) y estados de WhatsApp listos, falta el sí de Moisés: `contenido/borradores/2026-12-26-historias-y-estado.md` (ahí está el texto de Aventus pa' TikTok). La del 25-dic ya venció, no reusar.
 - "¿Te cogió la tarde? Hoy abrimos hasta las 7": la foto de TikTok no salió por Metricool el 24-dic (límite); se le pasó a Moisés pa' subirla a mano, sin confirmar. Ya venció, no reusar.
 - **Video Creed Aventus (v3, voz El Faraón)**: aprobado; reel de IG programado en Meta sáb 26-dic 12 m. **En TikTok va a mano** (la copia de Metricool es borrador). Falta el punto 1 de las reglas de animación de Moisés.
 - **"¿A qué hueles tú?"** (voz Tasharen, dom 27-dic 12 m.): falta que Moisés agregue el video en Meta y también programarlo en TikTok; la copia de Metricool (481798001) puede fallar por el límite.
 - Historias de IG programadas: 24-dic 11 a. m. (descanso; dice 24-dic de 8 a. m. a 7 p. m.) · 26-dic 9 a. m. "¡Ya volvimos!" · 27-dic 10 a. m. "¿Qué aroma estrenas este 31?" · 28-dic 10 a. m. "¿Te regalaron plata?".
-- Plan del 29 al 31 (falta el sí de Moisés, horario del 30, 31 y 1-ene, y precio de la recarga): `/mnt/project-files/contenido/borradores/2026-12-23-plan-29-al-31.md`.
+- Plan del 29 al 31 (falta el sí de Moisés y el precio de la recarga; horario ya confirmado). El reel del mar 29 tiene guion pero el video no está hecho: `/mnt/project-files/contenido/borradores/2026-12-23-plan-29-al-31.md`.
 - Video 540 **publicado** el lun 21-dic, 10 a. m. (IG + TikTok). TikTok a las ~20 h: 190 vistas, 4 comentarios y 9 compartidos (lo más compartido hasta ahora). Moisés: responder los comentarios.
 - Video "la ciencia de que el perfume dure": publicado mar 22-dic 10 a. m. (IG y TikTok).
 - **Kit Nochebuena (S2-01)**: publicado mar 22-dic 3 p. m. (IG y TikTok). Revisar cómo le fue.

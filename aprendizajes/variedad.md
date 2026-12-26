@@ -41,3 +41,4 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 | 2026-12-23 | Práctica '¿A qué hueles?' con voz Tasharen | (igual que la práctica sin voz) | 24,4 s, voz cuadrada con la animación | sonidos bajan cuando habla la voz |
 | 2026-12-24 | Dulce o fresco pa' esta noche | azul noche + caramelo y celeste | dos tarjetas enfrentadas (la del 23, que no salió) | espacio vacío abajo pa'l sticker, hora de cierre |
 | 2026-12-25 | ¿A qué huele tu 25 de diciembre? | coral + amarillo sol + vino | dos globos de respuesta torcidos | sol de mañana, Salmita feliz, espacio pa' la encuesta |
+| 2026-12-26 | ¿Perfume o medias? | lila + morado, medias roja y verde | dos medias colgadas de una cuerda | humor pa' la encuesta, Salmita guiño |
