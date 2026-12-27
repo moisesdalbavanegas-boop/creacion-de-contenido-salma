@@ -42,3 +42,4 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 | 2026-12-24 | Dulce o fresco pa' esta noche | azul noche + caramelo y celeste | dos tarjetas enfrentadas (la del 23, que no salió) | espacio vacío abajo pa'l sticker, hora de cierre |
 | 2026-12-25 | ¿A qué huele tu 25 de diciembre? | coral + amarillo sol + vino | dos globos de respuesta torcidos | sol de mañana, Salmita feliz, espacio pa' la encuesta |
 | 2026-12-26 | ¿Perfume o medias? | lila + morado, medias roja y verde | dos medias colgadas de una cuerda | humor pa' la encuesta, Salmita guiño |
+| 2026-12-27 | ¿Uno pa' todo o uno pa' cada salida? | mango + café y verde azulado | dos repisas: un frasco solo contra cuatro | encuesta pa'l segundo perfume, Salmita pensativa |
