@@ -44,3 +44,4 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 | 2026-12-26 | ¿Perfume o medias? | lila + morado, medias roja y verde | dos medias colgadas de una cuerda | humor pa' la encuesta, Salmita guiño |
 | 2026-12-27 | ¿Uno pa' todo o uno pa' cada salida? | mango + café y verde azulado | dos repisas: un frasco solo contra cuatro | encuesta pa'l segundo perfume, Salmita pensativa |
 | 2026-12-28 | ¿Verdad o inocentada? (pregunta + respuesta) | turquesa + amarillo y azul petróleo; la respuesta invierte los colores | etiqueta de precio colgada, sello "¡VERDAD!" | Día de los Inocentes, dos historias en cadena |
+| 2026-12-29 | Video "3 errores con tu perfume" (borrador) | rojo tomate = error, menta = lo que sí, verde oscuro y crema | un aro dorado lleva la historia sin cortes, 29,3 s, voz El Faraón | resumen tachado al final y vuelve al principio; Salmita es la que echa el perfume |

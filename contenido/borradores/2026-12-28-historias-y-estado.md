@@ -48,7 +48,7 @@ Audio: el video ya trae voz. Si se le pone uno en tendencia (flechita ↗), baja
 
 ## Pa' mañana martes 29
 - Historia "Pa' estrenar aroma el 31": imagen lista (`2026-12-29-estrena-aroma.png`), sin confirmar que esté programada.
-- Reel "¿Haces estos 3 errores con tu perfume?" (S3-01): hay guion, **el video no está hecho**. Falta el sí de Moisés pa' hacerlo. El precio de la recarga sigue sin respuesta, así que el guion no la menciona.
+- Reel "¿Haces estos 3 errores con tu perfume?" (S3-01): video hecho como borrador, falta el sí de Moisés pa' subirlo (`contenido/borradores/2026-12-29-video-3-errores.md`). El precio de la recarga sigue sin respuesta, así que el guion no la menciona.
 - Aventus en TikTok: Metricool no lo muestra allá. Si no se ha subido, otro día, pa' que no compita con "¿A qué hueles tú?".
 
 ## Revisión
