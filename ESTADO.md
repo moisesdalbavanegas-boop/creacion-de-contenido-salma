@@ -57,3 +57,4 @@
 - 24-dic 9:00 "¿Te cogió la tarde?" · 24-dic 11:00 descanso 25-dic · 26-dic 9:00 "¡Ya volvimos!" · 27-dic 10:00 "Estrena el 31" — todas programadas.
 - 28-dic 10:00 "te regalaron plata" también programada. Imágenes 29, 30 y 31 listas (contenido/historias/2026-12-29-al-31/), falta programarlas. Reels 26 y 27 (12 m.): Moisés los sube a mano en Meta.
 - Horario (Moisés, 24-dic): 30 y 31 abren 8 a. m.–7 p. m. (igual que el 24). Vuelven a abrir el **5 de enero**. Recarga: precio sin confirmar.
+- 28-dic 16:00: reel "¿A qué hueles?" publicado en Instagram por Meta (el del 27 se había trabado). Aventus 26-dic programado en Meta. Faltan: historias 29, 30, 31 (imágenes listas) y reels en TikTok Studio.
