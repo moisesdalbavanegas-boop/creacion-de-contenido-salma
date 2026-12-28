@@ -43,3 +43,4 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 | 2026-12-25 | ¿A qué huele tu 25 de diciembre? | coral + amarillo sol + vino | dos globos de respuesta torcidos | sol de mañana, Salmita feliz, espacio pa' la encuesta |
 | 2026-12-26 | ¿Perfume o medias? | lila + morado, medias roja y verde | dos medias colgadas de una cuerda | humor pa' la encuesta, Salmita guiño |
 | 2026-12-27 | ¿Uno pa' todo o uno pa' cada salida? | mango + café y verde azulado | dos repisas: un frasco solo contra cuatro | encuesta pa'l segundo perfume, Salmita pensativa |
+| 2026-12-28 | ¿Verdad o inocentada? (pregunta + respuesta) | turquesa + amarillo y azul petróleo; la respuesta invierte los colores | etiqueta de precio colgada, sello "¡VERDAD!" | Día de los Inocentes, dos historias en cadena |

@@ -40,7 +40,8 @@
 ## Pendientes
 - **Carrusel "6, 25 o 45 mil" (S2-02)**: **NO salió** el 23-dic (Metricool: "límite de la cuenta"), ni en IG ni en TikTok. Si se reusa, cambiar "Mañana es Nochebuena" y la hora de cierre.
 - Historias del 23-dic: **NO salieron** (mismo límite). "Dulce o fresco" se rehízo para el 24-dic, 2 p. m.: `contenido/borradores/2026-12-24-historias-y-estado.md` (falta el sí de Moisés).
-- **27-dic:** historia nueva "¿Un perfume pa' todo o uno pa' cada salida?" (2 p. m.), estados de WhatsApp y texto del reel listos, falta el sí de Moisés: `contenido/borradores/2026-12-27-historias-y-estado.md`. La de "perfume o medias" (26-dic) ya venció.
+- **28-dic (Inocentes):** historias "¿Verdad o inocentada?" (2 p. m.) y su respuesta (3:30 p. m.), estados de WhatsApp y texto del reel listos, falta el sí de Moisés: `contenido/borradores/2026-12-28-historias-y-estado.md`. La de "uno pa' todo" (27-dic) no tiene fecha: se puede reusar.
+- **28-dic, 6:50 a. m. en Metricool:** Aventus en IG lleva 1.307 vistas y 44 likes, pero 51% se salta en 3 s (el de "4 secretos" va en 33%). "¿A qué hueles tú?" no aparece ni en IG ni en TikTok; Aventus tampoco en TikTok.
 - **Preguntar a Moisés si abre los domingos.** Mientras no se sepa, no poner horario en lo del domingo.
 - "¿Te cogió la tarde? Hoy abrimos hasta las 7": la foto de TikTok no salió por Metricool el 24-dic (límite); se le pasó a Moisés pa' subirla a mano, sin confirmar. Ya venció, no reusar.
 - **Video Creed Aventus (v3, voz El Faraón)**: aprobado; reel de IG programado en Meta sáb 26-dic 12 m. **En TikTok va a mano** (la copia de Metricool es borrador). Falta el punto 1 de las reglas de animación de Moisés. **Salió en IG el 26-dic 12 m.**; en TikTok no aparece (visto el 27-dic, 12:07 p. m.).
