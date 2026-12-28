@@ -58,3 +58,4 @@
 - 28-dic 10:00 "te regalaron plata" también programada. Imágenes 29, 30 y 31 listas (contenido/historias/2026-12-29-al-31/), falta programarlas. Reels 26 y 27 (12 m.): Moisés los sube a mano en Meta.
 - Horario (Moisés, 24-dic): 30 y 31 abren 8 a. m.–7 p. m. (igual que el 24). Vuelven a abrir el **5 de enero**. Recarga: precio sin confirmar.
 - 28-dic 16:00: reel "¿A qué hueles?" publicado en Instagram por Meta (el del 27 se había trabado). Aventus 26-dic programado en Meta. Faltan: historias 29, 30, 31 (imágenes listas) y reels en TikTok Studio.
+- 28-dic 16:45: historias 29 (10 a. m.), 30 (8 a. m.) y 31 (8 a. m.) programadas en Meta; ya se ven en el planificador. Instagram del 24 al 31 completo. Falta: reels de Aventus y "¿A qué hueles?" en TikTok (TikTok Studio, Moisés agrega el video).
