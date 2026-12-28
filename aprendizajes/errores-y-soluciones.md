@@ -25,7 +25,7 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 
 ## Voz (ElevenLabs)
 - Antes de decir "no se puede", revisa cómo se hizo antes (detalle, bitácora). Con Angela ya nos pasó. (19-dic)
-- **Voz oficial: Angela.** Solo otra si Moisés la pide. Opciones costeñas de la biblioteca: Alejo (Colombian Costeño), Carlos (de la costa). Para videos con energía: **Alejandro, locutor de radio** (id `sDSHR4NP2A6Ol4x03K76`; en la página buscar "Alejandro Energetic Colombian Radio" → Usar; etiqueta [enérgico]). Las voces gringas de fábrica (Jessica, Laura, Bella) no le gustaron. Otras voces usadas después (Federico, Alex): ver `CHANGELOG.md`. (19 y 20-dic)
+- **Voz de los videos: El Faraón** (22-dic). Solo otra si Moisés la pide; antes fue Angela. Opciones costeñas de la biblioteca: Alejo (Colombian Costeño), Carlos (de la costa). Para videos con energía: **Alejandro, locutor de radio** (id `sDSHR4NP2A6Ol4x03K76`; en la página buscar "Alejandro Energetic Colombian Radio" → Usar; etiqueta [enérgico]). Las voces gringas de fábrica (Jessica, Laura, Bella) no le gustaron. Otras voces usadas después (Federico, Alex): ver `CHANGELOG.md`. (19 y 20-dic)
 - **Cómo se genera:** en la PÁGINA de ElevenLabs (De texto a voz), en el Chrome de Moisés; se escribe el guion y salen 2 versiones. La API no deja generar Angela en el plan gratis, pero sí **traerla**: `GET /v1/history` y `GET /v1/history/<id>/audio`. A Moisés no le toca bajar ni mandar nada. Se monta con `herramientas/voz_elevenlabs.py --audio <mp3> --cortes ...` (los cortes salen del speech-to-text, que da el segundo de cada palabra). (19 y 20-dic)
 - Dile a Moisés en qué ventana o pestaña quedó ElevenLabs (es un grupo de pestañas aparte). (19-dic)
 - **Plan gratis = sin uso comercial:** recordarlo una vez por video (Starter a US$1 el primer mes, hasta el 29-dic). Los créditos se acaban: escribir el texto bien la primera vez; para borrar el texto viejo del editor usar JavaScript (Ctrl+A no lo borra todo). Tras el video 540 quedaban ~230 créditos. (19 y 20-dic)
@@ -44,11 +44,14 @@ Si Moisés dice "como la vez que…" o una regla no alcanza, busca en el detalle
 - **Letra legible en el celular:** dentro de una captura, mínimo ~30 px en la imagen final de 1080×1920. Truco: sacar el chat a 900×1600 y meterlo en un celular de 670 px de ancho. (20-dic)
 - **Reglas de animación de Moisés (22-dic):** rebote al final de cada entrada, entradas escalonadas, parallax, micro movimiento, cámara que sigue lo importante, texto con máscara (no pop ni fade), máx. 2 líneas y texto por encima de y≈1180. Detalle: `conocimiento/reglas-animacion-moises.md`.
 - **Fotos de internet (22-dic):** solo Wikimedia (upload/commons/en.wikipedia) pasa la red y limita fuerte (429). Bajar de a una con pausa de 20-40 s, URL del original, y reintentar; tarda minutos. No hay foto libre de frascos de marca (ej. Aventus): pedirle a Moisés foto de SU frasco. Si el motor (Playwright) se cae con `IM is not defined`/`EV undefined`, es que se midió antes de cargar la página: esperar `waitForFunction(()=>window.EV)`. En un video de 1080×1920, todo lo importante (incl. fotos y tarjetas) arriba de y≈1180; los hijos de `#hero` miden desde y=600.
+- **Tildes en títulos con máscara (28-dic):** el renglón necesita espacio arriba en píxeles (`padding:26px 0 4px;margin-top:-22px`); en `em` no sirve y la tilde de la mayúscula sale mocha. Y lo que entra a escena, que entre de lado: si cae desde arriba tapa el letrero y el título.
 
 ## Subir y programar
 - **Exportar comprimido** (`-crf 23`, quedan de 3-4 MB y se ven igual): el Drive no deja más de ~7,5 MB por envío. (19-dic)
 - **Metricool necesita un enlace público al mp4:** copiar el mp4 a `contenido/publicar/` con `git add -f`, subir y usar la URL raw de GitHub; Metricool lo copia a su servidor. (20-dic)
 - **El local abre de 8 a. m. a 6 p. m.** Nada se publica ni se programa después de las 4 p. m. (en una historia o un post tardío nadie llega a tiempo a un local cerrado). Regla de Moisés, 22-dic. Esto manda sobre cualquier "mejor hora" de las métricas.
+- **Etiqueta de IA:** todo video con voz de IA se publica con la etiqueta puesta, a mano o por Metricool (`isAiGenerated: true`). Sin ella Instagram puede dejar de recomendarlo. (28-dic)
+- **Antes de programar,** revisar que Metricool no esté en el límite (estado ERROR, "account limit") y después comprobar que sí salió. (28-dic)
 - **Antes de programar,** mirar `getBestTimeToPostByNetwork` del día (el lunes 21-dic IG y TikTok tenían el pico a las 10 a. m.; Moisés no quería el video en la noche). (20-dic)
 
 ## Código

@@ -2,6 +2,14 @@
 
 Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después de revisar resultados (habilidad `salma-aprender`). La copia corta va en la pestaña "Aprendizajes" del Sheet.
 
+## 2026-12-28 · Rutina semanal (21 al 27 de dic)
+
+- IG: 3 reels, 3.976 vistas ("4 secretos" 1.408, Aventus 1.307, 540 1.261). El carrusel de kit: alcance 37. TikTok: 401, 225 y 199.
+- Promesa útil retiene más que pregunta de historia (33% se va en 3 s contra 51 y 61%). Pista con 3 videos, seguir midiendo.
+- Los que dicen "mándaselo al que…" tienen 7 y 8 compartidos; Aventus, que cerró con pregunta, 1.
+- Metricool en el límite desde el 23-dic tumbó 7 publicaciones. Historias: Metricool no trae datos.
+- Nuevo: etiquetar como IA todo video con voz de IA (regla de Instagram del 2-dic). Detalle: `tendencias/2026-12-28.md`, `metricas/informe-2026-12-28.md`.
+
 ## 2026-12-22 · Los reels que enseñan explotaron
 
 - "4 secretos para que tu perfume dure" (IG 1.317 vistas, 65 likes, 16 guardados, 8 compartidos) y "¿Por qué el Baccarat 540?" (IG 1.241; TikTok 9 compartidos) = 20 veces más que fotos de kits (20-40).
