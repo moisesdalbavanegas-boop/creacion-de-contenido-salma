@@ -1,6 +1,6 @@
 # Cómo funcionan Instagram y TikTok (lo que sabemos a dic. 2026)
 
-Revisar cada mes con la habilidad `salma-tendencias`. Fecha de esta versión: 2026-12-19.
+Revisar cada mes con la habilidad `salma-tendencias`. Fecha de esta versión: 2026-12-28.
 
 ## Instagram
 
@@ -8,12 +8,13 @@ Revisar cada mes con la habilidad `salma-tendencias`. Fecha de esta versión: 20
 - **Lo más importante en Reels: que lo compartan por mensaje** ("envíos"), más que los likes. Pensar cada reel como "esto se lo mando a mi mamá / a mi novio".
 - Los usuarios ahora pueden ver y ajustar los temas de su algoritmo de Reels → contenido con tema claro (perfumes, regalos, Valledupar) se clasifica mejor.
 - El texto del post: solo se ven ~125 caracteres antes del "… más". Lo importante va ahí.
+- **Etiqueta de IA (desde el 2-dic-2026):** lo realista hecho con IA y sin etiqueta deja de recomendarse a quien no te sigue, y si se repite puede afectar todo el perfil. La etiqueta no baja el alcance. Incluye la voz de IA que suena real; los dibujos no. → **Todo video con voz de ElevenLabs se sube con la etiqueta puesta.** (Visto en dos blogs que citan a Instagram; anuncio original sin abrir.)
 - Los anuncios hechos con IA de Meta salen marcados como IA → otra razón para usar fotos reales.
 
 ## TikTok
 
 - Sin cambios grandes confirmados después de junio 2026.
-- Contenido realista hecho con IA debe llevar la etiqueta de IA (TikTok dice que no le baja el alcance, pero la gente puede filtrarlo). → Lo nuestro es real; Salmita es un dibujo, no se hace pasar por real.
+- Contenido realista hecho con IA debe llevar la etiqueta de IA (TikTok dice que no le baja el alcance, pero la gente puede filtrarlo). → Salmita es un dibujo y no la necesita, pero la voz de ElevenLabs suena real: el video se etiqueta.
 - **PerfumeTok** es una comunidad enorme: reseñas honestas, "huele a…", comparaciones, reacciones al oler, "perfumes que me hacen recibir piropos". Las reseñas sinceras venden más que la publicidad.
 - Los hombres jóvenes están gastando más en perfume, y TikTok acelera esa tendencia.
 
