@@ -9,7 +9,7 @@ Actualizar cada mes. Lo que dice "confirmar" hay que verificarlo en internet ant
 | 24 dic | Nochebuena | "Todavía llegas a tiempo", horario especial |
 | 31 dic | Año viejo | "Estrena aroma este 31", recargas |
 | 6 ene / festivo lun. 11 ene 2027 | Reyes Magos | Último regalo de temporada |
-| Enero–febrero | Regreso a clases y a trabajar | Perfumes de $6.000 para el día a día, recargas |
+| 25 ene 2027 (colegios oficiales de Valledupar) | Regreso a clases y a trabajar | Perfumes de $6.000 para el día a día, recargas |
 | 15 y 30 de cada mes | Quincena | Ofertas de quincena |
 | 14 feb | San Valentín (crece en Colombia) | Kit pareja |
 | 8 mar | Día de la Mujer | Regalo para ella |
