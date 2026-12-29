@@ -38,16 +38,26 @@
 - **Sin fotos ni videos del local por ahora** (lo está adecuando). Buscar otras opciones: diseños, Salmita, productos en fondo limpio, manos, chats.
 
 ## Pendientes
-- **Carrusel "6, 25 o 45 mil" (S2-02, mié 23-dic 12 m. (el kit animado sale a las 10 a. m.), IG + TikTok)**: APROBADO por Moisés y PROGRAMADO en Metricool (IG 481017861, TikTok 481017876). Después: revisar cómo le fue. `contenido/borradores/2026-12-23-regalo-6-25-45.md`. Si dice sí: programar en Metricool. El plan de la semana ya está ajustado (sin local, máx. 4 p. m.).
-- **Video animado Creed Aventus ADN (45 s, voz El Faraón, v2)**: Moisés rechazó el de 65 s (frasco dibujado, muy largo). El nuevo usa la FOTO REAL del Aventus (Fragrantica, `fimgs.net`, ya permitido en la red) y está listo para que lo vea: `/mnt/project-files/aventus/aventus-adn-v2.mp4`. Guion y datos verificados: `contenido/borradores/2026-12-22-video-aventus-adn.md`. Referencia: `referencias/2026-12-22-danfragancias-aventus.md`. Programa: `plantillas/video-aventus-adn/` (voz.py, render.js, sonidos.py). Falta el sí de Moisés (y opcional su foto del frasco inspirado). Falta pedirle el punto 1 de sus reglas de animación.
-- Historias en Metricool (IG): chat de WhatsApp hoy 22-dic **1 p. m.** (movida desde las 6 p. m.) · aviso "descansamos el 25, volvemos el 26" el **jue 24-dic 11 a. m.** (uuid 8225283054185104687; imagen en `contenido/publicar/`). Moisés dio el visto bueno del aviso y dejó la hora a mi criterio.
-- Plan de la semana de Navidad (borrador, falta el sí de Moisés): `contenido/borradores/2026-12-21-plan-semana.md`. Preguntar hasta qué hora abren el 24-dic.
+- **Carrusel "6, 25 o 45 mil" (S2-02)**: **NO salió** el 23-dic (Metricool: "límite de la cuenta"), ni en IG ni en TikTok. Si se reusa, cambiar "Mañana es Nochebuena" y la hora de cierre.
+- Historias del 23-dic: **NO salieron** (mismo límite). "Dulce o fresco" se rehízo para el 24-dic, 2 p. m.: `contenido/borradores/2026-12-24-historias-y-estado.md` (falta el sí de Moisés).
+- **28-dic (Inocentes):** historias "¿Verdad o inocentada?" (2 p. m.) y su respuesta (3:30 p. m.), estados de WhatsApp y texto del reel listos, falta el sí de Moisés: `contenido/borradores/2026-12-28-historias-y-estado.md`. La de "uno pa' todo" (27-dic) no tiene fecha: se puede reusar.
+- **28-dic, 6:50 a. m. en Metricool:** Aventus en IG lleva 1.307 vistas y 44 likes, pero 51% se salta en 3 s (el de "4 secretos" va en 33%). "¿A qué hueles tú?" no aparece ni en IG ni en TikTok; Aventus tampoco en TikTok.
+- **Preguntar a Moisés si abre los domingos.** Mientras no se sepa, no poner horario en lo del domingo.
+- "¿Te cogió la tarde? Hoy abrimos hasta las 7": la foto de TikTok no salió por Metricool el 24-dic (límite); se le pasó a Moisés pa' subirla a mano, sin confirmar. Ya venció, no reusar.
+- **Video Creed Aventus (v3, voz El Faraón)**: aprobado; reel de IG programado en Meta sáb 26-dic 12 m. **En TikTok va a mano** (la copia de Metricool es borrador). Falta el punto 1 de las reglas de animación de Moisés. **Salió en IG el 26-dic 12 m.**; en TikTok no aparece (visto el 27-dic, 12:07 p. m.).
+- **"¿A qué hueles tú?"** (voz Tasharen, dom 27-dic 12 m.): falta que Moisés agregue el video en Meta y también programarlo en TikTok; la copia de Metricool (481798001) puede fallar por el límite. **El 27-dic NO salió** por el límite, ni en IG ni en TikTok: se le avisó a Moisés pa' subirlo a mano.
+- Historias de IG programadas: 24-dic 11 a. m. (descanso; dice 24-dic de 8 a. m. a 7 p. m.) · 26-dic 9 a. m. "¡Ya volvimos!" · 27-dic 10 a. m. "¿Qué aroma estrenas este 31?" · 28-dic 10 a. m. "¿Te regalaron plata?".
+- **Reel del jue 31, 10 a. m. "¿Por qué huele distinto en ti?"**: mismo sí; a mano, sin confirmar: `contenido/borradores/2026-12-31-video-huele-distinto.md`.
+- Plan del 29 al 31 (falta el sí de Moisés y el precio de la recarga; horario ya confirmado). **Reel del mar 29 "3 errores con tu perfume": video HECHO (borrador, 29,3 s, El Faraón), Moisés dijo "Están bien" (28-dic, noche)**; lo sube él a mano, sin confirmar: `contenido/borradores/2026-12-29-video-3-errores.md` · `/mnt/project-files/contenido/videos/salma-3-errores-perfume_voz-faraon_v1.mp4`. Plan: `/mnt/project-files/contenido/borradores/2026-12-23-plan-29-al-31.md`.
 - Video 540 **publicado** el lun 21-dic, 10 a. m. (IG + TikTok). TikTok a las ~20 h: 190 vistas, 4 comentarios y 9 compartidos (lo más compartido hasta ahora). Moisés: responder los comentarios.
-- Video "la ciencia de que el perfume dure" (voz Alex, 62 s): **aprobado por Moisés** y programado en Metricool para el **martes 22-dic a las 10 a. m.** en IG Reel + TikTok (post 477915527, uuid -7483985633835399097). Después de publicado: revisar cómo le fue.
-- **Kit Nochebuena (S2-01)**: aprobado por Moisés y PROGRAMADO hoy mar 22-dic 3 p. m. en Metricool, carrusel de 4 imágenes sin fotos del local: Instagram post 480830636 y TikTok post 480830671 (ids nuevos tras corregir la imagen 3). Después: revisar cómo le fue.
-- **Kit Nochebuena ANIMADO con voz Alex con emoción, sin eco y sin "ajá" ni "mi vida"** (28,7 s, v4): programado mié 23-dic 10 a. m., IG Reel + TikTok (uuid 7367274505857287364). Archivo: `/mnt/project-files/contenido/videos/salma-kit-nochebuena-animado_voz-alex_v4-sin-aja.mp4`. Plantilla: `plantillas/video-kit-nochebuena/`.
-- Moisés pidió una historia: descanso el 25-dic y se retoma el 26 (la hace el otro hilo). Horario del local: **8 a. m. a 6 p. m.**: publicar todo antes de las 4 p. m.
-- Historias del 22-dic: `contenido/borradores/2026-12-22-historias-y-estado.md`. Para el 23 y 24 falta: costo y hora de corte del domicilio, y horario del 24.
+- Video "la ciencia de que el perfume dure": publicado mar 22-dic 10 a. m. (IG y TikTok).
+- **Kit Nochebuena (S2-01)**: publicado mar 22-dic 3 p. m. (IG y TikTok). Revisar cómo le fue.
+- **Kit Nochebuena ANIMADO v4 (28,7 s, voz Alex)**: la historia de IG del 23-dic **NO salió** (límite de Metricool). Plantilla: `plantillas/video-kit-nochebuena/`.
 - Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
 - Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
 - Preguntar a Moisés: mensajes de WhatsApp y visitas que llegaron por redes.
+
+## Historias programadas en Meta Business Suite (24-dic, Metricool en límite)
+- 24-dic 9:00 "¿Te cogió la tarde?" · 24-dic 11:00 descanso 25-dic · 26-dic 9:00 "¡Ya volvimos!" · 27-dic 10:00 "Estrena el 31" — todas programadas.
+- 28-dic 10:00 "te regalaron plata" también programada. Imágenes 29, 30 y 31 listas (contenido/historias/2026-12-29-al-31/), falta programarlas. Reels 26 y 27 (12 m.): Moisés los sube a mano en Meta.
+- Horario (Moisés, 24-dic): 30 y 31 abren 8 a. m.–7 p. m. (igual que el 24). Vuelven a abrir el **5 de enero**. Recarga: precio sin confirmar.
