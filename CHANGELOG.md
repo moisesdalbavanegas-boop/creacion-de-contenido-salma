@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.25 · 2026-12-29
+- Grabar guiones por la API con herramientas/voz_guion.py (bloques largos, tiempos por frase y palabra), arreglo del zumbido grave de la voz de Tasharen y su permiso para todos los videos (v1.20 a v1.24 están en otras ramas)
+
 ## v1.24 · 2026-12-28
 - Rutina semanal: etiqueta de IA en todo video con voz de IA, voz El Faraón como voz vigente (el agente todavía decía Angela), revisar el límite de Metricool antes de programar, regreso a clases de Valledupar y 3 repos nuevos (v1.20, v1.22 y v1.23 están en el PR 23)
 
