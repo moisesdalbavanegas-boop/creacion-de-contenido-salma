@@ -10,6 +10,8 @@ function salmita(expr='feliz', opts={}){
   const armChin=`<path d="M96 300 Q62 330 70 370" stroke="url(#gold)" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M304 310 Q330 330 262 318" stroke="url(#gold)" stroke-width="20" fill="none" stroke-linecap="round"/>`;
   const smile=`<path d="M168 296 Q200 330 232 296" stroke="${G1}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
   const bigSmile=`<path d="M164 290 Q200 345 236 290 Z" fill="${V}" stroke="${G1}" stroke-width="6" stroke-linejoin="round"/><path d="M180 312 Q200 326 220 312" fill="#C4566A"/>`;
+  if(expr==='guino') expr='guiño';
+  if(!['feliz','sorprendida','guiño','pensativa','celebrando','emocionada'].includes(expr)) throw new Error('Salmita no tiene la cara "'+expr+'"');
   switch(expr){
     case 'feliz': eyes=eyeL(158,250)+eyeL(242,250); mouth=smile; arms=armWave; break;
     case 'sorprendida': eyes=eyeL(158,248).replace('ry="23"','ry="27"')+eyeL(242,248).replace('ry="23"','ry="27"'); mouth=`<ellipse cx="200" cy="308" rx="15" ry="19" fill="${V}" stroke="${G1}" stroke-width="5"/>`; arms=armsUp; brows=`<path d="M138 208 Q158 196 176 206" stroke="${G1}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M224 206 Q242 196 262 208" stroke="${G1}" stroke-width="6" fill="none" stroke-linecap="round"/>`; break;

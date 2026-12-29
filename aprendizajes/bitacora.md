@@ -117,3 +117,8 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Una sola toma en 4 bloques largos: 52 s, 8 frases, transcripción revisada contra el guion. Audio y tiempos en `contenido/audios/2026-12-29-ya-no-hueles/`.
 - Se encontró y se bajó un zumbido grave de la voz clonada (viene de las muestras). Si algún día se vuelve a clonar, grabar en un cuarto callado, sin ventilador ni aire.
 - Falta el oído de Moisés: se midió, no se escuchó. El guion todavía no está aprobado.
+
+## 2026-12-29 · Rutina diaria (martes)
+- El reel "3 errores" y la historia "Pa' estrenar aroma el 31" ya estaban programados en Meta pa' las 10 a. m.; se preparó una historia con encuesta sobre los agüeros del 31 (2 p. m.) y los estados de WhatsApp.
+- Salmita volvió a salir sin cara por el nombre mal escrito: arreglado en el dibujo mismo, pa' que no pase otra vez.
+- Esta rama junta los PR 24 al 31 (menos el 23), pa' que Moisés una uno solo.

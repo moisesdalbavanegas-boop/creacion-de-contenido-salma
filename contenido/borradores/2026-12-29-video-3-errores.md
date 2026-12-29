@@ -1,6 +1,6 @@
 # Reel "¿Haces estos 3 errores con tu perfume?" (S3-01) · propuesto mar 29-dic, 10 a. m.
 
-Estado: Moisés contestó "Están bien" el 28-dic en la noche (se entendió como el sí). No está programado: **se sube a mano** (Metricool en el límite). Al subirlo, activar la etiqueta de contenido hecho con IA (la voz es de IA).
+Estado: **programado en Instagram** (Meta Business Suite) pa' hoy mar 29-dic, 10 a. m., según lo comprobó el hilo semanal el 28-dic en la noche. **Falta TikTok, a mano.** Mirar que tenga la etiqueta de contenido hecho con IA (la voz es de IA).
 Video: `/mnt/project-files/contenido/videos/salma-3-errores-perfume_voz-faraon_v1.mp4` (29,3 s, 1080x1920, 60 cuadros por segundo, voz El Faraón, sin música, sonidos suaves).
 
 ## Texto (IG y TikTok)

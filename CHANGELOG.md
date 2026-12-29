@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.27 · 2026-12-29
+- Salmita ya no puede salir sin cara: el dibujo avisa si el nombre de la cara está mal escrito; la habilidad de historias saca una imagen pa' Instagram (con espacio de encuesta) y otra pa' WhatsApp (v1.26 está apartada pa'l video "¿Por qué ya no hueles tu perfume?")
+
 ## v1.25 · 2026-12-29
 - Grabar guiones por la API con herramientas/voz_guion.py (bloques largos, tiempos por frase y palabra), arreglo del zumbido grave de la voz de Tasharen y su permiso para todos los videos (v1.20 a v1.24 están en otras ramas)
 
