@@ -104,3 +104,8 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Mandó 2 videos de @josh.gtz.mkt sobre pedirle diseño a la IA por nombre de técnica. Guardado en `conocimiento/vocabulario-diseno.md`.
 - Voz: la voz clonada va en eleven_v3 con etiquetas de emoción y estabilidad 0,5. Evitar que la voz diga "Perfum": se transcribe como "perfume"; en el cierre se dice solo "Salma".
 - 23-dic: Moisés pasó los 4 ayudantes a Sonnet 5.6 (v1.17). Probado: responden con claude-sonnet-5-6. Ojo: PR 21 también usa v1.16; al unir, renumerar una.
+
+## 2026-12-28 · Voz de Tasharen para "¿Por qué ya no hueles tu perfume?"
+- Una sola toma en 4 bloques largos: 52 s, 8 frases, transcripción revisada contra el guion. Audio y tiempos en `contenido/audios/2026-12-29-ya-no-hueles/`.
+- Se encontró y se bajó un zumbido grave de la voz clonada (viene de las muestras). Si algún día se vuelve a clonar, grabar en un cuarto callado, sin ventilador ni aire.
+- Falta el oído de Moisés: se midió, no se escuchó. El guion todavía no está aprobado.

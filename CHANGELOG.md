@@ -3,6 +3,9 @@
 Cada mejora es una versión. Para volver a una anterior: `bash scripts/version.sh volver v1.0`
 (o dile al agente "vuelve a la versión v1.0"). Lo nuevo va arriba.
 
+## v1.25 · 2026-12-29
+- Grabar guiones por la API con herramientas/voz_guion.py (bloques largos, tiempos por frase y palabra), arreglo del zumbido grave de la voz de Tasharen y su permiso para todos los videos (v1.20 a v1.24 están en otras ramas)
+
 ## v1.19 · 2026-12-23
 - Lección de métricas del 22-dic: reels que enseñan o dan curiosidad ganan 20 a 1 contra fotos de kits; Instagram volvió a Metricool
 
