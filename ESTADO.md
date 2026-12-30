@@ -39,14 +39,14 @@
 - **30 y 31-dic: 8 a. m. a 7 p. m. · del 1 al 4 de enero cerrado (no invitar a ir) · vuelve el martes 5 de enero.**
 - **Todo video con voz de IA se sube con la etiqueta de IA** (Instagram, desde el 2-dic).
 
-## Pendientes (29-dic, 7 a. m.)
+## Pendientes (30-dic, 7 a. m.)
 - **Metricool en el límite desde el 23-dic.** Instagram se programa en **Meta Business Suite** desde el Chrome de Moisés (él agrega el archivo). El 1 de enero probar Metricool con una sola publicación.
-- **Ya programado en Meta, Instagram:** hoy mar 29, 10 a. m., reel "3 errores" + historia "Pa' estrenar aroma el 31" · mié 30, 8 a. m., historia de horario · jue 31, 8 a. m., historia "Último día". **No repetirlas.**
+- **Ya programado en Meta, Instagram:** mié 30, 8 a. m., historia de horario · jue 31, 8 a. m., historia "Último día". **No repetirlas.**
 - **Jue 31, 10 a. m., reel "¿Por qué huele distinto en ti?":** la versión buena es la del audio de Moisés (68 s): `/mnt/project-files/contenido/publicar-a-mano/2026-12-31-reel-huele-distinto-tu-audio.mp4`. En Meta falta que él agregue el video y se programe. Su código está en el PR 23.
-- **TikTok, a mano:** "3 errores" (hoy), Aventus, "¿A qué hueles?" y "huele distinto". Uno por día, pa' que no compitan.
-- **Hoy, 2 p. m.:** historia "¿Cuál es tu agüero pa' el 31?", falta el sí: `contenido/borradores/2026-12-29-historias-y-estado.md`.
+- **TikTok, a mano:** hoy 30, 12 m., Aventus (texto en `2026-12-30-historias-y-estado.md`); después "3 errores", "¿A qué hueles?" y "huele distinto". Uno por día. Metricool no muestra nada en TikTok desde el 24-dic.
+- **Hoy, 2 p. m.:** historia "¿Quién te da el primer abrazo a las 12?", falta el sí: `contenido/borradores/2026-12-30-historias-y-estado.md`.
 - **"¿Por qué ya no hueles tu perfume?"** (voz Tasharen): lo arma el hilo de la Mac.
 - Plan hasta el 11-ene (falta el sí a lo de enero): `contenido/borradores/2026-12-28-plan-semana.md`.
-- "¿A qué hueles?" salió en Instagram el 28-dic, 4 p. m. Revisar cómo le fue.
+- Instagram al 30-dic, 7 a. m.: "¿A qué hueles?" 248 vistas y 73% se va en 3 s (flojo) · "3 errores" 119 en 21 h, 59% (recién subido, volver a mirar).
 - **PR 23** (v1.20 a v1.23) choca con esta rama en CHANGELOG, ESTADO, VERSION, `render.js` y `versiones/v1.21.tar.gz`; va aparte.
 - **Preguntar a Moisés:** qué dos perfumes mezcla · si abre los domingos y el lunes 11 de enero · si responde WhatsApp del 1 al 4 · precio de la recarga · cuántos mensajes o visitas llegaron por redes.

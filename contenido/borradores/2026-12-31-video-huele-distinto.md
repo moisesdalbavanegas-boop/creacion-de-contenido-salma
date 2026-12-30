@@ -1,7 +1,7 @@
 # Reel "¿Por qué tu perfume huele distinto en ti?" · jue 31-dic, 10 a. m.
 
 Moisés contestó "Están bien" el 28-dic en la noche (se entendió como el sí a este y al de "3 errores"). Se sube **a mano**, no está programado.
-Video: `/mnt/project-files/contenido/publicar-a-mano/2026-12-31-reel-huele-distinto.mp4` (v2, 69 s, voz El Faraón). Guion y fuentes: PR 23.
+Video: `/mnt/project-files/contenido/publicar-a-mano/2026-12-31-reel-huele-distinto-tu-audio.mp4` (68 s, con el audio de Moisés). La v2 con voz El Faraón ya no va. Guion y fuentes: PR 23.
 
 ## Texto (IG y TikTok)
 Título en TikTok: ¿Por qué tu perfume huele distinto en ti?

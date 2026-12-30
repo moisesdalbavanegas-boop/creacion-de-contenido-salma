@@ -122,3 +122,8 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - El reel "3 errores" y la historia "Pa' estrenar aroma el 31" ya estaban programados en Meta pa' las 10 a. m.; se preparó una historia con encuesta sobre los agüeros del 31 (2 p. m.) y los estados de WhatsApp.
 - Salmita volvió a salir sin cara por el nombre mal escrito: arreglado en el dibujo mismo, pa' que no pase otra vez.
 - Esta rama junta los PR 24 al 31 (menos el 23), pa' que Moisés una uno solo.
+
+## 2026-12-30 · Rutina diaria (miércoles)
+- No tocaba pieza grande. Se preparó la historia con encuesta "¿Quién te da el primer abrazo a las 12?" (2 p. m.), los estados de WhatsApp y el texto del Aventus pa' TikTok con primera frase más corta (86 contra 70).
+- Instagram: "¿A qué hueles?" 248 vistas y 73% se va en 3 segundos. Igual que la semana pasada: la pregunta que no promete nada útil pierde gente al arrancar. "3 errores" lleva 119 en 21 horas; volver a mirarlo.
+- El borrador del reel del 31 apuntaba al video viejo (voz El Faraón); ahora apunta al del audio de Moisés.
