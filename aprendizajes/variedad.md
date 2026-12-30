@@ -30,6 +30,8 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 | 2026-12-22 | ¿Quién de tu combo…? | colores de WhatsApp (verde, crema) | chat real entre 2 amigas | captura pequeña del chat dentro de un celular inclinado, sobre diseño negro con verde WhatsApp y dorado, emojis iPhone, Salmita guiño, "Mándaselo" |
 | 2026-12-20 | ¿Dónde ponerse el perfume? (3D) | negro + vino + oro metálico; escena clara crema para la crema | maniquí 3D dorado con puntos que se prenden, contador ×1…×6 | subtítulos con píldora dorada (el 540 usaba caja roja), Salmita atomiza, etiquetas que siguen al cuerpo |
 | 2026-12-22 | Historias del día | fotos y videos reales | caja de preguntas, encuesta de aromas, manos envolviendo | sin diseño, texto grande encima (ayer: quiz y deslizador) |
+| 2026-12-23 | Lista de regalos / Dulce o fresco | menta + vino / azul noche + caramelo y celeste | hoja de cuaderno con chulitos / dos tarjetas enfrentadas | espacio vacío abajo pa'l sticker, Salmita guiño |
+| 2026-12-24 | Hoy abrimos hasta las 7 | vino + amarillo | reloj grande marcando las 7 | letrero torcido, Salmita sorprendida |
 | 2026-12-22 | Kit Nochebuena (carrusel) | verde pino + crema + vino | 4 etiquetas de regalo colgadas | papel de regalo a rayas, Salmita emocionada y guiño, sin fotos |
 | 2026-12-23 | 6, 25 o 45 mil (carrusel) | un color por imagen: vino, amarillo, rosado, menta, crema | letrero de tienda con estrella de precio | letra gorda Lilita One, frascos dibujados con moño, Salmita sorprendida y guiño |
 | 2026-12-23 | Kit Nochebuena animado | verde pino + crema + vino | etiqueta que cuelga, precio que cuenta, caja con lazo, 16 s | `plantillas/video-kit-nochebuena`, solo sonidos sutiles |
@@ -37,3 +39,11 @@ se suman acentos navideños o de temporada, y se alternan fondos claros y oscuro
 
 | 2026-12-23 | Práctica '¿A qué hueles?' (sin publicar) | negro, rosado, azul claro, champaña, arena y vino | una gota lleva la historia sin cortes, 20,4 s | carrusel de frascos reales, barrio en maqueta 3D, local que se arma como caja, letras que forman SALMA |
 | 2026-12-23 | Práctica '¿A qué hueles?' con voz Tasharen | (igual que la práctica sin voz) | 24,4 s, voz cuadrada con la animación | sonidos bajan cuando habla la voz |
+| 2026-12-24 | Dulce o fresco pa' esta noche | azul noche + caramelo y celeste | dos tarjetas enfrentadas (la del 23, que no salió) | espacio vacío abajo pa'l sticker, hora de cierre |
+| 2026-12-25 | ¿A qué huele tu 25 de diciembre? | coral + amarillo sol + vino | dos globos de respuesta torcidos | sol de mañana, Salmita feliz, espacio pa' la encuesta |
+| 2026-12-26 | ¿Perfume o medias? | lila + morado, medias roja y verde | dos medias colgadas de una cuerda | humor pa' la encuesta, Salmita guiño |
+| 2026-12-27 | ¿Uno pa' todo o uno pa' cada salida? | mango + café y verde azulado | dos repisas: un frasco solo contra cuatro | encuesta pa'l segundo perfume, Salmita pensativa |
+| 2026-12-28 | ¿Verdad o inocentada? (pregunta + respuesta) | turquesa + amarillo y azul petróleo; la respuesta invierte los colores | etiqueta de precio colgada, sello "¡VERDAD!" | Día de los Inocentes, dos historias en cadena |
+| 2026-12-29 | Video "3 errores con tu perfume" (borrador) | rojo tomate = error, menta = lo que sí, verde oscuro y crema | un aro dorado lleva la historia sin cortes, 29,3 s, voz El Faraón | resumen tachado al final y vuelve al principio; Salmita es la que echa el perfume |
+| 2026-12-29 | ¿Cuál es tu agüero pa' el 31? | fucsia + amarillo y crema | 4 tarjetas dibujadas (uvas, maleta, lentejas, calzón amarillo) | encuesta de costumbres del 31; versión aparte pa'l estado de WhatsApp |
+| 2026-12-30 | ¿Quién te da el primer abrazo a las 12? | azul rey + naranja, coral y crema | dos personas dibujadas abrazándose, con pólvora de colores | encuesta de cariño pa'l 31; versión aparte pa'l estado de WhatsApp |

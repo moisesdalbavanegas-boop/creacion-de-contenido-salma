@@ -2,6 +2,14 @@
 
 Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después de revisar resultados (habilidad `salma-aprender`). La copia corta va en la pestaña "Aprendizajes" del Sheet.
 
+## 2026-12-28 · Rutina semanal (21 al 27 de dic)
+
+- IG: 3 reels, 3.976 vistas ("4 secretos" 1.408, Aventus 1.307, 540 1.261). El carrusel de kit: alcance 37. TikTok: 401, 225 y 199.
+- Promesa útil retiene más que pregunta de historia (33% se va en 3 s contra 51 y 61%). Pista con 3 videos, seguir midiendo.
+- Los que dicen "mándaselo al que…" tienen 7 y 8 compartidos; Aventus, que cerró con pregunta, 1.
+- Metricool en el límite desde el 23-dic tumbó 7 publicaciones. Historias: Metricool no trae datos.
+- Nuevo: etiquetar como IA todo video con voz de IA (regla de Instagram del 2-dic). Detalle: `tendencias/2026-12-28.md`, `metricas/informe-2026-12-28.md`.
+
 ## 2026-12-22 · Los reels que enseñan explotaron
 
 - "4 secretos para que tu perfume dure" (IG 1.317 vistas, 65 likes, 16 guardados, 8 compartidos) y "¿Por qué el Baccarat 540?" (IG 1.241; TikTok 9 compartidos) = 20 veces más que fotos de kits (20-40).
@@ -104,3 +112,18 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - Mandó 2 videos de @josh.gtz.mkt sobre pedirle diseño a la IA por nombre de técnica. Guardado en `conocimiento/vocabulario-diseno.md`.
 - Voz: la voz clonada va en eleven_v3 con etiquetas de emoción y estabilidad 0,5. Evitar que la voz diga "Perfum": se transcribe como "perfume"; en el cierre se dice solo "Salma".
 - 23-dic: Moisés pasó los 4 ayudantes a Sonnet 5.6 (v1.17). Probado: responden con claude-sonnet-5-6. Ojo: PR 21 también usa v1.16; al unir, renumerar una.
+
+## 2026-12-28 · Voz de Tasharen para "¿Por qué ya no hueles tu perfume?"
+- Una sola toma en 4 bloques largos: 52 s, 8 frases, transcripción revisada contra el guion. Audio y tiempos en `contenido/audios/2026-12-29-ya-no-hueles/`.
+- Se encontró y se bajó un zumbido grave de la voz clonada (viene de las muestras). Si algún día se vuelve a clonar, grabar en un cuarto callado, sin ventilador ni aire.
+- Falta el oído de Moisés: se midió, no se escuchó. El guion todavía no está aprobado.
+
+## 2026-12-29 · Rutina diaria (martes)
+- El reel "3 errores" y la historia "Pa' estrenar aroma el 31" ya estaban programados en Meta pa' las 10 a. m.; se preparó una historia con encuesta sobre los agüeros del 31 (2 p. m.) y los estados de WhatsApp.
+- Salmita volvió a salir sin cara por el nombre mal escrito: arreglado en el dibujo mismo, pa' que no pase otra vez.
+- Esta rama junta los PR 24 al 31 (menos el 23), pa' que Moisés una uno solo.
+
+## 2026-12-30 · Rutina diaria (miércoles)
+- No tocaba pieza grande. Se preparó la historia con encuesta "¿Quién te da el primer abrazo a las 12?" (2 p. m.), los estados de WhatsApp y el texto del Aventus pa' TikTok con primera frase más corta (86 contra 70).
+- Instagram: "¿A qué hueles?" 248 vistas y 73% se va en 3 segundos. Igual que la semana pasada: la pregunta que no promete nada útil pierde gente al arrancar. "3 errores" lleva 119 en 21 horas; volver a mirarlo.
+- El borrador del reel del 31 apuntaba al video viejo (voz El Faraón); ahora apunta al del audio de Moisés.

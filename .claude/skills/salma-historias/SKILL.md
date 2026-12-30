@@ -20,3 +20,6 @@ Las historias no gastan del límite de Metricool y son las que más conversacion
 - Quien conteste la encuesta o la pregunta → responderle por mensaje (ahí empieza la venta).
 - Salmita puede ser la que pregunta (plantilla `mascota/svg/historia.html`).
 - El mismo contenido sirve para el estado de WhatsApp.
+- **Mientras el local esté en arreglos no van fotos del local** (Moisés, 22-dic): diseños con Salmita, frascos o manos. Lo de "foto real del local" de arriba vuelve cuando él avise.
+- Caras de Salmita: feliz, sorprendida, guiño, pensativa, celebrando, emocionada. Si se escribe otra, `salmita.js` ahora avisa con un error (antes salía sin cara).
+- Si la historia lleva encuesta, sacar dos imágenes: la de Instagram con el espacio vacío y la de WhatsApp sin él. Ejemplo: `contenido/historias/2026-12-29/generar.js`.
