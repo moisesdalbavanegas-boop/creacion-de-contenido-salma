@@ -13,7 +13,7 @@ Título en TikTok: ¿Por qué tu perfume huele distinto en ti?
 2. Tus bacterias: tu olor natural se mezcla con el perfume
 3. Tu nariz: tenemos unos 400 genes para oler y cada quien tiene su versión
 
-El truco: pruébalo en tu piel y espera 1 hora antes de decidir. Mándaselo al que dice que su perfume no le huele igual 😅
+El truco: pruébalo en tu piel y déjalo 1 hora antes de decidir. Mándaselo al que dice que su perfume no le huele igual 😅
 
 📍 Galería Popular de Valledupar, locales G135 y G136. Hoy 31 abrimos hasta las 7 p. m. y volvemos el 5 de enero
 📲 WhatsApp 315 835 5822

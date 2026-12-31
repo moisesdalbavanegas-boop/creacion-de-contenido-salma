@@ -39,14 +39,14 @@
 - **30 y 31-dic: 8 a. m. a 7 p. m. · del 1 al 4 de enero cerrado (no invitar a ir) · vuelve el martes 5 de enero.**
 - **Todo video con voz de IA se sube con la etiqueta de IA** (Instagram, desde el 2-dic).
 
-## Pendientes (30-dic, 7 a. m.)
-- **Metricool en el límite desde el 23-dic.** Instagram se programa en **Meta Business Suite** desde el Chrome de Moisés (él agrega el archivo). El 1 de enero probar Metricool con una sola publicación.
-- **Ya programado en Meta, Instagram:** mié 30, 8 a. m., historia de horario · jue 31, 8 a. m., historia "Último día". **No repetirlas.**
-- **Jue 31, 10 a. m., reel "¿Por qué huele distinto en ti?":** la versión buena es la del audio de Moisés (68 s): `/mnt/project-files/contenido/publicar-a-mano/2026-12-31-reel-huele-distinto-tu-audio.mp4`. En Meta falta que él agregue el video y se programe. Su código está en el PR 23.
-- **TikTok, a mano:** hoy 30, 12 m., Aventus (texto en `2026-12-30-historias-y-estado.md`); después "3 errores", "¿A qué hueles?" y "huele distinto". Uno por día. Metricool no muestra nada en TikTok desde el 24-dic.
-- **Hoy, 2 p. m.:** historia "¿Quién te da el primer abrazo a las 12?", falta el sí: `contenido/borradores/2026-12-30-historias-y-estado.md`.
-- **"¿Por qué ya no hueles tu perfume?"** (voz Tasharen): lo arma el hilo de la Mac.
-- Plan hasta el 11-ene (falta el sí a lo de enero): `contenido/borradores/2026-12-28-plan-semana.md`.
-- Instagram al 30-dic, 7 a. m.: "¿A qué hueles?" 248 vistas y 73% se va en 3 s (flojo) · "3 errores" 119 en 21 h, 59% (recién subido, volver a mirar).
+## Pendientes (31-dic, 7 a. m.)
+- **Metricool en el límite desde el 23-dic.** Instagram se programa en **Meta Business Suite** desde el Chrome de Moisés (él agrega el archivo). **El 1 de enero probar Metricool con una sola publicación.**
+- **Hoy 31, 8 a. m.:** historia "Último día", programada en Meta. **No repetirla.**
+- **Hoy 31, 10 a. m., reel "¿Por qué huele distinto en ti?"** (IG y TikTok): `/mnt/project-files/contenido/publicar-a-mano/2026-12-31-reel-huele-distinto-tu-audio.mp4`. Sin confirmar que Moisés lo agregó en Meta. Si sale otro día, quitar del texto "Hoy 31". Su código está en el PR 23.
+- **Hoy, 2 p. m.:** historia "¿Qué te falta pa' esta noche?", falta el sí: `contenido/borradores/2026-12-31-historias-y-estado.md`.
+- **TikTok atrasado, a mano, uno por día:** Aventus (texto en `2026-12-30-historias-y-estado.md`), "3 errores" y "¿A qué hueles?". Metricool no muestra nada en TikTok desde el 24-dic.
+- **"¿Por qué ya no hueles tu perfume?"** (52 s, voz Tasharen): video listo desde el 29-dic, **falta el sí de Moisés** al guion y la voz. `/mnt/project-files/2026-12-29-ya-no-hueles-tu-perfume_voz-tasharen_v1.mp4`. Lo guarda en el repo el hilo de la Mac (v1.28).
+- Plan hasta el 11-ene (falta el sí a lo de enero): `contenido/borradores/2026-12-28-plan-semana.md`. El reel del sáb 2 ("3 trucos pa'l calor") solo tiene guion; el de "ya no hueles" puede cubrir ese día.
+- Instagram al 31-dic, 7 a. m.: Aventus 1.323 · "¿A qué hueles?" 264 y 73% se va en 3 s · "3 errores" 173 en casi 2 días y 63%.
 - **PR 23** (v1.20 a v1.23) choca con esta rama en CHANGELOG, ESTADO, VERSION, `render.js` y `versiones/v1.21.tar.gz`; va aparte.
 - **Preguntar a Moisés:** qué dos perfumes mezcla · si abre los domingos y el lunes 11 de enero · si responde WhatsApp del 1 al 4 · precio de la recarga · cuántos mensajes o visitas llegaron por redes.
