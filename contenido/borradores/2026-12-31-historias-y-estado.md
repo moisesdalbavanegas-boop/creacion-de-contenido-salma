@@ -38,11 +38,13 @@ En TikTok hoy va este y no los atrasados, porque su texto dice "Hoy 31". Si se s
 
 "3 errores" va flojo aunque su gancho sacó 96 en el revisor: la nota del gancho ayuda, pero no asegura vistas. TikTok: Metricool no muestra nada desde el 24-dic.
 
-## Pa' mañana viernes 1
-Descanso, no se invita al local. Si Moisés quiere saludar, estado de WhatsApp solo con texto:
-> ¡Feliz año! Gracias por escogernos en el 2026. Hoy descansamos y volvemos el martes 5 de enero.
+## Historia "Feliz año, volvemos el martes 5 de enero" (pedida por Moisés el 31-dic)
+- Imagen (sirve pa' Instagram y pa' el estado): `contenido/historias/2026-12-31/2026-12-31-feliz-ano-volvemos-5.png`. Sin encuesta, sin invitar al local.
+- Cuándo: la noche del 31 después de cerrar (7 p. m.) o el viernes 1 en la mañana. Si Moisés prefiere programarla en Meta, el 1 a las 9 a. m.
+- Texto del estado de WhatsApp:
+> ¡Feliz año nuevo! 🎆 Gracias por escogernos este 2026. Descansamos del 1 al 4 de enero y volvemos el martes 5. Escríbenos y te respondemos al regresar. WhatsApp 315 835 5822.
 
-Mañana también se prueba Metricool con una sola publicación, porque el cupo debería arrancar de nuevo.
+Mañana viernes 1 también se prueba Metricool con una sola publicación, porque el cupo debería arrancar de nuevo.
 
 ## Revisión
 Gancho de la historia: 86 (fuerte). Texto del reel revisado. Imágenes miradas. Los estados van sin hashtags a propósito.
