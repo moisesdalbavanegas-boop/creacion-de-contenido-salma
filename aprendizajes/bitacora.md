@@ -132,3 +132,4 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - El reel del día ya estaba hecho. Se preparó la historia con encuesta "¿Qué te falta pa' esta noche?" (2 p. m.) y los estados de WhatsApp.
 - "3 errores" lleva 173 vistas en casi 2 días y 63% se va en 3 segundos, aunque su gancho sacó 96 en el revisor: la nota del gancho no asegura vistas.
 - Los videos que quedan pa' después no deben llevar en el texto "hoy" ni fechas: si se atrasan en TikTok, toca corregirlos.
+- Meta Business Suite en el computador no tiene encuesta pa' historias, y su herramienta de texto daña el tamaño de la letra. Si la historia se sube desde el computador, hacer de una vez la versión `-dm` (respuestas dibujadas y "Respóndeme por mensaje"). Los archivos los agrega Moisés: desde aquí no se pueden subir a su Chrome.

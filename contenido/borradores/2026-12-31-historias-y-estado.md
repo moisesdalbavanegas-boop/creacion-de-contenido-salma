@@ -16,7 +16,8 @@ En TikTok hoy va este y no los atrasados, porque su texto dice "Hoy 31". Si se s
 
 ## Historia nueva, 2 p. m.
 - Imagen de Instagram: `contenido/historias/2026-12-31/2026-12-31-que-te-falta-instagram.png` · del estado: `2026-12-31-que-te-falta-whatsapp.png`
-- Encuesta en el espacio vacío, 4 opciones: **La pinta / El perfume / Las uvas / ¡Todo!**
+- Si se sube desde el computador (Meta no deja poner encuesta): `2026-12-31-que-te-falta-instagram-dm.png`, con las respuestas dibujadas.
+- Desde el celular, encuesta en el espacio vacío, 4 opciones: **La pinta / El perfume / Las uvas / ¡Todo!**
 - Audio: "Faltan cinco pa' las doce" (el clásico del 31; buscarla por el nombre), puesto desde la app, si la cuenta deja usarlo.
 - Al que vote "El perfume" o "¡Todo!", escribirle de una: "¡Todavía llegas! 😄 ¿Te gusta más dulce o fresco? Te digo cuál te queda. Hoy abrimos hasta las 7 p. m.".
 - Por qué debería funcionar: hoy todo el mundo anda completando la pinta, y el que toca "El perfume" está diciendo que quiere comprar.

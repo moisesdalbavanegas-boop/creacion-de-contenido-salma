@@ -1,5 +1,5 @@
 // Historia 31-dic, 2 p. m. Uso (raíz del repo): node contenido/historias/2026-12-31/generar.js
-// Saca 2 imágenes: la de Instagram (con espacio pa' la encuesta) y la del estado de WhatsApp (con las respuestas escritas).
+// Saca 3 imágenes: Instagram con espacio pa' la encuesta, estado de WhatsApp y -dm (Instagram sin encuesta, pide responder por mensaje: Meta en el computador no tiene encuesta).
 const fs=require('fs'),path=require('path');const {chromium}=require('playwright');
 const JS=fs.readFileSync('mascota/svg/salmita.js','utf8');
 const FONT='<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Poppins:wght@600;700&display=swap" rel="stylesheet">';
@@ -18,23 +18,25 @@ ${[190,245,300,355].map(y=>`<circle cx="188" cy="${y}" r="6" fill="#B48A4A"/>`).
 ${[[390,140],[436,136],[482,140],[412,180],[460,180],[436,222]].map(a=>uva(...a)).join('')}
 <g fill="none" stroke="#FFD23F" stroke-width="9" stroke-dasharray="20 17" stroke-linecap="round"><rect x="610" y="190" width="230" height="230" rx="40"/><path d="M676 184V140H774V184"/><rect x="694" y="84" width="62" height="52" rx="10"/></g>
 <text x="725" y="358" text-anchor="middle" font-family="Lilita One" font-size="150" fill="#FFD23F">?</text></svg>`;
-const pagina=ig=>`<!doctype html><meta charset=utf-8>${FONT}<style>
+const pagina=(ig,dm)=>`<!doctype html><meta charset=utf-8>${FONT}<style>
 *{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#14342B;color:#FFF4DC;font-family:Poppins}
 body>div,body>h1{position:absolute}
 h1{top:240px;left:40px;right:40px;text-align:center;font:400 108px/1.08 'Lilita One'}h1 b{font-weight:400;color:#FFD23F}
 .a{top:520px;left:110px;width:860px}.a svg{display:block;width:100%}
 .o{top:1040px;left:90px;right:90px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .o div{background:#FFF4DC;color:#14342B;border-radius:60px;text-align:center;font:400 46px/1 'Lilita One';padding:36px 10px}
+.r{top:985px;left:60px;right:60px;text-align:center;font-weight:700;font-size:44px;color:#FFD23F}
+.dm .o{top:1075px}
 .m{width:230px;left:90px;top:1410px;transform:rotate(-4deg)}.m svg{width:100%;display:block}
 .c{top:1415px;left:370px;right:40px;font-weight:700;font-size:44px;line-height:1.32}
 .p{top:1690px;left:370px;right:50px;font-weight:600;font-size:34px;line-height:1.4}
-</style><body><h1>¿Qué te falta<br><b>pa' esta noche?</b></h1>
-<div class="a">${pinta}</div>${ig?'':`<div class="o">${['La pinta','El perfume','Las uvas','¡Todo!'].map(t=>`<div>${t}</div>`).join('')}</div>`}
+</style><body class="${dm?'dm':''}"><h1>¿Qué te falta<br><b>pa' esta noche?</b></h1>
+<div class="a">${pinta}</div>${ig?'':`<div class="o">${['La pinta','El perfume','Las uvas','¡Todo!'].map(t=>`<div>${t}</div>`).join('')}</div>`}${dm?'<div class="r">Respóndeme por mensaje:</div>':''}
 <div class="m"></div><div class="c">Si es el perfume,<br>lo resuelves hoy desde<br>$6.000. Abrimos hasta<br>las 7 p. m.</div>
 <div class="p">Galería Popular, G135 y G136<br>WhatsApp 315 835 5822</div>
 <script>{${JS};document.querySelector('.m').innerHTML=salmita('guino')}</script>`;
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
-for(const [ig,n] of [[true,'2026-12-31-que-te-falta-instagram.png'],[false,'2026-12-31-que-te-falta-whatsapp.png']]){
-await p.setContent(pagina(ig),{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
+for(const [ig,n,dm] of [[true,'2026-12-31-que-te-falta-instagram.png'],[false,'2026-12-31-que-te-falta-whatsapp.png'],[false,'2026-12-31-que-te-falta-instagram-dm.png',true]]){
+await p.setContent(pagina(ig,dm),{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
 console.log(n,await p.evaluate(()=>[document.fonts.check('20px "Lilita One"'),document.querySelector('.m').getBoundingClientRect().height]));
 await p.screenshot({path:path.join(__dirname,n)});}await b.close()})();
