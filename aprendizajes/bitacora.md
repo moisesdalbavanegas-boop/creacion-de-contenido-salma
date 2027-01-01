@@ -133,3 +133,7 @@ Lo más nuevo va arriba. El agente la lee antes de crear y la escribe después d
 - "3 errores" lleva 173 vistas en casi 2 días y 63% se va en 3 segundos, aunque su gancho sacó 96 en el revisor: la nota del gancho no asegura vistas.
 - Los videos que quedan pa' después no deben llevar en el texto "hoy" ni fechas: si se atrasan en TikTok, toca corregirlos.
 - Meta Business Suite en el computador no tiene encuesta pa' historias, y su herramienta de texto daña el tamaño de la letra. Si la historia se sube desde el computador, hacer de una vez la versión `-dm` (respuestas dibujadas y "Respóndeme por mensaje"). Los archivos los agrega Moisés: desde aquí no se pueden subir a su Chrome.
+
+## 2027-01-01 · Rutina diaria (viernes)
+- Local cerrado hasta el 5: historia de deseos "¿A qué quieres que huela tu 2027?" y estados de WhatsApp, sin invitar a ir. La encuesta deja una lista de gente pa' escribirle el martes 5.
+- El reel "¿Ya no hueles tu perfume?" dice "volvemos el 5 de enero", así que vence el 4: se propuso pa'l sábado 2. Un cierre con fecha obliga a publicar antes; en los próximos videos dejar la fecha solo en el texto.
