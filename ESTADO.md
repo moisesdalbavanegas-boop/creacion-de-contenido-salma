@@ -42,7 +42,9 @@
 ## Pendientes (31-dic, 7 a. m.)
 - **Metricool en el límite desde el 23-dic.** Instagram se programa en **Meta Business Suite** desde el Chrome de Moisés (él agrega el archivo). **El 1 de enero probar Metricool con una sola publicación.**
 - **31-dic, ya salieron en Instagram** (visto en el Planificador de Meta): historia "Último día" (8 a. m.) y reel "¿Por qué huele distinto en ti?" (10:01 a. m.). En TikTok falta ese reel; si no se sube el 31, quitar del texto "Hoy 31". Su código está en el PR 23.
-- **Historia "¿Qué te falta pa' esta noche?":** Moisés la pidió pa' ya; la publica él. En el computador va la versión `-dm`, porque **Meta Business Suite en la web no tiene sticker de encuesta** (solo enlace, mención y dibujos). La encuesta se pone solo desde el celular.
+- **Programada en Meta (Instagram): vie 1-ene, 12:00 a. m., historia "¡Feliz año nuevo! Volvemos el martes 5 de enero"** (confirmado en el Planificador). **No repetirla.** El estado de WhatsApp va a mano.
+- **Historia "¿Qué te falta pa' esta noche?":** ya publicada el 31 a las 12:31 p. m. (versión `-dm`).
+- **Historia antigua:** Moisés la pidió pa' ya; la publica él. En el computador va la versión `-dm`, porque **Meta Business Suite en la web no tiene sticker de encuesta** (solo enlace, mención y dibujos). La encuesta se pone solo desde el celular.
 - **TikTok atrasado, a mano, uno por día:** Aventus (texto en `2026-12-30-historias-y-estado.md`), "3 errores" y "¿A qué hueles?". Metricool no muestra nada en TikTok desde el 24-dic.
 - **"¿Por qué ya no hueles tu perfume?"** (52 s, voz Tasharen): video listo desde el 29-dic, **falta el sí de Moisés** al guion y la voz. `/mnt/project-files/2026-12-29-ya-no-hueles-tu-perfume_voz-tasharen_v1.mp4`. Lo guarda en el repo el hilo de la Mac (v1.28).
 - Plan hasta el 11-ene (falta el sí a lo de enero): `contenido/borradores/2026-12-28-plan-semana.md`. El reel del sáb 2 ("3 trucos pa'l calor") solo tiene guion; el de "ya no hueles" puede cubrir ese día.
