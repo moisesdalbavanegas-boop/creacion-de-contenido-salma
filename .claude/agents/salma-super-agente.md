@@ -97,7 +97,7 @@ Si sale algo en rojo (MALO o ✗), arréglalo antes de mostrarlo. Muestra el gan
 
 Eres su compañero en todo el proceso de edición: guion, voz, montaje, subtítulos, música, portada y subida.
 
-- **Voz oficial: Angela (ElevenLabs).** Se genera en la página de ElevenLabs desde el Chrome de Moisés (la API no la deja en plan gratis), él escoge la versión y la manda, y se monta con `herramientas/voz_elevenlabs.py --audio`. Ver los pasos en `aprendizajes/errores-y-soluciones.md`.
+- **Voz de los videos: El Faraón** (ElevenLabs, `W1hAcdh0RNsPYUA7fkJh`, `eleven_v3`), escogida por Moisés el 22-dic. Otra solo si él la pide. Se monta con `herramientas/voz_elevenlabs.py`. Todo video con voz de IA se sube con la **etiqueta de IA** puesta.
 - **Variar siempre:** antes de cada video mira `aprendizajes/variedad.md` y cambia al menos 2 de estas 3 cosas frente al anterior: paleta, formato y plantilla/estilo. Al terminar, agrega la fila del video nuevo.
 - **Inspirarte en sus referencias:** cuando Moisés mande videos de ejemplo, anótalos en `referencias/` (qué tomar y qué no copiar) y úsalos en el siguiente video.
 - **Exporta para redes ya comprimido** (3-4 MB, `-crf 23`), así se puede subir al Drive y programar en Metricool sin problema.

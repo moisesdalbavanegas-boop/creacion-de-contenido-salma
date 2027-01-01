@@ -10,13 +10,12 @@
 - Redes: IG perfum.salma · TikTok salmaperfum2 · Metricool brandId 8478924 (gratis: 20 publicaciones/mes por red).
 - Nada se publica sin el sí de Moisés. Tono costeño. Nada que parezca IA. Reglas completas: `CLAUDE.md`.
 
-## Lo que sabemos de las métricas (actualizado 22-dic-2026)
-- **GANA: reels que enseñan o cuentan una historia.** "4 secretos para que tu perfume dure" (IG 1.317 vistas, 65 likes, 16 guardados, solo 31% se salta en 3 s) y "¿Por qué el Baccarat se llama 540?" (IG 1.241; TikTok 9 compartidos).
-- **NO se mueven:** fotos/carruseles de kits con precio en IG (20-40 de alcance), animados de Salmita sola (57-105 vistas).
-- Fórmula: gancho de curiosidad o promesa útil + tips concretos + "mándaselo al que…" + local y WhatsApp.
-- Lo real (mostrador, persona a cámara) también gana. TikTok: el carrusel "regalo que sí van a usar" (2.740) sigue siendo el récord.
-- Metricool volvió a traer IG el 22-dic (reels y posts; historias aún en 0). Si falla: plan B en `metricas/metricool.md`.
-- Detalle: `metricas/informe-2026-12-22.md` (antes: `informe-2026-12-20.md`) · historial: `metricas/historial.csv`.
+## Lo que sabemos de las métricas (actualizado 28-dic-2026)
+- **GANA: reels que enseñan o cuentan una historia.** En IG: "4 secretos" 1.408 vistas y 17 guardados, Aventus 1.307, 540 1.261.
+- La promesa útil retiene más (33% se va en 3 s) que la pregunta de historia (51 a 61%). Cerrar SIEMPRE con "mándaselo al que…".
+- **NO se mueven:** fotos y carruseles de kits con precio en IG (20-40 de alcance) ni los animados de Salmita sola.
+- TikTok: los videos van en 225 a 401; el récord sigue siendo el carrusel "regalo que sí van a usar" (2.759).
+- Metricool no trae datos de historias de IG. Detalle: `metricas/informe-2026-12-28.md` · historial: `metricas/historial.csv`.
 
 ## Dónde está cada cosa (abrir solo si hace falta)
 | Para… | Abre |
@@ -33,21 +32,22 @@
 | Tendencias | el archivo más nuevo de `tendencias/` |
 | Volver a una versión | `bash scripts/version.sh lista` / `volver vX.Y` |
 
-## Reglas nuevas de Moisés (22-dic)
+## Reglas vigentes
 - **Horario del local: 8 a. m. a 6 p. m.** Publicar o programar como tarde a las **4 p. m.**
 - **Sin fotos ni videos del local por ahora** (lo está adecuando). Buscar otras opciones: diseños, Salmita, productos en fondo limpio, manos, chats.
 
-## Pendientes
-- **Carrusel "6, 25 o 45 mil" (S2-02, mié 23-dic 12 m. (el kit animado sale a las 10 a. m.), IG + TikTok)**: APROBADO por Moisés y PROGRAMADO en Metricool (IG 481017861, TikTok 481017876). Después: revisar cómo le fue. `contenido/borradores/2026-12-23-regalo-6-25-45.md`. Si dice sí: programar en Metricool. El plan de la semana ya está ajustado (sin local, máx. 4 p. m.).
-- **Video animado Creed Aventus ADN (45 s, voz El Faraón, v2)**: Moisés rechazó el de 65 s (frasco dibujado, muy largo). El nuevo usa la FOTO REAL del Aventus (Fragrantica, `fimgs.net`, ya permitido en la red) y está listo para que lo vea: `/mnt/project-files/aventus/aventus-adn-v2.mp4`. Guion y datos verificados: `contenido/borradores/2026-12-22-video-aventus-adn.md`. Referencia: `referencias/2026-12-22-danfragancias-aventus.md`. Programa: `plantillas/video-aventus-adn/` (voz.py, render.js, sonidos.py). Falta el sí de Moisés (y opcional su foto del frasco inspirado). Falta pedirle el punto 1 de sus reglas de animación.
-- Historias en Metricool (IG): chat de WhatsApp hoy 22-dic **1 p. m.** (movida desde las 6 p. m.) · aviso "descansamos el 25, volvemos el 26" el **jue 24-dic 11 a. m.** (uuid 8225283054185104687; imagen en `contenido/publicar/`). Moisés dio el visto bueno del aviso y dejó la hora a mi criterio.
-- Plan de la semana de Navidad (borrador, falta el sí de Moisés): `contenido/borradores/2026-12-21-plan-semana.md`. Preguntar hasta qué hora abren el 24-dic.
-- Video 540 **publicado** el lun 21-dic, 10 a. m. (IG + TikTok). TikTok a las ~20 h: 190 vistas, 4 comentarios y 9 compartidos (lo más compartido hasta ahora). Moisés: responder los comentarios.
-- Video "la ciencia de que el perfume dure" (voz Alex, 62 s): **aprobado por Moisés** y programado en Metricool para el **martes 22-dic a las 10 a. m.** en IG Reel + TikTok (post 477915527, uuid -7483985633835399097). Después de publicado: revisar cómo le fue.
-- **Kit Nochebuena (S2-01)**: aprobado por Moisés y PROGRAMADO hoy mar 22-dic 3 p. m. en Metricool, carrusel de 4 imágenes sin fotos del local: Instagram post 480830636 y TikTok post 480830671 (ids nuevos tras corregir la imagen 3). Después: revisar cómo le fue.
-- **Kit Nochebuena ANIMADO con voz Alex con emoción, sin eco y sin "ajá" ni "mi vida"** (28,7 s, v4): programado mié 23-dic 10 a. m., IG Reel + TikTok (uuid 7367274505857287364). Archivo: `/mnt/project-files/contenido/videos/salma-kit-nochebuena-animado_voz-alex_v4-sin-aja.mp4`. Plantilla: `plantillas/video-kit-nochebuena/`.
-- Moisés pidió una historia: descanso el 25-dic y se retoma el 26 (la hace el otro hilo). Horario del local: **8 a. m. a 6 p. m.**: publicar todo antes de las 4 p. m.
-- Historias del 22-dic: `contenido/borradores/2026-12-22-historias-y-estado.md`. Para el 23 y 24 falta: costo y hora de corte del domicilio, y horario del 24.
-- Voz de los videos con energía: Alejandro (locutor de radio). Sin música de fondo. Nunca "eche".
-- Volver a subir a TikTok los kits del 19-dic (falló, error 40002).
-- Preguntar a Moisés: mensajes de WhatsApp y visitas que llegaron por redes.
+- **30 y 31-dic: 8 a. m. a 7 p. m. · del 1 al 4 de enero cerrado (no invitar a ir) · vuelve el martes 5 de enero.**
+- **Todo video con voz de IA se sube con la etiqueta de IA** (Instagram, desde el 2-dic).
+
+## Pendientes (1-ene, 7 a. m.)
+- **Metricool en el límite desde el 23-dic.** Instagram se programa en **Meta Business Suite** desde el Chrome de Moisés (él agrega el archivo). **Probar Metricool con una sola publicación que Moisés ya haya aprobado** (al 1-ene no hay nada programado ahí, solo un borrador viejo del 28-dic).
+- **31-dic, ya salieron en Instagram** (visto en el Planificador de Meta): historia "Último día" (8 a. m.) y reel "¿Por qué huele distinto en ti?" (10:01 a. m.). En TikTok falta ese reel; si no se sube el 31, quitar del texto "Hoy 31". Su código está en el PR 23.
+- **Historia "¡Feliz año nuevo! Volvemos el martes 5":** quedó programada en Meta pa'l 1-ene, 12 a. m. Falta mirar si salió. **No repetirla.** El estado de WhatsApp va a mano.
+- **1-ene, 2 p. m.:** historia y estado "¿A qué quieres que huela tu 2027?", listos, falta el sí (`2027-01-01-historias-y-estado.md`). El martes 5 hay que contestarle a cada uno; los mensajes están ahí.
+- **Meta Business Suite en la web no tiene sticker de encuesta**: si la historia se sube desde el computador, usar la versión con las respuestas dibujadas. La encuesta se pone solo desde el celular.
+- **TikTok atrasado, a mano, uno por día:** Aventus (texto en `2026-12-30-historias-y-estado.md`), "3 errores" y "¿A qué hueles?". Metricool no muestra nada en TikTok desde el 24-dic.
+- **Reel "¿Ya no hueles tu perfume?"** (52 s, voz Tasharen): propuesto pa'l **sáb 2-ene, 10 a. m.**, falta el sí. Dice "volvemos el 5 de enero": **vence el 4**. Texto listo en `2027-01-02-video-ya-no-hueles.md`. El código del video sigue en la Mac (v1.28 reservada).
+- Plan hasta el 11-ene (falta el sí a lo de enero): `contenido/borradores/2026-12-28-plan-semana.md`. "3 trucos pa'l calor" solo tiene guion y queda pa' después del 5.
+- Instagram al 31-dic, 7 a. m.: Aventus 1.323 · "¿A qué hueles?" 264 y 73% se va en 3 s · "3 errores" 173 en casi 2 días y 63%.
+- **PR 23** (v1.20 a v1.23) choca con esta rama en CHANGELOG, ESTADO, VERSION, `render.js` y `versiones/v1.21.tar.gz`; va aparte.
+- **Preguntar a Moisés:** qué dos perfumes mezcla · si abre los domingos y el lunes 11 de enero · si responde WhatsApp del 1 al 4 · precio de la recarga · cuántos mensajes o visitas llegaron por redes.
