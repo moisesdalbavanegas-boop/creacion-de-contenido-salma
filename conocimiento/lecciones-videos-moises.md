@@ -20,4 +20,5 @@ De cada video de referencia se toma el **molde**: diseño, estructura, ritmo y t
 ## Voces (23-dic-2026)
 - **Voz de los próximos videos: El Faraón** (la del video de Creed, `W1hAcdh0RNsPYUA7fkJh`). Lo dijo Moisés.
 - Excepción: el video de práctica "¿A qué hueles?" lleva **Tasharen** (`0dc6BXbwClTmVawBcrHw`), la voz clonada que Moisés creó.
+- **Tasharen también va en "¿Por qué ya no hueles tu perfume?"** (28-dic). Moisés confirmó que ella dio permiso para usar su voz en todos los videos que él haga.
 - Al armar el video, cuadrar las escenas a lo que dice la voz (no al revés) y comprobar con speech-to-text.
