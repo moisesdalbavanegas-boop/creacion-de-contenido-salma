@@ -32,3 +32,9 @@ Mándaselo al que se baña en perfume 😅
 ```
 
 Revisado: gancho del texto 96 (fuerte), 5 hashtags, llamada a WhatsApp.
+
+## Cómo se hizo la versión 2 (sin el código del video)
+Letrero "Haz estas 3 cosas y ya" en PNG transparente de 1080×160 (Bricolage Grotesque) y este comando:
+```
+ffmpeg -i v1.mp4 -loop 1 -t 6.2 -framerate 60 -i letrero.png -filter_complex "[0:v]crop=1080:1760:0:0,pad=1080:1920:0:160,fillborders=top=160:mode=smear[a];[1:v]format=rgba,fade=in:st=1.0:d=0.25:alpha=1,fade=out:st=5.6:d=0.25:alpha=1[p];[a][p]overlay=0:1455:eof_action=pass:enable='lt(t,5.9)',format=yuv420p[v]" -map "[v]" -map 0:a -c:v libx264 -crf 17 -c:a copy -movflags +faststart v2.mp4
+```
