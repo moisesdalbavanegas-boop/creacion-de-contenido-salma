@@ -39,15 +39,15 @@
 - **30 y 31-dic: 8 a. m. a 7 p. m. · del 1 al 4 de enero cerrado (no invitar a ir) · vuelve el martes 5 de enero.**
 - **Todo video con voz de IA se sube con la etiqueta de IA** (Instagram, desde el 2-dic).
 
-## Pendientes (1-ene, 7 a. m.)
-- **Metricool en el límite desde el 23-dic.** Instagram se programa en **Meta Business Suite** desde el Chrome de Moisés (él agrega el archivo). **Probar Metricool con una sola publicación que Moisés ya haya aprobado** (al 1-ene no hay nada programado ahí, solo un borrador viejo del 28-dic).
+## Pendientes (2-ene, 7 a. m.)
+- **Metricool en el límite desde el 23-dic.** Instagram se programa en **Meta Business Suite** desde el Chrome de Moisés (él agrega el archivo). **Probar Metricool con una sola publicación que Moisés ya haya aprobado** (al 2-ene no hay nada programado ahí).
 - **31-dic, ya salieron en Instagram** (visto en el Planificador de Meta): historia "Último día" (8 a. m.) y reel "¿Por qué huele distinto en ti?" (10:01 a. m.). En TikTok falta ese reel; si no se sube el 31, quitar del texto "Hoy 31". Su código está en el PR 23.
 - **Historia "¡Feliz año nuevo! Volvemos el martes 5":** quedó programada en Meta pa'l 1-ene, 12 a. m. Falta mirar si salió. **No repetirla.** El estado de WhatsApp va a mano.
-- **1-ene, 2 p. m.:** historia y estado "¿A qué quieres que huela tu 2027?", listos, falta el sí (`2027-01-01-historias-y-estado.md`). El martes 5 hay que contestarle a cada uno; los mensajes están ahí.
+- **2-ene, 2 p. m.:** historia y estado "¿Cuántas atomizadas te echas?", listos, falta el sí (`2027-01-02-historias-y-estado.md`). La del 1-ene ("¿A qué quieres que huela tu 2027?") no se sabe si se subió; si se subió, el martes 5 se contesta con los mensajes de `2027-01-01-historias-y-estado.md`.
 - **Meta Business Suite en la web no tiene sticker de encuesta**: si la historia se sube desde el computador, usar la versión con las respuestas dibujadas. La encuesta se pone solo desde el celular.
 - **TikTok atrasado, a mano, uno por día:** Aventus (texto en `2026-12-30-historias-y-estado.md`), "3 errores" y "¿A qué hueles?". Metricool no muestra nada en TikTok desde el 24-dic.
-- **Reel "¿Ya no hueles tu perfume?"** (52 s, voz Tasharen): propuesto pa'l **sáb 2-ene, 10 a. m.**, falta el sí. Dice "volvemos el 5 de enero": **vence el 4**. Texto listo en `2027-01-02-video-ya-no-hueles.md`. El código del video sigue en la Mac (v1.28 reservada).
+- **Reel "¿Ya no hueles tu perfume?"** (52 s, voz Tasharen): propuesto pa'l **sáb 2-ene**, falta el sí (pregunta hecha el 1-ene, sin respuesta). Hay **versión 2** con mejor arranque: `/mnt/project-files/contenido/publicar-a-mano/2027-01-02-reel-ya-no-hueles-v2.mp4`. Dice "volvemos el 5 de enero": **vence el 4**. Texto en `2027-01-02-video-ya-no-hueles.md`. El código del video sigue en la Mac (v1.28 reservada).
 - Plan hasta el 11-ene (falta el sí a lo de enero): `contenido/borradores/2026-12-28-plan-semana.md`. "3 trucos pa'l calor" solo tiene guion y queda pa' después del 5.
-- Instagram al 31-dic, 7 a. m.: Aventus 1.323 · "¿A qué hueles?" 264 y 73% se va en 3 s · "3 errores" 173 en casi 2 días y 63%.
+- **Instagram al 2-ene, 7 a. m. (vistas · % que se va en 3 s):** Aventus 1.324 · 51% | "¿A qué hueles?" 266 · 74% | "3 errores" 177 · 63% | "Huele distinto" 105 · 74%. Los 3 últimos arrancaron flojos: el próximo video debe decir qué gana la gente en la primera frase, en 3 s o menos. Lo de año nuevo también pudo influir. TikTok: Metricool no trae nada desde el 26-dic.
 - **PR 23** (v1.20 a v1.23) choca con esta rama en CHANGELOG, ESTADO, VERSION, `render.js` y `versiones/v1.21.tar.gz`; va aparte.
 - **Preguntar a Moisés:** qué dos perfumes mezcla · si abre los domingos y el lunes 11 de enero · si responde WhatsApp del 1 al 4 · precio de la recarga · cuántos mensajes o visitas llegaron por redes.
