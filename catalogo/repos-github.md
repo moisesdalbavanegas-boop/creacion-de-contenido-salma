@@ -38,6 +38,9 @@ Se buscaron skills y repos de contenido para Instagram, TikTok, Reels, video y m
 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 5k | HTML a MP4 en tu computador. | Alternativa liviana a HyperFrames. |
 | [wilwaldon/Claude-Code-Video-Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) | ? | Kit de video para Claude Code (visto 21-dic-2026). | Por revisar: solo si mejora lo que ya hacemos con Remotion. |
 | [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | 4k | Lista de 700+ repos de video para Claude, con pruebas. | Para revisar cada mes qué hay nuevo. |
+| [soyenriquerocha/instagram-architect](https://github.com/soyenriquerocha/instagram-architect) | 17 | Agente de Instagram en español: guiones medidos, puntaje de ganchos, nada sale sin tu sí (visto 28-dic-2026). | Comparar su medidor de ganchos con el nuestro. |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 19k | Editar video con una orden y revisar el archivo que sale (visto 28-dic-2026). | Por probar pa' cortar y subtitular lo que grabe Moisés. |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 7.3k | 133 plantillas de video explicativo en código (visto 28-dic-2026). | Ideas de estilo; tomar el molde, no copiar. |
 
 ## Listas grandes (para buscar más)
 

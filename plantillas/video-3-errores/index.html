@@ -1,0 +1,120 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:Pop;font-weight:800;src:url(/nm/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Pop;font-weight:600;src:url(/nm/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0E3B32;font-family:Pop;position:relative}
+.sc{position:absolute;inset:0;overflow:hidden}.sc>svg,#over{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+.title{position:absolute;left:0;right:0;text-align:center;font-weight:800;letter-spacing:-.04em}
+.ln{overflow:hidden;padding:26px 0 4px;margin-top:-22px;line-height:1.14}.ln span{display:inline-block;white-space:nowrap;will-change:transform}
+text{font-family:Pop;font-weight:800}
+</style><body><div id=st></div>
+<svg id=over viewBox="0 0 1080 1920"><defs><linearGradient id=au x1=0 y1=0 x2=1 y2=1><stop offset=0 stop-color=#F9E3B4 /><stop offset=.5 stop-color=#E3A94F /><stop offset=1 stop-color=#A8692B /></linearGradient></defs>
+<circle id=ring fill=none stroke=url(#au) /><circle id=arc fill=none stroke=#0F6B4F stroke-linecap=round /></svg>
+<script src=/raiz/mascota/svg/salmita.js></script>
+<script type=module>
+// VIDEO "3 errores con tu perfume": un aro dorado lleva la historia (frasco → muñecas → reloj → espejo → tirador del cajón → botón → marco de Salmita → principio)
+import * as K from '/kit/kit.js'; const { cl, lerp, pr, io, out, inn, spr, noise } = K; const $ = i => document.getElementById(i);
+await document.fonts.load('800 50px Pop'); await document.fonts.load('600 50px Pop');
+const T = window.__T, B = [0, ...T.b, T.end], v = T.v, sin = Math.sin;
+const RED = '#E2452E', MINT = '#BFE8D3', DK = '#0E3B32', CREAM = '#FFF4DF', GR = '#0F6B4F';
+const BG = [DK, RED, MINT, RED, MINT, RED, MINT, DK, CREAM], INK = [CREAM, CREAM, DK, CREAM, DK, CREAM, DK, CREAM, DK];
+const S = BG.map((c, i) => { const d = document.createElement('div'); d.className = 'sc'; d.style.background = c; d.style.zIndex = i; $('st').appendChild(d); return d; }); $('over').style.zIndex = 50;
+const svg = (i, h) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', '0 0 1080 1920'); s.innerHTML = h; S[i].appendChild(s); return s; };
+const tr = (id, x, y, s = 1, r = 0) => $(id).setAttribute('transform', `translate(${x} ${y}) rotate(${r}) scale(${s})`);
+// títulos que caben solos en 940 px
+const ti = (i, rows, top, c) => { const t = K.title(S[i], rows.map(r => ({ t: r, s: 170 })), `top:${top}px;color:${c || INK[i]}`); t.sp.forEach(s => { const w = s.getBoundingClientRect().width; if (w > 930) s.style.fontSize = 170 * 930 / w + 'px'; }); return t; };
+const TT = []; const add = (i, rows, a, b, top = 300, c) => TT.push([ti(i, rows, top, c), a, b]);
+// fondo: número gigante y círculos que se mueven a otra velocidad (parallax)
+const GH = {}; const ghost = (i, n) => { GH[i] = 1; return `<g id=gh${i}><text x=540 y=1560 text-anchor=middle font-size=1300 fill="${INK[i]}" opacity=.09>${n}</text></g><g id=gc${i} fill="${INK[i]}" opacity=.07>${[0, 1, 2, 3, 4, 5].map(k => `<circle cx="${noise(i * 9 + k) * 1080}" cy="${250 + k * 290}" r="${40 + noise(k + i) * 90}"/>`).join('')}</g>`; };
+const pill = (i, t, c, ink, id) => `<clipPath id=cp${id}><rect x=240 y=190 width=600 height=100 /></clipPath><g clip-path=url(#cp${id})><g id=${id}><rect x="${540 - t.length * 19 - 45}" y=198 width="${t.length * 38 + 90}" height=84 rx=42 fill="${c}"/><text x=540 y=258 text-anchor=middle font-size=52 fill="${ink}">${t}</text></g></g>`;
+const PL = []; const P = (i, t, c, ink) => { const id = 'pl' + i; PL.push([id, B[i] + .12, B[i + 1]]); return pill(i, t, c, ink, id); };
+// brazo ilustrado (de la plantilla "ciencia"), muñeca en 0,0
+const TO = { canela: ['#C98B5E', '#E0A97E', '#9E6640', '#7F4F30'], morena: ['#8E5A3A', '#A9714E', '#6B3F25', '#55301B'], clara: ['#F2C9A5', '#FBE1C8', '#D49F7C', '#B98263'] };
+const arm = (tono, id, gid) => { const [b, l, s, k] = TO[tono]; const F = [[84, 158, 44, -6], [128, 122, 46, -2], [176, 132, 45, 2], [220, 180, 40, 7]];
+  return `<g id=${gid}><defs><linearGradient id=p${id} x1=0 x2=1><stop offset=0 stop-color="${s}"/><stop offset=.22 stop-color="${b}"/><stop offset=.55 stop-color="${l}"/><stop offset=.85 stop-color="${b}"/><stop offset=1 stop-color="${s}"/></linearGradient></defs><g transform="translate(-152 -605)">
+<path d="M80 540 C72 700 54 900 30 2100 L276 2100 C252 900 234 700 226 540Z" fill=url(#p${id}) />
+${F.map(([x, t, w, r]) => `<g transform="rotate(${r * .5} ${x + w / 2} 330)"><rect x=${x} y=${t} width=${w} height=${340 - t} rx=${w / 2} fill=url(#p${id}) /><path d="M${x + 8} ${t + (330 - t) * .38}q${w / 2 - 8} 6 ${w - 16} 0M${x + 8} ${t + (330 - t) * .66}q${w / 2 - 8} 6 ${w - 16} 0" stroke="${k}" stroke-width=2 fill=none opacity=.45 /></g>`).join('')}
+<path d="M82 300C74 380 70 470 80 575L226 575C238 470 252 380 262 300C210 284 140 284 82 300Z" fill=url(#p${id}) /><path d="M86 420C50 400 30 360 22 318C18 296 40 288 52 304C66 330 80 360 100 380Z" fill="${b}"/>
+<g stroke="${k}" stroke-width=3 fill=none opacity=.5 stroke-linecap=round><path d="M100 380C140 400 190 390 236 350"/><path d="M96 430C150 440 196 430 230 410"/><path d="M112 520C120 470 150 420 150 380"/><path d="M96 590C140 600 180 600 214 590"/><path d="M100 612C140 620 176 620 210 612"/></g></g></g>`; };
+const sal = (e, w) => `<g transform="translate(${-w / 2} ${-w * .65})">` + salmita(e, { halo: false, attrs: `width="${w}" height="${w * 1.3}"` }) + '</g>';
+const bot = (n, h, w) => `<image href="/as/${n}.png" x="${-w / 2}" y="${-h}" width="${w}" height="${h}"/>`;
+const dots = (id, n, c, r = 14) => `<g id=${id}>` + [...Array(n)].map((_, k) => `<circle r="${r * (.5 + noise(k + 3))}" fill="${c}"/>`).join('') + '</g>';
+// chorro: gotitas que viajan de A a B y se abren
+const spray = (id, t, t0, d, A, Z, ab = 70, vida = .42) => { [...$(id).children].forEach((c, k, a) => { const s = t0 + d * k / a.length, u = (t - s) / vida; if (u <= 0 || u >= 1) return c.setAttribute('opacity', 0); const e = out(u), o = (noise(k * 3.1) - .5) * 2 * ab * e; const dx = Z[0] - A[0], dy = Z[1] - A[1], L = Math.hypot(dx, dy); c.setAttribute('cx', lerp(A[0], Z[0], e) - dy / L * o); c.setAttribute('cy', lerp(A[1], Z[1], e) + dx / L * o); c.setAttribute('opacity', .9 * Math.min(1, (1 - u) * 3)); }); };
+
+// 0. GANCHO
+svg(0, ghost(0, '?') + dots('sp0', 40, '#F9E3B4', 13) + `<g id=f0a>${bot('br540', 470, 290)}</g><g id=f0b>${bot('sauvage', 500, 217)}</g><g id=f0c>${bot('yara', 470, 206)}</g>`);
+add(0, ['¿HACES ESTOS', '3 ERRORES?'], -.35, B[1], 300);
+// 1. FROTAR
+svg(1, ghost(1, 1) + arm('canela', 'a1', 'a1') + arm('canela', 'a2', 'a2') + dots('ro', 34, '#FFD9A0', 20) + P(1, 'ERROR 1', CREAM, RED));
+add(1, ['FROTARTE', 'LAS MUÑECAS'], v[1] + .5, v[1] + 1.95); add(1, ['SE TE VA', 'MÁS RÁPIDO'], v[1] + 2.15, B[2] + .3);
+// 2. DEJAR SECAR
+svg(2, ghost(2, '✓') + arm('canela', 'a3', 'a3') + dots('go', 9, '#E3A94F', 15) + dots('sp2', 34, '#E3A94F', 12) + `<g id=s2>${sal('feliz', 330)}</g>` + P(2, 'MEJOR', GR, CREAM));
+add(2, ['ÉCHATELO Y', 'DÉJALO SECAR'], v[2] + .55, B[3] + .3);
+// 3. BAÑO
+const til = [...Array(7)].map((_, r) => [...Array(6)].map((_, c) => `<rect x="${c * 190 - 30}" y="${r * 190 + 690}" width=182 height=182 rx=14 fill=#fff opacity="${.05 + .05 * noise(r * 7 + c)}"/>`).join('')).join('');
+svg(3, `<g id=til>${til}</g>` + ghost(3, 2) + `<circle id=mir cx=540 cy=940 fill=#CFE3E6 /><g id=mirb><path d="M430 1010L590 820M480 1050L640 860" stroke=#fff stroke-width=26 stroke-linecap=round opacity=.6 /></g>
+<g id=shelf><rect x=90 y=1180 width=900 height=44 rx=14 fill=${CREAM} /><rect x=90 y=1224 width=900 height=20 fill=#B5301D opacity=.5 /></g><g id=f3>${bot('br540', 370, 229)}</g>
+<g id=ter><rect x=-34 y=-330 width=68 height=330 rx=34 fill=${CREAM} /><circle r=62 cy=20 fill=${CREAM} /><circle r=44 cy=20 fill=#FF8A1E /><rect id=merc x=-15 y=-20 width=30 height=40 rx=15 fill=#FF8A1E /></g>
+<g id=vap fill=none stroke=#fff stroke-width=26 stroke-linecap=round>${[0, 1, 2, 3, 4].map(k => `<path id=vp${k} d="M0 0q-50-60 0-120t0-120"/>`).join('')}</g>` + P(3, 'ERROR 2', CREAM, RED));
+add(3, ['GUARDARLO', 'EN EL BAÑO'], v[3] + .7, v[3] + 1.95); add(3, ['EL CALOR', 'LO DAÑA'], v[3] + 2.1, B[4] + .3);
+// 4. CAJÓN
+svg(4, ghost(4, '✓') + `<g id=sol><circle r=92 fill=#FFB52E /><g id=ray stroke=#FFB52E stroke-width=22 stroke-linecap=round>${[...Array(10)].map((_, k) => `<path d="M0-128V-172" transform="rotate(${k * 36})"/>`).join('')}</g></g>
+<rect id=som fill=${DK} x=0 y=0 width=1080 height=1920 opacity=0 />
+<g id=mue><rect x=150 y=1010 width=780 height=900 rx=36 fill=#8A5A34 /><rect x=120 y=980 width=840 height=56 rx=20 fill=#A56E42 /><rect x=195 y=1075 width=690 height=250 rx=18 fill=#3A2415 /><rect x=195 y=1375 width=690 height=250 rx=18 fill=#A56E42 /><circle cx=540 cy=1500 r=26 fill=#D9A35E /></g>
+<clipPath id=hue><rect x=0 y=0 width=1080 height=1330 /></clipPath><g clip-path=url(#hue)><g id=f4>${bot('sauvage', 400, 173)}</g><g id=f4b>${bot('yara', 380, 167)}</g></g>
+<g id=caj><rect x=-365 y=-135 width=730 height=280 rx=22 fill=#C08552 /><rect x=-335 y=-105 width=670 height=220 rx=14 fill=none stroke=#A56E42 stroke-width=8 /></g>` + P(4, 'MEJOR', GR, CREAM));
+add(4, ['EN UN CAJÓN'], v[4] + .85, v[4] + 1.95, 330); add(4, ['LEJOS', 'DE LA LUZ'], v[4] + 2.1, B[5] + .3);
+// 5. ROPA
+svg(5, ghost(5, 3) + `<g id=cam><path d="M-150-330L-330-230L-430 60L-290 110L-245-20V520H245V-20L290 110L430 60L330-230L150-330C110-250-110-250-150-330Z" fill=#FFFDF7 stroke=#E8DCC6 stroke-width=6 stroke-linejoin=round /><path d="M-150-330L-60-190L0-262L60-190L150-330" fill=#F1E7D3 stroke=#E0D3BA stroke-width=6 stroke-linejoin=round /><path d="M0-262V520" stroke=#E0D3BA stroke-width=6 /><circle cy=10 r=17 fill=#D9C7A2 /><circle cy=160 r=17 fill=#D9C7A2 />
+<g fill=#C98A2B>${[[-120, -60, 74], [120, 30, 60], [-90, 130, 48], [150, -130, 44], [90, 200, 40]].map(([x, y, r], k) => `<path id=mn${k} data-p="${x},${y}" opacity=.62 d="M${r},0C${r},${r * .7} ${r * .4},${r * 1.1} ${-r * .1},${r * .85}C${-r * .8},${r * .95} ${-r * 1.15},${r * .2} ${-r * .85},${-r * .3}C${-r * .7},${-r * 1.05} ${r * .1},${-r} ${r * .45},${-r * .8}C${r * .9},${-r * .75} ${r * 1.1},${-r * .3} ${r},0Z"/>`).join('')}</g></g>` + dots('sp5', 44, '#FFD27A', 14) + `<g id=s5>${sal('sorprendida', 300)}</g>` + P(5, 'ERROR 3', CREAM, RED));
+add(5, ['EN LA ROPA', 'QUE SE MANCHA'], v[5] + 1.0, B[6] + .3);
+// 6. PIEL A 15 CM
+svg(6, ghost(6, '✓') + arm('morena', 'a6', 'a6') + `<clipPath id=rgc><rect id=rgw x=0 y=-70 width=0 height=140 /></clipPath><g id=reg><g clip-path=url(#rgc)><rect x=0 y=-34 width=430 height=68 rx=12 fill=#FFC93C stroke=${DK} stroke-width=6 />${[...Array(16)].map((_, k) => `<path d="M${k * 27 + 12} -34v${k % 5 ? 20 : 36}" stroke=${DK} stroke-width=5 />`).join('')}</g></g>` + dots('sp6', 40, '#E3A94F', 12) + `<g id=s6>${sal('guiño', 320)}</g><g id=cm><rect x=-125 y=-56 width=250 height=112 rx=56 fill=${DK} /><text id=cmt y=22 text-anchor=middle font-size=64 fill=${CREAM}>0 cm</text></g>` + P(6, 'MEJOR', GR, CREAM));
+add(6, ['EN LA PIEL'], v[6] + .9, v[6] + 1.75, 330); add(6, ['A 15 CM'], v[6] + 1.9, B[7] + .3, 330);
+// 7. INVITACIÓN
+svg(7, ghost(7, '') + `<circle id=cr cx=540 cy=760 fill=#174D41 /><g id=s7>${sal('celebrando', 300)}</g><clipPath id=c7a><rect x=0 y=985 width=1080 height=70 /></clipPath><g clip-path=url(#c7a)><text id=t7a x=540 y=1040 text-anchor=middle font-size=54 fill=${CREAM}>Galería Popular · G135 y G136</text></g><clipPath id=c7b><rect x=0 y=1070 width=1080 height=110 /></clipPath><g clip-path=url(#c7b)><g id=t7b><rect x=170 y=1075 width=740 height=100 rx=50 fill=#1FA855 /><text x=540 y=1143 text-anchor=middle font-size=52 fill=#fff>WhatsApp 315 835 5822</text></g></g>`);
+add(7, ['VEN Y PRUEBA', 'TU AROMA'], v[7] + .1, B[8] + .3, 215);
+// 8. RESUMEN (error tachado → cambio)
+const RW = [['Frotar', 'Dejar secar'], ['Baño', 'Cajón'], ['Ropa', 'Piel, 15 cm']];
+svg(8, ghost(8, '') + RW.map(([a, b], k) => { const y = 740 + k * 155; return `<clipPath id=rc${k}><rect x=0 y=${y - 70} width=1080 height=142 /></clipPath><g clip-path=url(#rc${k})><g id=rw${k}><rect x=80 y=${y - 62} width=920 height=124 rx=40 fill=#fff /><text x=130 y=${y + 19} font-size=54 fill=${RED}>${a}</text><path id=tx${k} d="M118 ${y + 2}H400" stroke=${DK} stroke-width=7 stroke-linecap=round stroke-dasharray="400 400"/><circle cx=455 cy=${y} r=36 fill=${GR} /><path d="M438 ${y}l12 13 22-25" stroke=#fff stroke-width=9 fill=none stroke-linecap=round stroke-linejoin=round /><text x=520 y=${y + 19} font-size=58 fill=${GR}>${b}</text></g></g>`; }).join(''));
+add(8, ['¿HACES ESTOS', 'ERRORES?'], v[8] - .05, T.end - .35, 330);
+
+// aro dorado: [t, x, y, radio, grosor]; llega a cada sitio con rebote
+const R = [[-1, 540, 1015, 325, 20], [B[1] - .3, 540, 1060, 60, 26], [B[2] - .3, 560, 1000, 60, 26], [B[2] + .5, 560, 1000, 185, 22], [B[3] - .25, 540, 940, 120, 24], [B[3] + .3, 540, 940, 245, 28], [B[4] - .3, 540, 1200, 60, 24], [B[4] + .4, 540, 1200, 34, 20], [B[5] - .3, 660, 960, 40, 22], [B[5] + .3, 665, 1008, 22, 13], [B[6] - .3, 700, 1010, 50, 22], [B[6] + .45, 700, 1010, 130, 18], [B[7] - .3, 540, 760, 90, 24], [B[7] + .3, 540, 760, 205, 22], [B[8] - .3, 540, 895, 70, 24], [B[8] + .25, 540, 895, 1500, 60], [T.end - .5, 540, 960, 1500, 60], [T.end - .45, 540, 1015, 325, 20]];
+const ringAt = t => { let q = R[0].slice(1); for (let i = 1; i < R.length; i++) if (t > R[i][0]) { const u = spr(t, R[i][0], .42, .2); q = q.map((a, k) => lerp(a, R[i][k + 1], u)); } return q; };
+RW.forEach((_, k) => { const b = $('rw' + k).querySelector('text').getBBox(), y = 742 + k * 155; $('tx' + k).setAttribute('d', `M${b.x - 12} ${y}H${b.x + b.width + 12}`); });
+window.seek = t => {
+  S.forEach((s, i) => { if (!i) { s.style.visibility = t < B[1] + .5 ? 'visible' : 'hidden'; return; } if (t < B[i] - .01 || t > B[i + 1] + .5) return s.style.visibility = 'hidden'; const [x, y] = ringAt(B[i]); K.iris(s, x, y, io(pr(t, B[i], B[i] + .42)) * .999 + .001); if (t > B[i] + .45) s.style.clipPath = 'none'; });
+  // vuelta al principio: la escena 0 se abre encima del resumen
+  if (t > T.end - .42) { S[0].style.zIndex = 20; K.iris(S[0], 540, 1015, io(pr(t, T.end - .42, T.end - .03))); } else { S[0].style.zIndex = 0; S[0].style.clipPath = 'none'; }
+  const lt = t > T.end - .6 ? t - T.end : t; // en la vuelta, la escena 0 corre como si fuera el segundo 0
+  for (const [k, a, b] of TT) k.at(k === TT[0][0] ? lt : t, a, b, .1);
+  for (const [id, a, b] of PL) { const u = spr(t, a, .5, .2); $(id).setAttribute('transform', `translate(0 ${(1 - u) * 110})`); }
+  for (const i in GH) { const q = (i == 0 ? lt : t) - B[i]; $('gh' + i)?.setAttribute('transform', `translate(${sin(q * .8) * 18} ${40 - q * 26})`); $('gc' + i)?.setAttribute('transform', `translate(${sin(q * .6 + 1) * 30} ${80 - q * 62})`); }
+  { const z = 1 + .035 * cl(lt / 2.4); const f = (id, x, y, t0, r, k) => { const u = spr(lt, t0, .55, .25); tr(id, x, lerp(2500, y, u) + sin(lt * 2.4 + k) * 8, z, r + sin(lt * 1.7 + k) * 1.6); }; f('f0b', 300, 1190, -.75, -9, 1); f('f0c', 785, 1190, -.7, 9, 2); f('f0a', 540, 1235, -.8, 0, 0); [...$('sp0').children].forEach((c, k, a) => { const w = k / a.length * 6.28 + lt * .5, r = 360 + 130 * noise(k) + 30 * sin(lt * 3 + k); c.setAttribute('cx', 540 + Math.cos(w) * r); c.setAttribute('cy', 1065 + sin(w) * r * .85); c.setAttribute('opacity', .75); }); }
+  { const q = t - B[1], e = spr(t, B[1] + .05, .6, .25), rub = pr(t, v[1] + .5, v[1] + .8) * (1 - pr(t, v[1] + 2.9, v[1] + 3.15)), o = sin(q * 15) * 50 * rub, far = (1 - e) * 700 + io(pr(t, v[1] + 3, B[2] + .2)) * 60, c = Math.cos(.7), s = sin(.7);
+    tr('a1', 540 - far + o * s, 1060 + far * .6 - o * c, .92, 40); tr('a2', 540 + far + o * s, 1060 + far * .6 + o * c, .92, -40);
+    [...$('ro').children].forEach((k, i, a) => { const u = ((t - v[1] - .8) * (t > v[1] + 2 ? 1.25 : .8) + i / a.length * 1.0) % 1, on = t > v[1] + .8 + i / a.length; const w = -1.57 + (noise(i * 2.7) - .5) * 3.6, r = 90 + out(cl(u)) * 420; k.setAttribute('cx', 540 + Math.cos(w) * r); k.setAttribute('cy', 1010 + sin(w) * r * .55); k.setAttribute('opacity', on ? .9 * sin(Math.PI * cl(u)) : 0); }); }
+  { const q = t - B[2], e = spr(t, B[2] + .02, .55, .2); tr('a3', 560 - (1 - e) * 420, 1000 + (1 - e) * 340 + sin(q * 2) * 5, .9, 50); const u = spr(t, B[2] + .15, .5, .3); const ps = pr(t, v[2] + .8, v[2] + .88) * (1 - pr(t, v[2] + 1.0, v[2] + 1.2)); tr('s2', lerp(-300, 235, u), 845 + sin(q * 2.6) * 9 + ps * 14, 1, 14 + ps * 5); spray('sp2', t, v[2] + .8, .45, [330, 730], [560, 985], 80);
+    [...$('go').children].forEach((k, i) => { const w = i * 2.4, r = 18 * Math.sqrt(i) * 1.5, g = spr(t, v[2] + 1.02 + i * .03, .3, .3), d = 1 - .72 * pr(t, v[2] + 1.4, B[3]); k.setAttribute('cx', 560 + Math.cos(w) * r * 1.3); k.setAttribute('cy', 1000 + sin(w) * r); k.setAttribute('transform-origin', '0 0'); k.setAttribute('r', Math.max(0, 15 * g * d)); }); }
+  { const q = t - B[3], u = spr(t, B[3] + .18, .5, .25), r = ringAt(t)[2]; $('til').setAttribute('transform', `translate(${sin(q * .7) * 8} ${-q * 9})`); $('mir').setAttribute('r', Math.max(0, Math.min(r, 245))); $('mirb').setAttribute('transform', `translate(${q * 14 - 20} 0)`); $('mirb').setAttribute('opacity', pr(t, B[3] + .3, B[3] + .5)); $('shelf').setAttribute('transform', `translate(0 ${(1 - u) * 900})`);
+    const hot = pr(t, v[3] + 2.1, v[3] + 2.8); tr('f3', lerp(-300, 540, spr(t, B[3] + .35, .5, .2)) + sin(t * 38) * 5 * hot, 1182, 1, sin(t * 31) * 1.4 * hot); $('f3').style.opacity = 1; $('f3').style.visibility = t > B[3] + .35 ? 'visible' : 'hidden'; $('f3').style.filter = hot ? `sepia(${hot * .75}) saturate(${1 + hot}) hue-rotate(${-hot * 18}deg)` : 'none';
+    tr('ter', 895, lerp(2300, 1130, spr(t, v[3] + 1.0, .5, .25)), 1, sin(q * 2.2) * 2); const m = 30 + 60 * pr(t, v[3] + 1.2, v[3] + 2) + 190 * out(hot); $('merc').setAttribute('y', 10 - m); $('merc').setAttribute('height', m + 10);
+    [0, 1, 2, 3, 4].forEach(k => { const w = (q * .55 + k * .2) % 1; $('vp' + k).setAttribute('transform', `translate(${170 + k * 185 + sin(q * 2 + k) * 14} ${1180 - w * 420})`); $('vp' + k).setAttribute('opacity', sin(Math.PI * w) * (.28 + .4 * hot) * pr(t, B[3] + .4, B[3] + .9)); }); }
+  { const q = t - B[4], u = spr(t, B[4] + .05, .55, .2), ab = spr(t, B[4] + .35, .5, .2), ci = spr(t, v[4] + 1.35, .6, .22), osc = io(pr(t, v[4] + 2.2, v[4] + 2.7)); $('mue').setAttribute('transform', `translate(0 ${(1 - u) * 900})`);
+    const cy = 1200 + (1 - u) * 900 * (t < B[4] + .3 ? 0 : 0) + ab * 125 * (1 - ci); tr('caj', 540, cy + (1 - u) * 900, lerp(1.09, .945, ab ? ci : 1) , 0);
+    const drop = (id, x, t0, k) => tr(id, lerp(x + k * 750, x, out(pr(t, t0, t0 + .3))), lerp(780, 1290, spr(t, t0, .5, .18)) , 1, k * 2 * (1 - ci)); drop('f4', 430, v[4] + .55, -1); drop('f4b', 650, v[4] + .68, 1); $('f4').style.visibility = t > v[4] + .55 ? 'visible' : 'hidden'; $('f4b').style.visibility = t > v[4] + .68 ? 'visible' : 'hidden';
+    const hid = pr(t, v[4] + 1.38, v[4] + 1.75); $('f4').setAttribute('opacity', 1); for (const [i, x] of [['f4', 430], ['f4b', 650]]) if (hid) tr(i, x, 1290 + io(hid) * 420, 1, 0);
+    tr('sol', 850, lerp(-300, 800, spr(t, v[4] + .3, .6, .2)) + osc * 40, 1 + .04 * sin(q * 4) - osc * .25, 0); $('ray').setAttribute('transform', `rotate(${q * 40})`); $('ray').setAttribute('opacity', 1 - osc); }
+  { const q = t - B[5], u = spr(t, B[5] + .02, .55, .22); tr('cam', 665, lerp(2500, 1000, u), .84, sin(q * 1.8) * 2); const s = spr(t, B[5] + .15, .5, .3), ps = pr(t, v[5] + .5, v[5] + .6) * (1 - pr(t, v[5] + 1.3, v[5] + 1.5)); tr('s5', lerp(-300, 165, s), 900 + sin(q * 2.8) * 9 + ps * sin(t * 40) * 5, 1, 12 + ps * 4); spray('sp5', t, v[5] + .55, .8, [275, 800], [640, 1000], 140);
+    for (let k = 0; k < 5; k++) { const [x, y] = $('mn' + k).dataset.p.split(','); const g = spr(t, v[5] + .85 + k * .16, .5, .22); $('mn' + k).setAttribute('transform', `translate(${x} ${y}) scale(${Math.max(.001, g * (1 + .05 * pr(t, v[5] + 1.5, B[6])))})`); } }
+  { const q = t - B[6], e = spr(t, B[6] + .02, .55, .2); tr('a6', 700 + (1 - e) * 500, 1010 + (1 - e) * 500 + sin(q * 2) * 4, .9, -48 + 0); const u = spr(t, B[6] + .15, .5, .3), x = lerp(-300, 185, u); const ps = pr(t, v[6] + 2.55, v[6] + 2.63) * (1 - pr(t, v[6] + 2.75, v[6] + 2.95)); tr('s6', x, 990 + sin(q * 2.6) * 6, 1, 8 + ps * 5);
+    const n = io(pr(t, v[6] + 1.75, v[6] + 2.45)); $('rgw').setAttribute('width', n * 440); tr('reg', 250, 1095, .78, 0); tr('cm', 420, lerp(2300, 1200, spr(t, v[6] + 1.6, .5, .25)) - 210 + sin(q * 3) * 4, 1, 0); $('cmt').textContent = Math.round(n * 15) + ' cm'; spray('sp6', t, v[6] + 2.55, .5, [270, 880], [690, 1000], 75); }
+  { const q = t - B[7], r = ringAt(t)[2]; $('cr').setAttribute('r', cl(r, 0, 205)); const u = spr(t, B[7] + .25, .55, .35); tr('s7', 540, 775 + (1 - u) * 60 - Math.abs(sin(q * 4)) * 12, Math.max(.001, u), sin(q * 3) * 4); const m = (id, a) => $(id).setAttribute('transform', `translate(0 ${(1 - spr(t, a, .5, .16)) * 120})`); m('t7a', v[7] + 1.2); m('t7b', v[7] + 2.6); }
+  for (let k = 0; k < 3; k++) { const a = v[8] + .35 + k * .3, u = spr(t, a, .5, .16); $('rw' + k).setAttribute('transform', `translate(0 ${(1 - u) * 150 + sin(t * 2 + k) * 2})`); $('tx' + k).setAttribute('stroke-dashoffset', 400 * (1 - io(pr(t, a + .75, a + 1.0)))); }
+  { const back = t > T.end - .42; const [x, y, r, w] = back ? [540, 1015, 325 * io(pr(t, T.end - .42, T.end - .03)), 20] : ringAt(t); const g = $('ring'); g.setAttribute('cx', x); g.setAttribute('cy', y + (t < B[1] ? 0 : 0)); g.setAttribute('r', Math.max(0, r + sin(t * 3) * Math.min(4, r * .02))); g.setAttribute('stroke-width', w); g.style.visibility = r > 1100 ? 'hidden' : 'visible';
+    const a = $('arc'), on = t > B[2] + .7 && t < B[3] - .1, L = 2 * Math.PI * r, u = pr(t, v[2] + 1.35, B[3] - .15); a.style.visibility = on && u > 0 ? 'visible' : 'hidden'; a.setAttribute('cx', x); a.setAttribute('cy', y); a.setAttribute('r', r); a.setAttribute('stroke-width', 30); a.setAttribute('stroke-dasharray', `${L * u} ${L}`); a.setAttribute('transform', `rotate(-90 ${x} ${y})`); }
+};
+await Promise.all([...document.querySelectorAll('image')].map(i => { const m = new Image(); m.src = i.getAttribute('href'); return m.decode(); }));
+window.seek(0); window.ready = true;
+</script>
